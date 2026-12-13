@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-28E88F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Connor Armstrong",
+   "dob": "July 30, 1948 (Age 78)",
+   "sex": "Male",
+   "mrn": "PT90031"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 52-72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 60-65% by visual estimate, concordant with biplane measurement",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Heart failure is not supported by this study as an explanation for the patient's dyspnea.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "referred by Dr. Erin Alexander for evaluation of exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Consider pulmonary, hematologic, metabolic, and deconditioning etiologies per referring physician.",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure. Heart failure is not supported by this study as an explanation for the patient's dyspnea.",
+  "notes": "Normal study; mild concentric remodeling only. Hypertension and hyperlipidemia history noted."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1716,
+  "output_tokens": 732,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

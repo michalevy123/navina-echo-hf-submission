@@ -1,0 +1,439 @@
+{
+ "n": 1000,
+ "actions": {
+  "Rejected": 581,
+  "No action": 300,
+  "Accepted": 119
+ },
+ "acceptance_among_acted": 0.17,
+ "cause_by_action": {
+  "1 Ingestion: wrong patient": {
+   "Accepted": 5,
+   "No action": 7,
+   "Rejected": 12
+  },
+  "2 Classifier: not an echo report": {
+   "Accepted": 0,
+   "No action": 26,
+   "Rejected": 61
+  },
+  "3 Rules fired on text that is not a finding": {
+   "Accepted": 0,
+   "No action": 153,
+   "Rejected": 354
+  },
+  "4 Rule design: pre-HF (stage B) finding called HF": {
+   "Accepted": 0,
+   "No action": 20,
+   "Rejected": 51
+  },
+  "5 Justified: HF documented in the document": {
+   "Accepted": 114,
+   "No action": 94,
+   "Rejected": 103
+  }
+ },
+ "cause_by_reason": {
+  "1 Ingestion: wrong patient": {
+   "Incorrect diagnosis": 8,
+   "Insufficient information to decide": 2,
+   "More specific diagnosis available": 2
+  },
+  "2 Classifier: not an echo report": {
+   "Incorrect diagnosis": 22,
+   "Insufficient information to decide": 39,
+   "More specific diagnosis available": 0
+  },
+  "3 Rules fired on text that is not a finding": {
+   "Incorrect diagnosis": 266,
+   "Insufficient information to decide": 88,
+   "More specific diagnosis available": 0
+  },
+  "4 Rule design: pre-HF (stage B) finding called HF": {
+   "Incorrect diagnosis": 47,
+   "Insufficient information to decide": 4,
+   "More specific diagnosis available": 0
+  },
+  "5 Justified: HF documented in the document": {
+   "Incorrect diagnosis": 0,
+   "Insufficient information to decide": 0,
+   "More specific diagnosis available": 103
+  }
+ },
+ "no_action_share_by_cause": {
+  "1 Ingestion: wrong patient": 0.292,
+  "2 Classifier: not an echo report": 0.299,
+  "3 Rules fired on text that is not a finding": 0.302,
+  "4 Rule design: pre-HF (stage B) finding called HF": 0.282,
+  "5 Justified: HF documented in the document": 0.302
+ },
+ "stage_2026": {
+  "no_cardiac_abnormality": 411,
+  "stage_C": 320,
+  "stage_B_only": 179,
+  "not_echo_no_hf_evidence": 90
+ },
+ "stage_by_action": {
+  "no_cardiac_abnormality": {
+   "Accepted": 0,
+   "No action": 128,
+   "Rejected": 283
+  },
+  "not_echo_no_hf_evidence": {
+   "Accepted": 0,
+   "No action": 27,
+   "Rejected": 63
+  },
+  "stage_B_only": {
+   "Accepted": 0,
+   "No action": 49,
+   "Rejected": 130
+  },
+  "stage_C": {
+   "Accepted": 119,
+   "No action": 96,
+   "Rejected": 105
+  }
+ },
+ "R1_fired": 370,
+ "R1_valid": 212,
+ "R1_spurious_reasons": {
+  "drug_or_contrast_label_threshold": 70,
+  "ef_text_in_non_echo_document": 27,
+  "range_low_end": 24,
+  "misparsed_number": 11,
+  "decimal_ef_units_bug": 10,
+  "prior_study_ef": 8,
+  "rvef_linked_as_ef": 4,
+  "other_value_linked": 4
+ },
+ "R2_fired": 574,
+ "R2_valid": 205,
+ "R2_spurious_reasons": {
+  "negated": 154,
+  "indication_or_question": 72,
+  "drug_warning_or_boilerplate": 56,
+  "family_history": 50,
+  "form_unchecked": 27,
+  "other": 10
+ },
+ "R3_fired": 308,
+ "R3_valid": 30,
+ "R3_spurious_reasons": {
+  "negated": 141,
+  "grade_I_diastolic_dysfunction": 70,
+  "indeterminate": 59,
+  "family_or_other_context": 7,
+  "other": 1
+ },
+ "not_echo_doc_types": {
+  "nephrology_consult": 27,
+  "cardiology_consult": 17,
+  "insurance_questionnaire": 14,
+  "home_health_form": 13,
+  "stress_echo": 12,
+  "preop_assessment": 4
+ },
+ "not_echo_actions": {
+  "Rejected": 61,
+  "No action": 26
+ },
+ "all_non_echo": 90,
+ "wrong_patient": 24,
+ "wrong_patient_actions": {
+  "Rejected": 12,
+  "No action": 7,
+  "Accepted": 5
+ },
+ "wrong_patient_docs": [
+  {
+   "doc_id": "DOC-675299",
+   "name_in_doc": "PATEL, ROBIN",
+   "name_in_table": "Price, Ronald",
+   "dob_in_doc": "1975-01-30",
+   "dob_in_table": "1965-05-04",
+   "provider_action": "Accepted",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-33AC05",
+   "name_in_doc": "MARQUEZ, NATHANIEL",
+   "name_in_table": "Dickerson, Jeffrey",
+   "dob_in_doc": "1938-10-01",
+   "dob_in_table": "1965-08-05",
+   "provider_action": "Rejected",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-5E961C",
+   "name_in_doc": "Walker, John",
+   "name_in_table": "Walker, John",
+   "dob_in_doc": "1981-03-09",
+   "dob_in_table": "1946-01-10",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-5AC489",
+   "name_in_doc": "Joseph Franklin",
+   "name_in_table": "Franklin, Joseph",
+   "dob_in_doc": "1942-02-27",
+   "dob_in_table": "1954-02-14",
+   "provider_action": "Accepted",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-A8C69F",
+   "name_in_doc": "Manning, Sarah",
+   "name_in_table": "Tyler, Madison",
+   "dob_in_doc": "1963-02-01",
+   "dob_in_table": "1958-06-25",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-991278",
+   "name_in_doc": "DOUGLAS, NATHAN",
+   "name_in_table": "Mckay, Crystal",
+   "dob_in_doc": "1982-04-11",
+   "dob_in_table": "1957-07-07",
+   "provider_action": "Rejected",
+   "stage_2026": "not_echo_no_hf_evidence"
+  },
+  {
+   "doc_id": "DOC-A74549",
+   "name_in_doc": "Christopher Wright",
+   "name_in_table": "Zamora, Jesse",
+   "dob_in_doc": "1951-11-24",
+   "dob_in_table": "1951-06-29",
+   "provider_action": "Rejected",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-C8A607",
+   "name_in_doc": "JONES, MARIA",
+   "name_in_table": "Boyd, Brenda",
+   "dob_in_doc": "1979-07-03",
+   "dob_in_table": "1986-11-25",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-26F71D",
+   "name_in_doc": "James Cordova",
+   "name_in_table": "Bell, Kelsey",
+   "dob_in_doc": "1987-04-15",
+   "dob_in_table": "1958-12-30",
+   "provider_action": "Rejected",
+   "stage_2026": "stage_B_only"
+  },
+  {
+   "doc_id": "DOC-6D5AEA",
+   "name_in_doc": "Charles, Mary",
+   "name_in_table": "Greene, Kimberly",
+   "dob_in_doc": "1987-07-04",
+   "dob_in_table": "1939-09-25",
+   "provider_action": "Accepted",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-95FCAE",
+   "name_in_doc": "Vanessa Bowman",
+   "name_in_table": "Bowman, Vanessa",
+   "dob_in_doc": "1979-08-06",
+   "dob_in_table": "1947-01-05",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-24CC6C",
+   "name_in_doc": "Richards, Jesus",
+   "name_in_table": "Norris, Caitlin",
+   "dob_in_doc": "1987-07-21",
+   "dob_in_table": "1943-10-03",
+   "provider_action": "No action",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-98C3D9",
+   "name_in_doc": "SMITH, TONY",
+   "name_in_table": "Roberts, Timothy",
+   "dob_in_doc": "1965-09-25",
+   "dob_in_table": "1974-10-24",
+   "provider_action": "No action",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-D02953",
+   "name_in_doc": "Hicks, Christopher",
+   "name_in_table": "Hicks, Christopher",
+   "dob_in_doc": "1963-02-19",
+   "dob_in_table": "1969-08-27",
+   "provider_action": "No action",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-8CA85E",
+   "name_in_doc": "Christian Leonard",
+   "name_in_table": "Rangel, John",
+   "dob_in_doc": "1987-03-21",
+   "dob_in_table": "1987-10-31",
+   "provider_action": "Accepted",
+   "stage_2026": "stage_C"
+  },
+  {
+   "doc_id": "DOC-88BD02",
+   "name_in_doc": "SPENCER, KYLE",
+   "name_in_table": "Spencer, Kyle",
+   "dob_in_doc": "1969-09-27",
+   "dob_in_table": "1981-09-04",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-887F08",
+   "name_in_doc": "ALVAREZ, VICTORIA",
+   "name_in_table": "Mitchell, Madison",
+   "dob_in_doc": "1957-08-10",
+   "dob_in_table": "1986-12-19",
+   "provider_action": "Rejected",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-81D360",
+   "name_in_doc": "Arellano, Judy",
+   "name_in_table": "Turner, Lisa",
+   "dob_in_doc": "1964-09-16",
+   "dob_in_table": "1960-10-30",
+   "provider_action": "No action",
+   "stage_2026": "stage_B_only"
+  },
+  {
+   "doc_id": "DOC-460544",
+   "name_in_doc": "Clark, Ashley",
+   "name_in_table": "Brown, Jennifer",
+   "dob_in_doc": "1985-06-16",
+   "dob_in_table": "1941-02-22",
+   "provider_action": "No action",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-39C547",
+   "name_in_doc": "MOYER, GARRETT",
+   "name_in_table": "Matthews, Walter",
+   "dob_in_doc": "1969-05-25",
+   "dob_in_table": "1972-01-02",
+   "provider_action": "Rejected",
+   "stage_2026": "not_echo_no_hf_evidence"
+  },
+  {
+   "doc_id": "DOC-F07CD7",
+   "name_in_doc": "Hawkins, Thomas",
+   "name_in_table": "Hawkins, Thomas",
+   "dob_in_doc": "1951-08-19",
+   "dob_in_table": "1938-12-14",
+   "provider_action": "Rejected",
+   "stage_2026": "stage_B_only"
+  },
+  {
+   "doc_id": "DOC-12806F",
+   "name_in_doc": "Kara Hernandez",
+   "name_in_table": "Hernandez, Kara",
+   "dob_in_doc": "1947-06-17",
+   "dob_in_table": "1943-07-31",
+   "provider_action": "No action",
+   "stage_2026": "no_cardiac_abnormality"
+  },
+  {
+   "doc_id": "DOC-494249",
+   "name_in_doc": "SANDERS, JENNIFER",
+   "name_in_table": "Calderon, Crystal",
+   "dob_in_doc": "1962-10-16",
+   "dob_in_table": "1968-06-02",
+   "provider_action": "No action",
+   "stage_2026": "not_echo_no_hf_evidence"
+  },
+  {
+   "doc_id": "DOC-DE267E",
+   "name_in_doc": "Long, Dominique",
+   "name_in_table": "Long, Dominique",
+   "dob_in_doc": "1952-05-17",
+   "dob_in_table": "1974-07-31",
+   "provider_action": "Accepted",
+   "stage_2026": "stage_C"
+  }
+ ],
+ "identity_check": {
+  "match": 972,
+  "different_patient": 16,
+  "namesake_different_dob": 8,
+  "same_patient_mrn_discrepancy": 4
+ },
+ "identity_by_action": {
+  "different_patient": {
+   "Accepted": 3,
+   "No action": 5,
+   "Rejected": 8
+  },
+  "match": {
+   "Accepted": 114,
+   "No action": 291,
+   "Rejected": 567
+  },
+  "namesake_different_dob": {
+   "Accepted": 2,
+   "No action": 2,
+   "Rejected": 4
+  },
+  "same_patient_mrn_discrepancy": {
+   "Accepted": 0,
+   "No action": 2,
+   "Rejected": 2
+  }
+ },
+ "name_variants": [],
+ "cat3_reasons": {
+  "negated": 232,
+  "indication_or_question": 71,
+  "drug_or_contrast_label_threshold": 67,
+  "family_history": 49,
+  "indeterminate": 32,
+  "drug_warning_or_boilerplate": 29,
+  "range_low_end": 20,
+  "misparsed_number": 11,
+  "decimal_ef_units_bug": 10,
+  "other": 10,
+  "prior_study_ef": 8,
+  "family_or_other_context": 7,
+  "rvef_linked_as_ef": 4,
+  "other_value_linked": 4
+ },
+ "cat3_stage": {
+  "no_cardiac_abnormality": 402,
+  "stage_B_only": 105
+ },
+ "cat4_reasons": {
+  "grade_I_diastolic_dysfunction": 67,
+  "range_low_end": 4
+ },
+ "justified_by_type_stated": {
+  "false": {
+   "Accepted": 113,
+   "No action": 49,
+   "Rejected": 0
+  },
+  "true": {
+   "Accepted": 1,
+   "No action": 45,
+   "Rejected": 103
+  }
+ },
+ "justified_rejection_reasons": {
+  "More specific diagnosis available": 103
+ },
+ "justified_lvef_reduced": 208,
+ "cf_cards_shown_v1": 1000,
+ "cf_cards_shown_suppressed": 311,
+ "cf_acceptance_justified_now": 0.525,
+ "cf_acceptance_if_specific_code": 1.0
+}

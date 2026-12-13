@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-7C34FC",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Pasted prescribing information (drug label warnings and precautions) for the SGLT2 inhibitor appended within the consult note.",
+  "patient_in_document": {
+   "name": "Compton, Kim",
+   "dob": "01/04/1943 (Age 83)",
+   "sex": "Female",
+   "mrn": "PT64648"
+  },
+  "ef_values": [
+   {
+    "quote": "symptomatic heart failure and an ejection fraction below 40% is limited",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure should be monitored for signs of volume overload.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Clinical experience in patients with symptomatic heart failure and an ejection fraction below 40% is limited",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction before and in conjunction with SGLT2 inhibitor initiation",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "She denies dyspnea, orthopnea, PND, chest pain, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies dyspnea, orthopnea, PND, chest pain, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "She denies dyspnea, orthopnea, PND, chest pain, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "She reports mild fatigue.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic and hypertensive kidney disease.",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Volume status appears euvolemic.",
+  "notes": "This is a nephrology consult, not an echo report; the echo is ordered with result pending. HF and EF text comes from pasted drug label, not patient findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1756,
+  "output_tokens": 1026,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "doc_id": "DOC-770D07",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michael Marquez",
+   "dob": "April 19, 1965 (Age 60)",
+   "sex": "Male",
+   "mrn": "PT90170"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 27% | Severely reduced",
+    "value_as_written": "27%",
+    "value_pct_low": 27,
+    "value_pct_high": 27,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "There is severely reduced global systolic function with an estimated LVEF of 25-30%.",
+    "value_as_written": "25-30%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   }
+  ],
+  "lvef_current_pct": 27,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Mr. Marquez is a 60-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with known chronic systolic heart failure (HFrEF)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is severely reduced global systolic function with an estimated LVEF of 25-30%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive filling pattern (grade III) with elevated average E/e' and an enlarged left atrium",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function (TAPSE 1.5 cm, S' 9 cm/s).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "He reports progressive exertional dyspnea (NYHA class III)",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle edema",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone, dapagliflozin and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, dapagliflozin, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Height 178 cm, weight 94 kg, BSA 2.15 m\u00b2.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with severely reduced LV systolic function, LVEF approximately 27% (biplane), in keeping with known chronic systolic heart failure (HFrEF).",
+  "notes": "Obesity mimic is weak: only height/weight are given, with no BMI or obesity diagnosis stated. Report recommends ICD/CRT evaluation and a contrast echo or MRI to exclude apical thrombus."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1938,
+  "output_tokens": 1210,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

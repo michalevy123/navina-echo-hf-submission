@@ -1,0 +1,12 @@
+# secrets
+.env
+*.env
+.navina_env
+# python
+__pycache__/
+*.pyc
+.venv/
+# large raw HTML copies (regenerable from assignment.html with src/00)
+data/raw/docs_html/
+# raw LLM outputs are kept; tmp files are not
+*.json.tmp

@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-29CA08",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Fields, Phillip",
+   "dob": "10/25/1964 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT26995"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic performance is normal with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, on furosemide, with recent admission for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are in keeping with the clinical diagnosis of heart failure with congestion.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Persistent exertional dyspnea and lower extremity edema at the time of referral.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Persistent exertional dyspnea and lower extremity edema at the time of referral.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Known heart failure, on furosemide, with recent admission for volume overload.",
+    "assertion": "historical",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consistent with elevated right-sided filling pressure and volume overload.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, on furosemide, with recent admission for volume overload.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are in keeping with the clinical diagnosis of heart failure with congestion.",
+  "notes": "Preserved LVEF with elevated filling pressures, consistent with HFpEF physiology. Diastolic grade not explicitly stated; the findings section says 'Small circumferential pericardial effusion is not seen' (no effusion)."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1823,
+  "output_tokens": 848,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

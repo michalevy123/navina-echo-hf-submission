@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-53E9B3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jo King",
+   "dob": "October 11, 1977 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT21532"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55-70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Do not initiate in patients with symptomatic heart failure or with an ejection fraction below 40%.",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No history of heart failure, no dyspnea, orthopnea or edema.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "WARNING: Heart failure. This medication can cause or worsen heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "no dyspnea, orthopnea or edema",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no dyspnea, orthopnea or edema",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "no dyspnea, orthopnea or edema",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure.",
+  "notes": "Pasted medication warning text mentions heart failure and EF below 40% but is drug-label boilerplate, not a finding for this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1568,
+  "output_tokens": 774,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

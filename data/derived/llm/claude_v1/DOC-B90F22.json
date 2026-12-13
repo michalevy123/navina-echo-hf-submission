@@ -1,0 +1,85 @@
+{
+ "doc_id": "DOC-B90F22",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "PAYNE, RYAN",
+   "dob": "January 21, 1985 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT12026"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF of 62%.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 52-72%",
+    "value_as_written": "52-72%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is no evidence of systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "normal for age; no diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "evaluation of exertional palpitations and an abnormal screening ECG",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "No evidence of systolic dysfunction or diastolic dysfunction; normal filling pressures.",
+  "notes": "Normal study; referral was for palpitations, with no heart failure mention."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1506,
+  "output_tokens": 670,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

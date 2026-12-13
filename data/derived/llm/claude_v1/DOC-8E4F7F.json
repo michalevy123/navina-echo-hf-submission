@@ -1,0 +1,87 @@
+{
+ "doc_id": "DOC-8E4F7F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hughes, Jose",
+   "dob": "05/14/1958 (Age 68)",
+   "sex": "Male",
+   "mrn": "PT12531"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic function with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "No systolic dysfunction or diastolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "No systolic dysfunction or diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Chris Morrison for evaluation of exertional dyspnea and bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No systolic dysfunction or diastolic dysfunction. Normal estimated filling pressures. No echocardiographic evidence of heart failure.",
+  "notes": "Mild septal thickening (1.1 cm) noted but not classified as LVH by the reader. Report states cardiac etiology of dyspnea and edema is not supported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1704,
+  "output_tokens": 728,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-8C13E5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "FIGUEROA, ANTHONY",
+   "dob": "June 25, 1945 (Age 80)",
+   "sex": "Male",
+   "mrn": "PT51507"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (contrast-enhanced biplane) | 62 % | 52-72",
+    "value_as_written": "62 %",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "contrast-enhanced biplane"
+   },
+   {
+    "quote": "estimated LVEF of 60-65% using contrast",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "contrast"
+   },
+   {
+    "quote": "Patients with LVEF below 30%, unstable cardiopulmonary conditions",
+    "value_as_written": "below 30%",
+    "value_pct_low": null,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and a murmur noted on examination",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic explanation for the reported dyspnea.",
+  "notes": "Impaired relaxation pattern with age-related E/A below 1 but normal filling pressures; not graded as diastolic dysfunction. The LVEF below 30% text is drug safety boilerplate."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1765,
+  "output_tokens": 696,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

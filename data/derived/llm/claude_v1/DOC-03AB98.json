@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-03AB98",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Chapman, Ryan",
+   "dob": "11/16/1950 (Age 75)",
+   "sex": "Male",
+   "mrn": "PT32857"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55 to 70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Use is not recommended in patients with a left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "He has no history of heart failure, no orthopnea, and no peripheral edema.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "WARNING: INCREASED RISK OF DEATH, STROKE, AND HEART FAILURE IN PATIENTS WITH DECOMPENSATED HEART FAILURE OR PERMANENT ATRIAL FIBRILLATION.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "This drug is contraindicated in patients with symptomatic heart failure with recent decompensation requiring hospitalization or NYHA Class IV heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Echocardiographic criteria for heart failure are not met",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "no peripheral edema",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Echocardiographic criteria for heart failure are not met, and the ejection fraction is well above the threshold cited in the medication warning above.",
+  "notes": "Medication warning text for dronedarone is appended template text and does not describe this patient. Mild concentric remodeling is noted but not LVH."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1939,
+  "output_tokens": 881,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

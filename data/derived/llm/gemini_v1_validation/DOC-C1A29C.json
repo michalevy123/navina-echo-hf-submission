@@ -1,0 +1,63 @@
+{
+ "doc_id": "DOC-C1A29C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Moreno, Eddie",
+   "dob": "09/03/1974 (Age 51)",
+   "sex": "Male",
+   "mrn": "PT32966"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "father had heart failure in his late 70s",
+    "assertion": "family_history"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "No chest pain, dyspnea, palpitations, or syncope.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Structurally normal heart.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2571,
+  "output_tokens": 305,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 23.5
+ }
+}

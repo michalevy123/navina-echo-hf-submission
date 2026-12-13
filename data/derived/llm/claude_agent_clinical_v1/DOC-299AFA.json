@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-299AFA",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 28,
+  "diastolic_grade": "III",
+  "hf_named": "Yes",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HF with reduced EF",
+  "side": "Biventricular",
+  "acuity": "Acute on chronic",
+  "rationale": "Inpatient acute on chronic HFrEF with LVEF 28%, restrictive filling and RV dysfunction."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-ABDE66",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Smith, Samantha",
+   "dob": "06/23/1987 (Age 38)",
+   "sex": "Female",
+   "mrn": "PT28050"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u226554%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF 25 to 35% by visual estimate and 30% by biplane Simpson",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Acute on chronic systolic heart failure, inpatient admission.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with the clinical diagnosis of acute on chronic heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall systolic function is moderately to severely reduced",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "consistent with elevated right atrial pressure and volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with global hypokinesis and moderately to severely reduced LV systolic function, LVEF 25 to 35% (30% biplane), consistent with the clinical diagnosis of acute on chronic heart failure.",
+  "notes": "Mild RV longitudinal dysfunction and moderate functional MR also noted."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1992,
+  "output_tokens": 808,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

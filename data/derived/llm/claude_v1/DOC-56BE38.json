@@ -1,0 +1,97 @@
+{
+ "doc_id": "DOC-56BE38",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michael Richards",
+   "dob": "01/11/1973 (Age 53)",
+   "sex": "Male",
+   "mrn": "PT36729"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Normal global systolic function with LVEF 55\u201365%, visually estimated at 60%.",
+    "value_as_written": "55\u201365%",
+    "value_pct_low": 55,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "known chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, chronic",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with chronic heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Continue management of chronic heart failure with preserved ejection fraction per Dr. Martinez",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Reports exertional dyspnea and mild lower extremity edema over recent weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports exertional dyspnea and mild lower extremity edema over recent weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 33)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with mildly elevated filling pressures (average E/e' 13.7, LAVI 41 mL/m\u00b2), consistent with chronic heart failure with preserved ejection fraction.",
+  "notes": "Diastolic grade is not explicitly stated; impaired relaxation with elevated filling pressures is described. Preserved LVEF of 60%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1705,
+  "output_tokens": 874,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

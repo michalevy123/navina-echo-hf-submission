@@ -1,0 +1,76 @@
+{
+ "doc_id": "DOC-0BFB9B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hardy, Samantha",
+   "dob": "01/01/1956 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT66801"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, with LVEF 62% by biplane Simpson.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "A sibling has been diagnosed with systolic dysfunction due to cardiomyopathy.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "other"
+   },
+   {
+    "quote": "Normal diastolic function.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "Ms. Hardy is asymptomatic.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal LV size, wall thickness and global systolic function. LVEF 62%.",
+  "notes": "Systolic dysfunction mention refers to the patient's sibling (family history), not the patient. Study is normal; done for family screening."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1575,
+  "output_tokens": 609,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

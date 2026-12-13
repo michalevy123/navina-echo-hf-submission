@@ -1,0 +1,86 @@
+{
+ "doc_id": "DOC-D51779",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Frye, Sandra",
+   "dob": "01/09/1942 (Age 83)",
+   "sex": "Female",
+   "mrn": "PT42159"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55-70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 60-65%, concordant with biplane measurement",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings indicate Grade I diastolic dysfunction with normal estimated left atrial filling pressure.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Asymptomatic; no dyspnea, chest pain, palpitations, syncope or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Asymptomatic; no dyspnea, chest pain, palpitations, syncope or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",
+  "notes": "Asymptomatic patient with normal LVEF and normal filling pressures; Grade I diastolic dysfunction is an age-related finding. Mild concentric wall thickening is attributed to hypertension."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1674,
+  "output_tokens": 768,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-7526A4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Love, Brooke",
+   "dob": "03/27/1954 (Age 71)",
+   "sex": "Female",
+   "mrn": "PT82642"
+  },
+  "ef_values": [
+   {
+    "quote": "Global left ventricular systolic performance is normal with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, on furosemide, with recent admission for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are compatible with the clinical picture of volume overload in a patient with known heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Ongoing exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Ongoing exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "with recent admission for volume overload",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Height 160 cm, weight 78 kg, BSA 1.82 m\u00b2.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are compatible with the clinical picture of volume overload in a patient with known heart failure.",
+  "notes": "Preserved LVEF 60% with elevated filling pressures (HFpEF-type picture); diastolic dysfunction grade not explicitly stated. The hf_mimics entry is weak (no obesity documented)."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1825,
+  "output_tokens": 795,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

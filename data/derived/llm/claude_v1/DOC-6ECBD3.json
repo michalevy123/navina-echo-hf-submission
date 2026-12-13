@@ -1,0 +1,111 @@
+{
+ "doc_id": "DOC-6ECBD3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Margaret Ramos",
+   "dob": "08/09/1982 (Age 44)",
+   "sex": "Female",
+   "mrn": "PT71380"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, visual estimate concordant) | 52 % | 55\u201370 %",
+    "value_as_written": "52 %",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, visual estimate concordant"
+   },
+   {
+    "quote": "with LVEF estimated at approximately 50 to 55%",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "The overall picture may reflect possible early heart failure (preserved to low-normal ejection range) versus deconditioning in the clinical setting of exertional dyspnea and elevated BMI.",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the possibility of early heart failure.",
+    "assertion": "indication_or_question"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Possible mild diastolic dysfunction; findings are equivocal (mildly enlarged LA, borderline e' velocities, normal E/e').",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "these findings are indeterminate and may represent possible mild diastolic dysfunction, but criteria are not clearly met.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Dyspnea on exertion, evaluate ventricular function.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with intermittent bilateral ankle swelling",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "BMI 31.",
+    "type": "obesity"
+   },
+   {
+    "quote": "The overall picture may reflect possible early heart failure (preserved to low-normal ejection range) versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "The echocardiographic findings alone cannot distinguish between these.",
+  "notes": "Reader raises only possible early HF versus deconditioning; findings equivocal. Normal E/e' and RA pressure; BNP suggested."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1853,
+  "output_tokens": 1050,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

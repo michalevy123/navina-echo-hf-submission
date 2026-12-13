@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-F42339",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "ACOSTA, TIFFANY",
+   "dob": "1970-03-05 (Age 56)",
+   "sex": "Female",
+   "mrn": "PT75703"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 32% | \u226554",
+    "value_as_written": "32%",
+    "value_pct_low": 32,
+    "value_pct_high": 32,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF 25-35%, biplane 32%.",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 32,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "follow-up assessment of known chronic HFrEF, ischemic cardiomyopathy, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with known ischemic cardiomyopathy and chronic HFrEF",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Elevated LV filling pressure (grade III pattern).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Current symptoms: exertional dyspnea after two flights of stairs",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Continue guideline-directed medical therapy per Dr. Reeves",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated LV with severely reduced LVEF, approximately 32% (range 25-35%), with regional wall motion abnormalities in the LAD territory, consistent with known ischemic cardiomyopathy and chronic HFrEF.",
+  "notes": "Findings section says IVC normal caliber with normal respiratory collapse while the measurement table lists IVC 2.0 cm; consistent enough. ICD candidacy evaluation recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1793,
+  "output_tokens": 948,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

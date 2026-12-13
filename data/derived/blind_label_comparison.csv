@@ -1,0 +1,271 @@
+doc_id,cause,field,michal,analysis,status
+DOC-FD4730,3,echo report,True,True,agree
+DOC-FD4730,3,same patient,True,True,agree
+DOC-FD4730,3,LVEF (±5),ok,ok,agree
+DOC-FD4730,3,diastolic grade,normal,normal,agree
+DOC-FD4730,3,HF named in doc,No,No,agree
+DOC-FD4730,3,HF type named,False,False,agree
+DOC-FD4730,3,symptoms/signs/therapy,True,True,agree
+DOC-FD4730,3,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-FD4730,3,card decision,Reject,Reject,agree
+DOC-C8A607,1,echo report,True,True,agree
+DOC-C8A607,1,same patient,False,False,agree
+DOC-C8A607,1,LVEF (±5),ok,ok,agree
+DOC-C8A607,1,diastolic grade,normal,normal,agree
+DOC-C8A607,1,HF named in doc,No,No,agree
+DOC-C8A607,1,HF type named,False,False,agree
+DOC-C8A607,1,symptoms/signs/therapy,True,True,agree
+DOC-C8A607,1,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-C8A607,1,card decision,Reject,Reject,agree
+DOC-179B7D,3,echo report,True,True,agree
+DOC-179B7D,3,same patient,True,True,agree
+DOC-179B7D,3,LVEF (±5),ok,ok,agree
+DOC-179B7D,3,diastolic grade,normal,normal,agree
+DOC-179B7D,3,HF named in doc,No,No,agree
+DOC-179B7D,3,HF type named,False,False,agree
+DOC-179B7D,3,symptoms/signs/therapy,True,True,agree
+DOC-179B7D,3,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-179B7D,3,card decision,Reject,Reject,agree
+DOC-E90217,5,echo report,True,True,agree
+DOC-E90217,5,same patient,True,True,agree
+DOC-E90217,5,LVEF (±5),ok,ok,agree
+DOC-E90217,5,diastolic grade,III,III,agree
+DOC-E90217,5,HF named in doc,Yes,Yes,agree
+DOC-E90217,5,HF type named,True,True,agree
+DOC-E90217,5,symptoms/signs/therapy,True,True,agree
+DOC-E90217,5,stage,stage_C,stage_C,agree
+DOC-E90217,5,card decision,Reject: more specific dx,Reject: more specific dx,agree
+DOC-26F71D,1,echo report,True,True,agree
+DOC-26F71D,1,same patient,False,False,agree
+DOC-26F71D,1,LVEF (±5),ok,ok,agree
+DOC-26F71D,1,diastolic grade,I,I,agree
+DOC-26F71D,1,HF named in doc,No,No,agree
+DOC-26F71D,1,HF type named,False,False,agree
+DOC-26F71D,1,symptoms/signs/therapy,False,False,agree
+DOC-26F71D,1,stage,stage_B_only,stage_B_only,agree
+DOC-26F71D,1,card decision,Reject,Reject,agree
+DOC-59DD76,4,echo report,True,True,agree
+DOC-59DD76,4,same patient,True,True,agree
+DOC-59DD76,4,LVEF (±5),ok,ok,agree
+DOC-59DD76,4,diastolic grade,I,I,agree
+DOC-59DD76,4,HF named in doc,No,No,agree
+DOC-59DD76,4,HF type named,False,False,agree
+DOC-59DD76,4,symptoms/signs/therapy,False,False,agree
+DOC-59DD76,4,stage,stage_B_only,stage_B_only,agree
+DOC-59DD76,4,card decision,Reject,Reject,agree
+DOC-F72834,5,echo report,True,True,agree
+DOC-F72834,5,same patient,True,True,agree
+DOC-F72834,5,LVEF (±5),ok,ok,agree
+DOC-F72834,5,diastolic grade,II,not_reported,disagree
+DOC-F72834,5,HF named in doc,Yes,Yes,agree
+DOC-F72834,5,HF type named,True,False,disagree
+DOC-F72834,5,symptoms/signs/therapy,True,True,agree
+DOC-F72834,5,stage,stage_C,stage_C,agree
+DOC-F72834,5,card decision,Reject: more specific dx,Accept,disagree
+DOC-34FECA,2,echo report,False,False,agree
+DOC-34FECA,2,same patient,True,True,agree
+DOC-34FECA,2,LVEF (±5),ok,ok,agree
+DOC-34FECA,2,diastolic grade,not_reported,not_reported,agree
+DOC-34FECA,2,HF named in doc,No,No,agree
+DOC-34FECA,2,HF type named,False,False,agree
+DOC-34FECA,2,symptoms/signs/therapy,True,True,agree
+DOC-34FECA,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-34FECA,2,card decision,Reject,Reject,agree
+DOC-6ADF77,5,echo report,True,True,agree
+DOC-6ADF77,5,same patient,True,True,agree
+DOC-6ADF77,5,LVEF (±5),ok,ok,agree
+DOC-6ADF77,5,diastolic grade,II,III,disagree
+DOC-6ADF77,5,HF named in doc,Yes,No,disagree
+DOC-6ADF77,5,HF type named,True,False,disagree
+DOC-6ADF77,5,symptoms/signs/therapy,True,True,agree
+DOC-6ADF77,5,stage,stage_C,stage_C,agree
+DOC-6ADF77,5,card decision,Reject: more specific dx,Accept,disagree
+DOC-6596F6,4,echo report,True,True,agree
+DOC-6596F6,4,same patient,True,True,agree
+DOC-6596F6,4,LVEF (±5),ok,ok,agree
+DOC-6596F6,4,diastolic grade,I,I,agree
+DOC-6596F6,4,HF named in doc,No,No,agree
+DOC-6596F6,4,HF type named,False,False,agree
+DOC-6596F6,4,symptoms/signs/therapy,False,False,agree
+DOC-6596F6,4,stage,stage_B_only,stage_B_only,agree
+DOC-6596F6,4,card decision,Reject,Reject,agree
+DOC-9BD6B3,3,echo report,True,True,agree
+DOC-9BD6B3,3,same patient,True,True,agree
+DOC-9BD6B3,3,LVEF (±5),ok,ok,agree
+DOC-9BD6B3,3,diastolic grade,II,not_reported,disagree
+DOC-9BD6B3,3,HF named in doc,No,No,agree
+DOC-9BD6B3,3,HF type named,False,False,agree
+DOC-9BD6B3,3,symptoms/signs/therapy,True,True,agree
+DOC-9BD6B3,3,stage,stage_C,stage_B_only,disagree
+DOC-9BD6B3,3,card decision,Technically Limited Study,Reject,michal_uncertain
+DOC-AC0DB1,5,echo report,True,True,agree
+DOC-AC0DB1,5,same patient,True,True,agree
+DOC-AC0DB1,5,LVEF (±5),ok,ok,agree
+DOC-AC0DB1,5,diastolic grade,indeterminate,II,disagree
+DOC-AC0DB1,5,HF named in doc,Yes,No,disagree
+DOC-AC0DB1,5,HF type named,True,False,disagree
+DOC-AC0DB1,5,symptoms/signs/therapy,True,True,agree
+DOC-AC0DB1,5,stage,stage_C,stage_C,agree
+DOC-AC0DB1,5,card decision,Reject: more specific dx,Accept,disagree
+DOC-959F1B,4,echo report,True,True,agree
+DOC-959F1B,4,same patient,True,True,agree
+DOC-959F1B,4,LVEF (±5),ok,ok,agree
+DOC-959F1B,4,diastolic grade,normal,not_reported,disagree
+DOC-959F1B,4,HF named in doc,No,No,agree
+DOC-959F1B,4,HF type named,False,False,agree
+DOC-959F1B,4,symptoms/signs/therapy,True,True,agree
+DOC-959F1B,4,stage,no_cardiac_abnormality,stage_B_only,disagree
+DOC-959F1B,4,card decision,Reject,Reject,agree
+DOC-AA375A,5,echo report,True,True,agree
+DOC-AA375A,5,same patient,True,True,agree
+DOC-AA375A,5,LVEF (±5),ok,ok,agree
+DOC-AA375A,5,diastolic grade,II,III,disagree
+DOC-AA375A,5,HF named in doc,Yes,Yes,agree
+DOC-AA375A,5,HF type named,True,True,agree
+DOC-AA375A,5,symptoms/signs/therapy,True,False,disagree
+DOC-AA375A,5,stage,stage_C,stage_C,agree
+DOC-AA375A,5,card decision,Reject: more specific dx,Reject: more specific dx,agree
+DOC-2B4BE0,3,echo report,True,True,agree
+DOC-2B4BE0,3,same patient,True,True,agree
+DOC-2B4BE0,3,LVEF (±5),ok,ok,agree
+DOC-2B4BE0,3,diastolic grade,normal,normal,agree
+DOC-2B4BE0,3,HF named in doc,No,No,agree
+DOC-2B4BE0,3,HF type named,False,False,agree
+DOC-2B4BE0,3,symptoms/signs/therapy,True,True,agree
+DOC-2B4BE0,3,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-2B4BE0,3,card decision,Reject,Reject,agree
+DOC-C2902A,4,echo report,True,True,agree
+DOC-C2902A,4,same patient,True,True,agree
+DOC-C2902A,4,LVEF (±5),ok,ok,agree
+DOC-C2902A,4,diastolic grade,I,not_reported,disagree
+DOC-C2902A,4,HF named in doc,Uncertain,No,michal_uncertain
+DOC-C2902A,4,HF type named,False,False,agree
+DOC-C2902A,4,symptoms/signs/therapy,True,True,agree
+DOC-C2902A,4,stage,stage_C,stage_B_only,disagree
+DOC-C2902A,4,card decision,Technically Limited Study,Reject,michal_uncertain
+DOC-FA110D,4,echo report,True,True,agree
+DOC-FA110D,4,same patient,True,True,agree
+DOC-FA110D,4,LVEF (±5),ok,ok,agree
+DOC-FA110D,4,diastolic grade,I,I,agree
+DOC-FA110D,4,HF named in doc,No,No,agree
+DOC-FA110D,4,HF type named,False,False,agree
+DOC-FA110D,4,symptoms/signs/therapy,False,False,agree
+DOC-FA110D,4,stage,stage_B_only,stage_B_only,agree
+DOC-FA110D,4,card decision,Reject,Reject,agree
+DOC-0BB8A7,2,echo report,False,False,agree
+DOC-0BB8A7,2,same patient,True,True,agree
+DOC-0BB8A7,2,LVEF (±5),"(60.0, None)",ok,disagree
+DOC-0BB8A7,2,diastolic grade,normal,not_reported,disagree
+DOC-0BB8A7,2,HF named in doc,No,No,agree
+DOC-0BB8A7,2,HF type named,False,False,agree
+DOC-0BB8A7,2,symptoms/signs/therapy,True,True,agree
+DOC-0BB8A7,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-0BB8A7,2,card decision,Reject,Reject,agree
+DOC-5733A6,4,echo report,True,True,agree
+DOC-5733A6,4,same patient,True,True,agree
+DOC-5733A6,4,LVEF (±5),ok,ok,agree
+DOC-5733A6,4,diastolic grade,I,I,agree
+DOC-5733A6,4,HF named in doc,No,No,agree
+DOC-5733A6,4,HF type named,False,False,agree
+DOC-5733A6,4,symptoms/signs/therapy,False,False,agree
+DOC-5733A6,4,stage,stage_B_only,stage_B_only,agree
+DOC-5733A6,4,card decision,Reject,Reject,agree
+DOC-299AFA,5,echo report,True,True,agree
+DOC-299AFA,5,same patient,True,True,agree
+DOC-299AFA,5,LVEF (±5),ok,ok,agree
+DOC-299AFA,5,diastolic grade,II,III,disagree
+DOC-299AFA,5,HF named in doc,Yes,No,disagree
+DOC-299AFA,5,HF type named,True,True,agree
+DOC-299AFA,5,symptoms/signs/therapy,True,False,disagree
+DOC-299AFA,5,stage,stage_C,stage_C,agree
+DOC-299AFA,5,card decision,Reject: more specific dx,Reject: more specific dx,agree
+DOC-7F1E2E,3,echo report,True,True,agree
+DOC-7F1E2E,3,same patient,True,True,agree
+DOC-7F1E2E,3,LVEF (±5),ok,ok,agree
+DOC-7F1E2E,3,diastolic grade,indeterminate,indeterminate,agree
+DOC-7F1E2E,3,HF named in doc,Uncertain,No,michal_uncertain
+DOC-7F1E2E,3,HF type named,False,False,agree
+DOC-7F1E2E,3,symptoms/signs/therapy,True,True,agree
+DOC-7F1E2E,3,stage,stage_C,stage_B_only,disagree
+DOC-7F1E2E,3,card decision,Accept,Reject,disagree
+DOC-494249,1,echo report,False,False,agree
+DOC-494249,1,same patient,False,False,agree
+DOC-494249,1,LVEF (±5),ok,ok,agree
+DOC-494249,1,diastolic grade,normal,normal,agree
+DOC-494249,1,HF named in doc,No,No,agree
+DOC-494249,1,HF type named,False,False,agree
+DOC-494249,1,symptoms/signs/therapy,False,True,disagree
+DOC-494249,1,stage,no_cardiac_abnormality,not_echo_no_hf_evidence,disagree
+DOC-494249,1,card decision,Reject,Reject,agree
+DOC-BEFD9A,2,echo report,False,False,agree
+DOC-BEFD9A,2,same patient,True,True,agree
+DOC-BEFD9A,2,LVEF (±5),"(60.0, None)",ok,disagree
+DOC-BEFD9A,2,diastolic grade,normal,not_reported,disagree
+DOC-BEFD9A,2,HF named in doc,No,No,agree
+DOC-BEFD9A,2,HF type named,False,False,agree
+DOC-BEFD9A,2,symptoms/signs/therapy,True,True,agree
+DOC-BEFD9A,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-BEFD9A,2,card decision,Reject,Reject,agree
+DOC-A23BEC,3,echo report,True,True,agree
+DOC-A23BEC,3,same patient,True,True,agree
+DOC-A23BEC,3,LVEF (±5),ok,ok,agree
+DOC-A23BEC,3,diastolic grade,normal,normal,agree
+DOC-A23BEC,3,HF named in doc,No,No,agree
+DOC-A23BEC,3,HF type named,False,False,agree
+DOC-A23BEC,3,symptoms/signs/therapy,False,False,agree
+DOC-A23BEC,3,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-A23BEC,3,card decision,Reject,Reject,agree
+DOC-81D360,1,echo report,True,True,agree
+DOC-81D360,1,same patient,False,False,agree
+DOC-81D360,1,LVEF (±5),ok,ok,agree
+DOC-81D360,1,diastolic grade,I,I,agree
+DOC-81D360,1,HF named in doc,No,No,agree
+DOC-81D360,1,HF type named,False,False,agree
+DOC-81D360,1,symptoms/signs/therapy,False,False,agree
+DOC-81D360,1,stage,stage_B_only,stage_B_only,agree
+DOC-81D360,1,card decision,Reject,Reject,agree
+DOC-8CA85E,1,echo report,True,True,agree
+DOC-8CA85E,1,same patient,False,False,agree
+DOC-8CA85E,1,LVEF (±5),ok,ok,agree
+DOC-8CA85E,1,diastolic grade,II,not_reported,disagree
+DOC-8CA85E,1,HF named in doc,Yes,Yes,agree
+DOC-8CA85E,1,HF type named,True,False,disagree
+DOC-8CA85E,1,symptoms/signs/therapy,True,True,agree
+DOC-8CA85E,1,stage,stage_C,stage_C,agree
+DOC-8CA85E,1,card decision,Reject: more specific dx,Reject,disagree
+DOC-3A5C0F,2,echo report,False,False,agree
+DOC-3A5C0F,2,same patient,True,True,agree
+DOC-3A5C0F,2,LVEF (±5),ok,ok,agree
+DOC-3A5C0F,2,diastolic grade,not_reported,not_reported,agree
+DOC-3A5C0F,2,HF named in doc,No,No,agree
+DOC-3A5C0F,2,HF type named,False,False,agree
+DOC-3A5C0F,2,symptoms/signs/therapy,True,True,agree
+DOC-3A5C0F,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-3A5C0F,2,card decision,Reject,Reject,agree
+DOC-887F08,1,echo report,True,True,agree
+DOC-887F08,1,same patient,False,False,agree
+DOC-887F08,1,LVEF (±5),ok,ok,agree
+DOC-887F08,1,diastolic grade,normal,normal,agree
+DOC-887F08,1,HF named in doc,No,No,agree
+DOC-887F08,1,HF type named,False,False,agree
+DOC-887F08,1,symptoms/signs/therapy,True,True,agree
+DOC-887F08,1,stage,no_cardiac_abnormality,no_cardiac_abnormality,agree
+DOC-887F08,1,card decision,Reject,Reject,agree
+DOC-919406,2,echo report,False,False,agree
+DOC-919406,2,same patient,True,True,agree
+DOC-919406,2,LVEF (±5),ok,ok,agree
+DOC-919406,2,diastolic grade,not_reported,not_reported,agree
+DOC-919406,2,HF named in doc,No,No,agree
+DOC-919406,2,HF type named,False,False,agree
+DOC-919406,2,symptoms/signs/therapy,True,True,agree
+DOC-919406,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-919406,2,card decision,Reject,Reject,agree
+DOC-5CB95F,2,echo report,False,False,agree
+DOC-5CB95F,2,same patient,True,True,agree
+DOC-5CB95F,2,LVEF (±5),"(60.0, None)",ok,disagree
+DOC-5CB95F,2,diastolic grade,normal,not_reported,disagree
+DOC-5CB95F,2,HF named in doc,No,No,agree
+DOC-5CB95F,2,HF type named,False,False,agree
+DOC-5CB95F,2,symptoms/signs/therapy,True,True,agree
+DOC-5CB95F,2,stage,not_echo_no_hf_evidence,not_echo_no_hf_evidence,agree
+DOC-5CB95F,2,card decision,Reject,Reject,agree

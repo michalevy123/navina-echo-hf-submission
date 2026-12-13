@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-8AB421",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Penny Skinner",
+   "dob": "12/11/1943 (Age 82)",
+   "sex": "Female",
+   "mrn": "PT75573"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 62% | Normal",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "LVEF increased to 70% at peak.",
+    "value_as_written": "70%",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic findings to suggest heart failure; filling pressures remained normal at rest and with exercise.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "82-year-old female referred by Dr. Rachel Jones for exertional dyspnea.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Mild exertional dyspnea at peak, resolved within 3 minutes of recovery.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Consider noncardiac contributors to dyspnea, including pulmonary disease, anemia, deconditioning, and thyroid disorder.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic findings to suggest heart failure; filling pressures remained normal at rest and with exercise.",
+  "notes": "Normal exercise stress echo with preserved LVEF and normal filling pressures; the dyspnea is attributed to noncardiac contributors."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1647,
+  "output_tokens": 795,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

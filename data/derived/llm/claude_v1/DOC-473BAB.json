@@ -1,0 +1,99 @@
+{
+ "doc_id": "DOC-473BAB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Margaret Price",
+   "dob": "September 10, 1970 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT49030"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u2265 55%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global LV systolic function is moderately to severely reduced, with LVEF 30% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Suggest evaluation for ischemic and non-ischemic etiologies of LV dysfunction",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes furosemide 40 mg daily.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with moderately to severely reduced LV systolic function, LVEF 30%, global hypokinesis.",
+  "notes": "Report never uses the words heart failure, but shows reduced LVEF with elevated filling pressures. Restrictive inflow pattern is described without an explicit grade; grade III is inferred from the description."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1750,
+  "output_tokens": 886,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

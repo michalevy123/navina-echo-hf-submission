@@ -1,0 +1,120 @@
+{
+ "doc_id": "DOC-0B8E7C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "PRICE, JESSICA",
+   "dob": "1956-02-28 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT28926"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | \u2265 55%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Prior study for comparison: LVEF 30% on outside echocardiogram.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   },
+   {
+    "quote": "\u2265 55%",
+    "value_as_written": "\u2265 55%",
+    "value_pct_low": 55,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": 30,
+  "hf_mentions": [
+   {
+    "quote": "evaluation of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 25%, decreased from 30% on prior outside study.",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings consistent with decompensated heart failure; recommend diuretic optimization",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global systolic function, LVEF approximately 25%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function; mild to moderate tricuspid regurgitation.",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "worsening exertional dyspnea and bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "worsening exertional dyspnea and bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 25%, decreased from 30% on prior outside study.",
+  "notes": "Restrictive filling pattern is described without an explicit grade; diastolic grade III is inferred from the restrictive pattern. LV mildly increased wall thickness is not counted as LVH, since IVSd and LVPWd are near normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1930,
+  "output_tokens": 1138,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

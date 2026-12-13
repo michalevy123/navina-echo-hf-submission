@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-58E305",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Johnathan Jennings",
+   "dob": "05/23/1951 (Age 74)",
+   "sex": "Male",
+   "mrn": "PT98510"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF is approximately 25%.",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic cardiomyopathy.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with chronic systolic heart failure (HFrEF) due to ischemic cardiomyopathy.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global reduced systolic function is present.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Severely reduced LV systolic function, LVEF approximately 25%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Worsening exertional dyspnea and 2-pillow orthopnea over 3 weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Worsening exertional dyspnea and 2-pillow orthopnea over 3 weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely reduced LV systolic function, LVEF approximately 25%, with moderate to severe LV dilation, consistent with chronic systolic heart failure (HFrEF) due to ischemic cardiomyopathy.",
+  "notes": "RV function mildly reduced (TAPSE 1.4 cm) but rv_dysfunction not listed as it is mild; mild-moderate pulmonary hypertension noted."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2070,
+  "output_tokens": 1005,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

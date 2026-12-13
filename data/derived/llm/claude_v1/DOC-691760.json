@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-691760",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CARR, BRYAN",
+   "dob": "1942-02-25 (Age 84)",
+   "sex": "Male",
+   "mrn": "PT34111"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is visually estimated at LVEF 45-55%.",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF | 45-55% (visual estimate) | \u226552% (male)",
+    "value_as_written": "\u226552%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and bilateral ankle edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and bilateral ankle edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "LVEF 45-55% by visual estimate.",
+  "notes": "LVEF is a borderline range with limited endocardial definition; no diastolic grade or HF statement is given, though average E/e' is 13 and LA volume index is mildly increased."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1652,
+  "output_tokens": 655,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

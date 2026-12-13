@@ -1,0 +1,54 @@
+{
+ "doc_id": "DOC-39C547",
+ "extraction": {
+  "doc_type": "home_health_form",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MOYER, GARRETT",
+   "dob": "May 25, 1969 (Age 57)",
+   "sex": "Male",
+   "mrn": "PT67959"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "\u2610 Heart failure: not applicable",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Obesity, BMI 34.2",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": null,
+  "notes": "Home health intake after right TKA; not an echo report and no cardiac imaging data. Heart failure appears only as an unchecked education checklist item."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1575,
+  "output_tokens": 386,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

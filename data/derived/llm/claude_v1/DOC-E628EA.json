@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-E628EA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GARCIA, CHRISTOPHER",
+   "dob": "1965-04-03 (Age 60)",
+   "sex": "Male",
+   "mrn": "PT43798"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 60% | 55\u201365%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings consistent with chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "follow-up assessment of dyspnea on exertion and bilateral leg edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "follow-up assessment of dyspnea on exertion and bilateral leg edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Mr. Garcia is on an ACE inhibitor, a loop diuretic and an SGLT2 inhibitor.",
+    "drug_or_device": "loop diuretic"
+   },
+   {
+    "quote": "Mr. Garcia is on an ACE inhibitor, a loop diuretic and an SGLT2 inhibitor.",
+    "drug_or_device": "SGLT2 inhibitor"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History: Hypertension, type 2 diabetes mellitus, obesity.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure): impaired relaxation, grade II filling pattern, elevated filling pressures and left atrial enlargement.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1815,
+  "output_tokens": 859,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

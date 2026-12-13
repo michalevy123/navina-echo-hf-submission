@@ -1,0 +1,102 @@
+{
+ "doc_id": "DOC-E8CB76",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GRAVES, RICARDO",
+   "dob": "1945-09-19",
+   "sex": "Male",
+   "mrn": "PT68180"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "specifically heart failure",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "paroxysmal nocturnal dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 48 pg/mL",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2687,
+  "output_tokens": 725,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 28.5
+ }
+}

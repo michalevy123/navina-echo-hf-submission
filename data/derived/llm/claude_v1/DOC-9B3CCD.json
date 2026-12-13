@@ -1,0 +1,80 @@
+{
+ "doc_id": "DOC-9B3CCD",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Timothy Nelson",
+   "dob": "May 22, 1962 (Age 64)",
+   "sex": "Male",
+   "mrn": "PT80993"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "52\u201372%",
+    "value_as_written": "52\u201372%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: dyspnea on exertion, rule out structural heart disease.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Consider non-cardiac causes of dyspnea, including pulmonary, hematologic, and deconditioning etiologies.",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study.",
+  "notes": "Normal study; the exertional dyspnea has no structural cardiac explanation per the reader."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1711,
+  "output_tokens": 649,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

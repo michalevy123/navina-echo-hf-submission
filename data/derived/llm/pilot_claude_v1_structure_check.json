@@ -1,0 +1,28 @@
+{
+ "stats": {
+  "quotes": 131,
+  "quotes_verbatim": 131,
+  "ef_values": 29,
+  "ef_values_confirmed": 26,
+  "lvef_current": 14,
+  "lvef_current_consistent": 14
+ },
+ "bad_quotes": [],
+ "ef_miss": [
+  [
+   "DOC-47CC2B",
+   "Use with caution in patients with heart failure and an ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-8C13E5",
+   "Patients with LVEF below 30%, unstable cardiopulmonary conditions, or recent acute coronary syndrome warrant extra monitoring during and after administration.",
+   null
+  ],
+  [
+   "DOC-9188A4",
+   "limited experience in patients with ejection fraction below 40% and eGFR under 25 mL/min/1.73 m\u00b2",
+   null
+  ]
+ ]
+}

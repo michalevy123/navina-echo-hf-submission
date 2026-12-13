@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-D53250",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jessica Rodriguez",
+   "dob": "02/01/1959 (Age 67)",
+   "sex": "Female",
+   "mrn": "PT75087"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 60 % | 55-70 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Echocardiographic findings are consistent with persistent congestion in the setting of the patient's known heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Echocardiographic findings are consistent with persistent congestion in the setting of the patient's known heart failure.",
+  "notes": "Preserved LVEF (60%) with impaired relaxation, elevated filling pressures and LA enlargement, consistent with HFpEF physiology; no formal diastolic grade is stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1804,
+  "output_tokens": 867,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

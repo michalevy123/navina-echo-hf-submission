@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-7CAE71",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Chase, Jay",
+   "dob": "07/06/1944 (Age 81)",
+   "sex": "Male",
+   "mrn": "PT94317"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, COPD, and obesity.",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "History of hypertension, COPD, and obesity.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; no numeric EF reported and filling pressures indeterminate. Reader neither supports nor excludes HF."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1712,
+  "output_tokens": 584,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-D5856D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Heath, Gerald",
+   "dob": "07/13/1986 (Age 39)",
+   "sex": "Male",
+   "mrn": "PT46128"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF approximately 28% by biplane Simpson method.",
+    "value_as_written": "28%",
+    "value_pct_low": 28,
+    "value_pct_high": 28,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 28,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "mildly reduced systolic function (TAPSE 1.4 cm)",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Orthopnea reported.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Markedly dilated left ventricle with global hypokinesis and severely reduced LVEF of approximately 28%.",
+  "notes": "Diastolic grade III inferred from the restrictive-pattern mitral inflow; the report states no formal grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1574,
+  "output_tokens": 728,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

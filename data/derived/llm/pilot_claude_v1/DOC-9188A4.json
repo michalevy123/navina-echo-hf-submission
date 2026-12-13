@@ -1,0 +1,114 @@
+{
+ "doc_id": "DOC-9188A4",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Crystal Murphy",
+   "dob": "09/19/1955 (Age 71)",
+   "sex": "Female",
+   "mrn": "PT68167"
+  },
+  "ef_values": [
+   {
+    "quote": "limited experience in patients with ejection fraction below 40% and eGFR under 25 mL/min/1.73 m\u00b2",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "In patients with heart failure, SGLT2 inhibitors reduce the risk of cardiovascular death and hospitalization",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction and assess structure and filling pressures before initiation.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "Reports mild fatigue and occasional ankle swelling at end of day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports mild fatigue and occasional ankle swelling at end of day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Denies orthopnea, PND, chest pain, syncope, gross hematuria, foamy urine change, or NSAID use.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "Denies orthopnea, PND, chest pain, syncope, gross hematuria, foamy urine change, or NSAID use.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pedal edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Start an SGLT2 inhibitor (dapagliflozin 10 mg daily) for renal and cardiovascular protection, pending echo.",
+    "type": "other"
+   },
+   {
+    "quote": "evaluation and management of chronic kidney disease, stage 3b, with albuminuria",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "No echocardiogram on file.",
+  "notes": "Nephrology consult, not an echo; echo only ordered. The heart failure and EF text comes from an attached prescribing information excerpt, not patient findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1676,
+  "output_tokens": 1038,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "attempts": 1,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 5.4
+ }
+}

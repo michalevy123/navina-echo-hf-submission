@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-E48A45",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "THOMPSON, JONATHAN",
+   "dob": "1952-04-12 (Age 73)",
+   "sex": "Male",
+   "mrn": "PT37455"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade III diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight up 8 lb from baseline.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "the echocardiographic findings of elevated filling pressures, left atrial enlargement, and pulmonary hypertension with preserved ejection fraction correlate with his symptoms and support a cardiac cause of volume overload.",
+  "notes": "The report never uses the words heart failure, but the reader links the findings to symptoms and volume overload with preserved EF. Diuretic optimization is suggested; no current therapy is documented."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2060,
+  "output_tokens": 831,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

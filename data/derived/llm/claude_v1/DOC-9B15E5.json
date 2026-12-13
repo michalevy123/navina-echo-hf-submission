@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-9B15E5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Garrett, Donna",
+   "dob": "07/01/1943 (Age 82)",
+   "sex": "Female",
+   "mrn": "PT42431"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55 - 70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF of 60 to 65%",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with Grade I diastolic dysfunction (impaired relaxation)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "No chest pain, dyspnea, palpitations, syncope, or peripheral edema reported.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "No chest pain, dyspnea, palpitations, syncope, or peripheral edema reported.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",
+  "notes": "Grade I diastolic dysfunction with normal filling pressures and normal LVEF in an asymptomatic patient; no HF statement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1721,
+  "output_tokens": 726,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "doc_id": "DOC-7A3C18",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bryan Odom",
+   "dob": "December 29, 1981 (Age 44)",
+   "sex": "Male",
+   "mrn": "PT12915"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 26% | 52-72%",
+    "value_as_written": "26%",
+    "value_pct_low": 26,
+    "value_pct_high": 26,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF 25-30%, biplane 26%.",
+    "value_as_written": "25-30%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF remains at or below 35%",
+    "value_as_written": "35%",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 26,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known chronic systolic heart failure (HFrEF), chronic, NYHA class II-III, on guideline-directed medical therapy.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with known chronic systolic heart failure (HFrEF)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "severely reduced global systolic function, LVEF approximately 26%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "on guideline-directed medical therapy",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely dilated left ventricle with severely reduced global systolic function, LVEF approximately 26%, in keeping with known chronic systolic heart failure (HFrEF).",
+  "notes": "Restrictive filling pattern is described without an explicit grade; recorded as grade III. Prior echo 8 months ago is mentioned without an EF value."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1820,
+  "output_tokens": 1046,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

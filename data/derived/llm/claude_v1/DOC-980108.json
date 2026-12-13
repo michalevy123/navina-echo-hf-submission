@@ -1,0 +1,111 @@
+{
+ "doc_id": "DOC-980108",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "STEIN, WILLIAM",
+   "dob": "June 25, 1965 (Age 60)",
+   "sex": "Male",
+   "mrn": "PT44797"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u2265 52%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "\u2265 52%",
+    "value_as_written": "\u2265 52%",
+    "value_pct_low": 52,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) of ischemic etiology",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 30%, and moderate LV dilatation.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global systolic function with LVEF 30% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade II diastolic filling abnormality.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea at one block and 2-pillow orthopnea.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Reports exertional dyspnea at one block and 2-pillow orthopnea.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 30%, and moderate LV dilatation.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1847,
+  "output_tokens": 981,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

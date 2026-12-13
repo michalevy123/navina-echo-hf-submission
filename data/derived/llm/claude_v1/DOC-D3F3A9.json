@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-D3F3A9",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Craig Smith",
+   "dob": "August 2, 1961 (Age 64)",
+   "sex": "Male",
+   "mrn": "PT65463"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62% | 52 to 72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Visual estimate of LVEF is 60 to 65%, concordant with the biplane measurement.",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Patients with an LVEF below 30%, or an ejection fraction of 35% or less with recent decompensation",
+    "value_as_written": "30%; 35%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Exertional dyspnea, evaluation of LV function and valves.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Normal diastolic function and normal estimated left atrial pressure.",
+  "notes": "The safety text about ultrasound enhancing agents is boilerplate and mentions low EF and congestive symptoms, but does not apply to this patient. Study is normal; reader suggests non-cardiac causes of dyspnea."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2090,
+  "output_tokens": 728,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "doc_id": "DOC-E61F2D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MOORE, ANDREW",
+   "dob": "1964-03-13 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT93636"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52-72%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF is severely reduced, estimated 25-35% (biplane 30%).",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate with biplane 30%"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "61-year-old man with ischemic cardiomyopathy and chronic HFrEF, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in the setting of known ischemic cardiomyopathy and chronic HFrEF, NYHA class II.",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Grade II diastolic filling pattern with elevated estimated LV filling pressure.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   },
+   {
+    "quote": "LVEF is severely reduced, estimated 25-35% (biplane 30%).",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Current symptoms: exertional dyspnea after two flights of stairs",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Continue guideline-directed medical therapy per Dr. Evans; consider optimization of dosing as tolerated.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated LV with severely reduced global function, LVEF 25-35% (biplane 30%), in the setting of known ischemic cardiomyopathy and chronic HFrEF, NYHA class II.",
+  "notes": "Echo report with consistent HFrEF findings; ICD candidacy evaluation recommended. The 'global hypokinesis' tag reflects the 'severely reduced global function' wording alongside regional akinesis."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2131,
+  "output_tokens": 1075,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

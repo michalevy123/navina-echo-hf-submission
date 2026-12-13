@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-4A8E11",
+ "labels": {
+  "echo_report": "No",
+  "same_patient": "Yes",
+  "lvef_pct": null,
+  "diastolic_grade": "Not reported",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "Not assessable",
+  "insight_level": "0",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "This document is a nephrology consultation note rather than a resting echocardiogram report."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1849,
+  "output_tokens": 90,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "doc_id": "DOC-11A2C8",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "LONG, DONALD",
+   "dob": "September 2, 1979 (Age 46)",
+   "sex": "Male",
+   "mrn": "PT30604"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 28% | \u226552% (male)",
+    "value_as_written": "28%",
+    "value_pct_low": 28,
+    "value_pct_high": 28,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF 25\u201330%.",
+    "value_as_written": "25\u201330%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "\u226552% (male)",
+    "value_as_written": "\u226552%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 28,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight gain of approximately 6 lb over two weeks.",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with global hypokinesis and severely reduced LVEF of approximately 28%. Findings are consistent with heart failure.",
+  "notes": "Restrictive filling pattern with elevated left atrial pressure; no diastolic grade stated. Small pericardial effusion is not significant."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1760,
+  "output_tokens": 916,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

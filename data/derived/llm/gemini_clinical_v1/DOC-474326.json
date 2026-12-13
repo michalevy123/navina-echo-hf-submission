@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-474326",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 62,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "No abnormality",
+  "insight_level": "1",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "Normal echocardiogram with no structural or functional cardiac abnormalities to explain the patient's dyspnea."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1886,
+  "output_tokens": 93,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

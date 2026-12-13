@@ -1,0 +1,99 @@
+{
+ "doc_id": "DOC-91F3A4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Coleman, Jean",
+   "dob": "10/17/1978 (Age 46)",
+   "sex": "Female",
+   "mrn": "PT77211"
+  },
+  "ef_values": [
+   {
+    "quote": "Estimated LVEF is 30% by biplane Simpson method.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is globally reduced LV systolic function with diffuse hypokinesis",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Dilated left ventricle with severely reduced LV systolic function, LVEF approximately 30%, global hypokinesis.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Ms. Coleman is currently on furosemide 40 mg daily with limited symptomatic improvement.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with severely reduced LV systolic function, LVEF approximately 30%, global hypokinesis.",
+  "notes": "Report never uses the words heart failure, but findings (LVEF 30%, elevated filling pressures, plethoric IVC) with symptoms and furosemide are strongly suggestive. Diastolic grade is not explicitly stated; restrictive-pattern inflow was mapped to grade III."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1728,
+  "output_tokens": 949,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

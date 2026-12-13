@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-7C14A2",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MOSS, JESSICA",
+   "dob": "October 7, 1977 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT10994"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 52% | 54-74%",
+    "value_as_written": "52%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated at 50-55% and consistent with the biplane calculation",
+    "value_as_written": "50-55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "the findings could reflect possible early heart failure (preserved to mildly reduced function) versus deconditioning",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "may represent possible mild diastolic dysfunction (grade I pattern) versus age-related change",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction, indeterminate by current criteria.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and fatigue over the past several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "exertional dyspnea and fatigue over the past several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "possible early heart failure (preserved to mildly reduced function) versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Clinical correlation is needed: the findings could reflect possible early heart failure (preserved to mildly reduced function) versus deconditioning.",
+  "notes": "Reader is equivocal: HF is raised only as a possibility versus deconditioning, and the echo cannot distinguish them. No BNP value is reported; one is recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1492,
+  "output_tokens": 957,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "doc_id": "DOC-658647",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Sharon Phillips",
+   "dob": "08/27/1979 (Age 45)",
+   "sex": "Female",
+   "mrn": "PT79598"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF estimated at 62% by biplane Simpson method.",
+    "value_as_written": "62%",
+    "value_pct_low": 62.0,
+    "value_pct_high": 62.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Dyspnea on exertion, evaluation for cardiac etiology.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "shortness of breath",
+    "quote": "several months of progressive exertional shortness of breath.",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2573,
+  "output_tokens": 536,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 14.6
+ }
+}

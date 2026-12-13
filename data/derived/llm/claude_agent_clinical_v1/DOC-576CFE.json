@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-576CFE",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 50,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "No abnormality",
+  "insight_level": "0",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "Technically limited study (visual LVEF 45-55%) with symptoms only and no other structural or functional finding."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-B550F1",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "BEAN, CHRISTINE",
+   "dob": "1986-11-04 (Age 39)",
+   "sex": "Female",
+   "mrn": "PT67940"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55\u201370%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF of 60\u201365%, consistent with the biplane measurement",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "a baseline left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Use is not recommended in patients with heart failure or a baseline left ventricular ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "The patient does not have heart failure, and her LVEF is well above the 40% threshold cited in the warning text.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "She is asymptomatic, with no dyspnea, orthopnea, edema or palpitations.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She is asymptomatic, with no dyspnea, orthopnea, edema or palpitations.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "She is asymptomatic, with no dyspnea, orthopnea, edema or palpitations.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "The patient does not have heart failure, and her LVEF is well above the 40% threshold cited in the warning text.",
+  "notes": "Baseline echo before trastuzumab-based therapy; the heart failure wording in the medication warning text is drug-label boilerplate, not a patient finding."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1781,
+  "output_tokens": 924,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "doc_id": "DOC-549198",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Melton, Clifford",
+   "dob": "07/30/1970 (Age 55)",
+   "sex": "Male",
+   "mrn": "PT55372"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62% | 52 - 72",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "an LVEF below 30% or an ejection fraction of 35% or less with clinical instability",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction of 35% or less with clinical instability",
+    "value_as_written": "35%",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Normal diastolic function.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Shelby Lopez for exertional dyspnea and hypertension",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal filling pressures.",
+  "notes": "The ejection fraction values of 30% and 35% come from the ultrasound enhancing agent safety text, not from this patient's study. The study is normal, with exertional dyspnea as the indication."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1892,
+  "output_tokens": 730,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

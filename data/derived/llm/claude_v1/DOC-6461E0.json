@@ -1,0 +1,67 @@
+{
+ "doc_id": "DOC-6461E0",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HAMILTON, ALLEN",
+   "dob": "1962-08-14 (Age 64)",
+   "sex": "Male",
+   "mrn": "PT57338"
+  },
+  "ef_values": [
+   {
+    "quote": "Left ventricular ejection fraction is estimated visually at 45-55%.",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and fatigue over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "evaluation of exertional dyspnea and fatigue over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Left ventricular ejection fraction visually estimated at 45-55%; quantitative biplane measurement not obtained due to suboptimal endocardial definition.",
+  "notes": "LVEF is only a visual estimate range (45-55%) because biplane Simpson was not obtained; midpoint used. No diastolic grade is stated, though E/e' 10 and E/A 1.1 are reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1773,
+  "output_tokens": 615,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

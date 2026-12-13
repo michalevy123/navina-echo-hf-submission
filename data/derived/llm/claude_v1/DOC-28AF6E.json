@@ -1,0 +1,104 @@
+{
+ "doc_id": "DOC-28AF6E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JACKSON, TINA",
+   "dob": "1977-11-17 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT66130"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 54-74%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall LV systolic function is moderately to severely depressed, with LVEF approximately 30% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "RV systolic function is mildly reduced (TAPSE 1.5 cm).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Presenting complaints are exertional dyspnea, orthopnea and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Presenting complaints are exertional dyspnea, orthopnea and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Presenting complaints are exertional dyspnea, orthopnea and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consistent with elevated right-sided pressures and volume overload.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide 40 mg daily, with recent dose escalation.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with moderately to severely reduced global LV systolic function, LVEF approximately 30%.",
+  "notes": "Report never uses the words heart failure, but shows LVEF 30%, elevated filling pressures and persistent congestion on furosemide. Diastolic grade not explicitly stated; restrictive pattern recorded as III."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1860,
+  "output_tokens": 965,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

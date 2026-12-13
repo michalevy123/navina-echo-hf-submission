@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-95FCAE",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "No",
+  "lvef_pct": 62,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "Not assessable",
+  "insight_level": "DQ",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "The date of birth in the report (08/06/1979) does not match the patient's date of birth (1947-01-05)."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 1918,
+  "output_tokens": 164,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

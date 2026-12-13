@@ -1,0 +1,82 @@
+{
+ "doc_id": "DOC-3C314E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Angela Esparza",
+   "dob": "06/08/1952 (Age 73)",
+   "sex": "Female",
+   "mrn": "PT53358"
+  },
+  "ef_values": [
+   {
+    "quote": "Visual and biplane LVEF 62%, with no evidence of systolic dysfunction.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "with no evidence of systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "No diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Exertional dyspnea and fatigue, evaluation of LV function.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Indication: Exertional dyspnea and fatigue, evaluation of LV function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No structural or functional cardiac cause identified for Ms. Esparza's dyspnea on this study.",
+  "notes": "Normal study; mild septal thickening only, not counted as LVH. Reader does not mention heart failure explicitly."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1734,
+  "output_tokens": 670,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

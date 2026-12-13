@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-28C271",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CONTRERAS, AUSTIN",
+   "dob": "February 15, 1946 (Age 79)",
+   "sex": "Male",
+   "mrn": "PT33764"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "evaluation of known heart failure, on furosemide",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in a patient with known heart failure",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "Recent admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Recent admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Recent admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Recent admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "evaluation of known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Echocardiographic findings of elevated left-sided filling pressure (E/e' 16, LA volume index 46 mL/m\u00b2) in a patient with known heart failure.",
+  "notes": "Preserved LVEF 60% with elevated filling pressures, LVH and LA enlargement, consistent with HF with preserved EF; no diastolic grade explicitly stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1791,
+  "output_tokens": 851,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

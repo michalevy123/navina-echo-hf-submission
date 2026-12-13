@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-BDC49E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Steve Miller",
+   "dob": "07/20/1979 (Age 46)",
+   "sex": "Male",
+   "mrn": "PT30891"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52-72%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, on furosemide, with a recent admission for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with the clinical history of heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Persistent exertional dyspnea and lower extremity edema prior to admission.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Persistent exertional dyspnea and lower extremity edema prior to admission.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "with a recent admission for volume overload",
+    "assertion": "historical",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Hypertension, obesity (BMI 33).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Elevated left-sided filling pressures with impaired relaxation pattern and moderate left atrial enlargement, in keeping with the clinical history of heart failure.",
+  "notes": "Preserved EF (60%) with elevated filling pressures, LVH and LA enlargement, consistent with HFpEF physiology; no explicit diastolic grade given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1711,
+  "output_tokens": 789,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

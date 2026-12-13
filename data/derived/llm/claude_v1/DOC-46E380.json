@@ -1,0 +1,128 @@
+{
+ "doc_id": "DOC-46E380",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Anthony Marshall",
+   "dob": "August 3, 1971 (Age 54)",
+   "sex": "Male",
+   "mrn": "PT21225"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 26% | 52-72%",
+    "value_as_written": "26%",
+    "value_pct_low": 26,
+    "value_pct_high": 26,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF 26% by biplane Simpson, consistent with severely reduced systolic function.",
+    "value_as_written": "26%",
+    "value_pct_low": 26,
+    "value_pct_high": 26,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 26,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with ischemic cardiomyopathy",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Indication: Chronic heart failure, follow-up of LV function.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 26%",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with severely reduced systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive-pattern filling with markedly impaired relaxation (septal e' 4 cm/s)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "suggesting elevated right atrial pressure and volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "on guideline-directed medical therapy",
+    "drug_or_device": "guideline-directed medical therapy"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 26%, with global hypokinesis and regional akinesis of the anteroseptal, anterior and apical segments, compatible with ischemic cardiomyopathy.",
+  "notes": "Diastolic grade III inferred from the report's restrictive-pattern filling; no grade is explicitly stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2072,
+  "output_tokens": 1206,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

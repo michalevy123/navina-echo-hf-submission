@@ -1,0 +1,122 @@
+{
+ "doc_id": "DOC-72576E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TUCKER, DENNIS",
+   "dob": "July 25, 1941 (Age 83)",
+   "sex": "Male",
+   "mrn": "PT25932"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52-72%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 25-35% by biplane Simpson (30% calculated)",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "52-72%",
+    "value_as_written": "52-72%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of ischemic cardiomyopathy with chronic HFrEF, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with known chronic HFrEF",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Continue optimization of guideline-directed therapy for chronic HFrEF, NYHA class II, per Dr. Smith.",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global LV performance with LVEF approximately 25-35% by biplane Simpson",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "consistent with elevated LV filling pressure (grade II pattern)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports stable exertional dyspnea with no interval hospitalization.",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on guideline-directed medical therapy.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Ischemic cardiomyopathy with dilated LV and severely reduced LVEF, approximately 30% (range 25-35%), consistent with known chronic HFrEF.",
+  "notes": "Report says findings are unchanged from a prior study per clinical record, but no prior LVEF is given. Mild-to-moderate MR is below the moderate-or-worse threshold."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2014,
+  "output_tokens": 1094,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

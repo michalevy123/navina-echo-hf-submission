@@ -1,0 +1,109 @@
+{
+ "doc_id": "DOC-E4BEE7",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JOHNSON, KATHRYN",
+   "dob": "November 22, 1962 (Age 63)",
+   "sex": "Female",
+   "mrn": "PT16666"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic function with estimated LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55-70%",
+    "value_as_written": "55-70%",
+    "value_pct_low": 55,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "indicate a congestive, elevated-filling-pressure state with preserved ejection fraction physiology",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings represent Grade III diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "4 kg weight gain.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, type 2 diabetes mellitus and obesity (BMI 34).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the patient's reported dyspnea and edema and indicate a congestive, elevated-filling-pressure state with preserved ejection fraction physiology.",
+  "notes": "The report does not use the words 'heart failure'; the reader describes a congestive, elevated-filling-pressure state with preserved EF. No natriuretic peptide value is reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1821,
+  "output_tokens": 984,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

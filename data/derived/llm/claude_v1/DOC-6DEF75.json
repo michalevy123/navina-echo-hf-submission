@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-6DEF75",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Thomas, Chelsea",
+   "dob": "01/04/1941 (Age 85)",
+   "sex": "Female",
+   "mrn": "PT64078"
+  },
+  "ef_values": [
+   {
+    "quote": "EF (Teichholz) | 0.62 | 0.55-0.70",
+    "value_as_written": "0.62",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "Teichholz"
+   },
+   {
+    "quote": "EF (biplane Simpson) | 0.60 | 0.55-0.70",
+    "value_as_written": "0.60",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "ejection fraction estimated at 0.60-0.62 by Teichholz and biplane methods",
+    "value_as_written": "0.60-0.62",
+    "value_pct_low": 60,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "Teichholz and biplane"
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Andrea Clark for evaluation of exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "consider pulmonary, anemia and deconditioning evaluation per clinical judgment",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Echocardiographic findings do not explain the reported dyspnea; consider pulmonary, anemia and deconditioning evaluation per clinical judgment.",
+  "notes": "Normal study; no heart failure mentioned explicitly. Borderline septal thickness (IVSd 1.0 cm) not classified as LVH."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1638,
+  "output_tokens": 781,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

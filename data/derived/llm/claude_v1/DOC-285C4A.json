@@ -1,0 +1,86 @@
+{
+ "doc_id": "DOC-285C4A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Gary Lopez",
+   "dob": "June 29, 1974 (Age 51)",
+   "sex": "Male",
+   "mrn": "PT61413"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 58%, estimated range 55-60%.",
+    "value_as_written": "58%",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Global systolic function is normal with LVEF 58%, estimated range 55-60%.",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "possible diastolic dysfunction cannot be excluded",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and mild bilateral ankle edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and mild bilateral ankle edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.",
+  "notes": "Normal LVEF and normal filling indices (E/e' 9.6, LAVI 32, TR 2.3 m/s) with discordant diastolic parameters; no HF statement. BNP/NT-proBNP suggested but none reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1687,
+  "output_tokens": 770,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

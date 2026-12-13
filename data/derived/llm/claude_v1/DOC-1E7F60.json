@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-1E7F60",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RICHARDSON, CHRISTOPHER",
+   "dob": "December 9, 1968 (Age 57)",
+   "sex": "Male",
+   "mrn": "PT90616"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this examination.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Presenting symptoms include exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Presenting symptoms include exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "BMI 38.5.",
+    "type": "obesity"
+   },
+   {
+    "quote": "History of hypertension and COPD.",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this examination.",
+  "notes": "Technically limited study; numeric EF not reported and filling pressures indeterminate. Repeat with contrast and natriuretic peptide levels recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1538,
+  "output_tokens": 602,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

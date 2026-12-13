@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-C2C7C0",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Holly Fleming",
+   "dob": "06/05/1986 (Age 40)",
+   "sex": "Female",
+   "mrn": "PT32170"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic performance, LVEF 60-65% by biplane Simpson.",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Peak LVEF visually estimated at 70% or greater.",
+    "value_as_written": "70% or greater",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic findings to suggest heart failure.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "40-year-old female referred by Dr. Katherine Wright for exertional dyspnea.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Mild dyspnea at peak exertion, proportionate to workload, resolving within 3 minutes of recovery.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Reason for termination | Fatigue and achievement of target heart rate",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "pulmonary function testing, anemia and thyroid evaluation, deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic findings to suggest heart failure. Filling pressures normal at rest and with exercise.",
+  "notes": "Exercise stress echo with normal resting and peak findings; dyspnea judged proportionate to workload."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1672,
+  "output_tokens": 846,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

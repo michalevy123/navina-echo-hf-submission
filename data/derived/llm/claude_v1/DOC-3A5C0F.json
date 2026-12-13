@@ -1,0 +1,119 @@
+{
+ "doc_id": "DOC-3A5C0F",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Appended prescribing information excerpt (drug label warnings and precautions) after the consultation note.",
+  "patient_in_document": {
+   "name": "JOHNSON, SAVANNAH",
+   "dob": "August 1, 1949 (Age 75)",
+   "sex": "Female",
+   "mrn": "PT76329"
+  },
+  "ef_values": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were not well represented in some trials",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were not well represented in some trials",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction given edema",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "She reports mild fatigue and bilateral ankle swelling that is worse in the evening.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "She reports mild fatigue and bilateral ankle swelling that is worse in the evening.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, PND, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "She denies orthopnea, PND, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to the mid-shin bilaterally.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs clear bilaterally.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic and hypertensive kidney disease.",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Lower extremity edema may be related to amlodipine versus a cardiac contribution.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "No echocardiogram results are available at this time.",
+  "notes": "Nephrology consult, not an echo report; echo only ordered, no results. Appended drug label text mentions HF and EF <40% as boilerplate, not about this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1624,
+  "output_tokens": 1043,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

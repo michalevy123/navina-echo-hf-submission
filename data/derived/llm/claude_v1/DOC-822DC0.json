@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-822DC0",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "VARGAS, PAUL",
+   "dob": "1956-01-03 (Age 70)",
+   "sex": "Male",
+   "mrn": "PT59800"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 61% | 52 - 72%",
+    "value_as_written": "61%",
+    "value_pct_low": 61,
+    "value_pct_high": 61,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Mr. Vargas is asymptomatic: no dyspnea, chest pain, palpitations, syncope, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Mr. Vargas is asymptomatic: no dyspnea, chest pain, palpitations, syncope, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Left atrial filling pressure is estimated to be normal.",
+  "notes": "Grade I diastolic dysfunction with normal filling pressures in an asymptomatic patient; no HF statement is made in the report."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1739,
+  "output_tokens": 646,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

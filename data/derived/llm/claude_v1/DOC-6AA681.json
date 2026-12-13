@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-6AA681",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "BROWN, VANESSA",
+   "dob": "1977-10-27 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT25058"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF is approximately 30% by biplane Simpson method.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is global hypokinesis with severely reduced LV systolic function.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consistent with volume overload despite current diuretic therapy",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Ms. Brown is currently on furosemide and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic) and spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Moderately dilated LV with severely reduced LV systolic function, LVEF approximately 30%, global hypokinesis.",
+  "notes": "Report never uses the words heart failure, but findings (LVEF 30%, elevated filling pressures, volume overload on diuretics) are strongly suggestive. Diastolic grade is inferred from the restrictive filling pattern described, not stated as a grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1811,
+  "output_tokens": 805,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

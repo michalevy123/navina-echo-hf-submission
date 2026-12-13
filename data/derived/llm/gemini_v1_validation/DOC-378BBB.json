@@ -1,0 +1,72 @@
+{
+ "doc_id": "DOC-378BBB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ramirez, Peggy",
+   "dob": "02/14/1978",
+   "sex": "Female",
+   "mrn": "PT26153"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF 60\u201365% by visual estimate",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Mother with heart failure diagnosed in her late 70s",
+    "assertion": "family_history"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "palpitations",
+    "quote": "palpitations, occasional, self-limited",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness, and function.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2635,
+  "output_tokens": 563,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 88.8
+ }
+}

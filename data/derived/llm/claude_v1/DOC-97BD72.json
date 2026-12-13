@@ -1,0 +1,97 @@
+{
+ "doc_id": "DOC-97BD72",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HARPER, BENJAMIN",
+   "dob": "1984-08-19 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT73127"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52-72",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, diagnosed 2024",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, with echocardiographic evidence of elevated filling pressures.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with reduced septal and lateral e' velocities.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "reassessment of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "reassessment of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on lisinopril, spironolactone, and furosemide.",
+    "drug_or_device": "spironolactone (MRA) and furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 36)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, with echocardiographic evidence of elevated filling pressures.",
+  "notes": "Mild pulmonary hypertension and plethoric IVC with RA pressure 15 mmHg also reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1722,
+  "output_tokens": 859,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-F72834",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Terry Boone",
+   "dob": "05/07/1940 (Age 86)",
+   "sex": "Male",
+   "mrn": "PT54019"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 58%.",
+    "value_as_written": "58%",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of known heart failure, maintained on furosemide, with a recent hospital admission for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with the clinical history of heart failure and recent volume overload.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Mr. Boone reports ongoing exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Mr. Boone reports ongoing exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "with a recent hospital admission for volume overload.",
+    "assertion": "historical",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "History of known heart failure, maintained on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease stage 3",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with elevated filling pressures (average E/e' 18) and moderate left atrial enlargement, in keeping with the clinical history of heart failure and recent volume overload.",
+  "notes": "Preserved EF with elevated filling pressures, consistent with HFpEF physiology; no formal diastolic grade stated. Atrial fibrillation and CKD are confounders."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1804,
+  "output_tokens": 839,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

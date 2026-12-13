@@ -1,0 +1,67 @@
+{
+ "doc_id": "DOC-18132A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "LEWIS, SHERRY",
+   "dob": "1961-07-24 (Age 64)",
+   "sex": "Female",
+   "mrn": "PT27169"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF visually estimated at 45-55%, with limited endocardial definition.",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "Fatigue and exertional dyspnea, evaluation of LV function.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Fatigue and exertional dyspnea, evaluation of LV function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings do not suggest elevated left atrial filling pressure.",
+  "notes": "LVEF is a limited-quality visual estimate spanning 45-55% (borderline, straddling the lower normal limit); no contrast used. No HF statement and no diastolic grade given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1643,
+  "output_tokens": 572,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

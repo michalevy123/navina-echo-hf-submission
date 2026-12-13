@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-FBC1F4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hodge, Francis",
+   "dob": "12/08/1959 (Age 66)",
+   "sex": "Male",
+   "mrn": "PT20943"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52-72%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are in keeping with the clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "reassessment of chronic diastolic (congestive) heart failure",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "with exertional dyspnea and intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, type 2 diabetes mellitus, and obesity (BMI 33)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are in keeping with the clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+  "notes": "HFpEF: LVEF 60% with Grade II diastolic dysfunction, elevated filling pressures (E/e' 16), and LA enlargement. No natriuretic peptide value is reported; NT-proBNP is only recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1763,
+  "output_tokens": 803,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-848BC4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jones, Sherri",
+   "dob": "04/29/1945 (Age 81)",
+   "sex": "Female",
+   "mrn": "PT25154"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Hypertension, COPD, obesity (BMI 36).",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "Hypertension, COPD, obesity (BMI 36).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; EF not numerically reported and diastolic function not assessed. Repeat with contrast recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1633,
+  "output_tokens": 590,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

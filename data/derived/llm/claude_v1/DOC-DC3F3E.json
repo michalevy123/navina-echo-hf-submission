@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-DC3F3E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GRANT, MIRANDA",
+   "dob": "May 10, 1960 (Age 65)",
+   "sex": "Female",
+   "mrn": "PT73447"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 54\u201374%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 60\u201365%, consistent with the biplane measurement",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Use is not recommended in patients with a left ventricular ejection fraction below 40% unless in a monitored setting.",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Dronedarone is contraindicated in patients with symptomatic heart failure with recent decompensation requiring hospitalization",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "in patients with NYHA Class IV heart failure",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure or structural substrate for the contraindications listed in the supplied medication warning.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "She has no history of dyspnea, edema, or hospitalization for decompensated cardiac disease.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "She has no history of dyspnea, edema, or hospitalization for decompensated cardiac disease.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure or structural substrate for the contraindications listed in the supplied medication warning.",
+  "notes": "Medication warning text about dronedarone and heart failure is template/drug-label text, not a finding for this patient. Normal study with LVEF 62%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1704,
+  "output_tokens": 934,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

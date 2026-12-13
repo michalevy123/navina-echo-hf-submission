@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-AFE625",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "SMITH, CHRISTINA",
+   "dob": "1975-02-27 (Age 50)",
+   "sex": "Female",
+   "mrn": "PT58580"
+  },
+  "ef_values": [
+   {
+    "quote": "EF (Teichholz) | 0.62 | 0.55-0.70",
+    "value_as_written": "0.62",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "Teichholz"
+   },
+   {
+    "quote": "EF (biplane Simpson) | 0.60 | 0.54-0.74",
+    "value_as_written": "0.60",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Normal diastolic function with normal mitral inflow pattern and E/e' ratio.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "Palpitations and exertional fatigue; evaluation of cardiac structure and function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function and normal filling pressures.",
+  "notes": "Normal study with preserved EF and no HF statement; exertional fatigue is the only HF-type symptom listed."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1446,
+  "output_tokens": 651,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

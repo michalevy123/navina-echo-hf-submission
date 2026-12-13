@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-8E119E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Carrie Harris",
+   "dob": "07/24/1985 (Age 39)",
+   "sex": "Female",
+   "mrn": "PT46197"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, LVEF 62% by biplane Simpson.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Heart failure is not supported by this study.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "39-year-old woman with exertional dyspnea for approximately 3 months",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Suggest evaluation for noncardiac causes (pulmonary, anemia, thyroid, deconditioning)",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure. Heart failure is not supported by this study.",
+  "notes": "Normal echocardiogram with normal LVEF and diastolic function; exertional dyspnea is not explained by cardiac findings. Mimics listed are only suggestions for workup, not documented diagnoses."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1734,
+  "output_tokens": 635,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

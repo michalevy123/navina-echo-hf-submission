@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-4A8E11",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Monroe, Cristian",
+   "dob": "12/03/1959",
+   "sex": "Male",
+   "mrn": "PT13408"
+  },
+  "ef_values": [
+   {
+    "quote": "ejection fraction below 40%",
+    "value_as_written": "40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were under-represented",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "rule out systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "mild exertional dyspnea on one flight of stairs",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "occasional ankle swelling in the evening",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pitting edema at the ankles",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3b",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "obesity",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction given dyspnea and edema before initiating therapy.",
+  "notes": "This document is a nephrology consult note; transthoracic echocardiogram results are pending."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2540,
+  "output_tokens": 752,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 49.2
+ }
+}

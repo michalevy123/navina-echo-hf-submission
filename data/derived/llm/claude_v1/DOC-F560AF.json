@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-F560AF",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Kaufman, Howard",
+   "dob": "09/08/1983 (Age 42)",
+   "sex": "Male",
+   "mrn": "PT81314"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Presenting symptoms of exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Presenting symptoms of exertional dyspnea and lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of obesity and COPD.",
+    "type": "obesity"
+   },
+   {
+    "quote": "History of obesity and COPD.",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; EF not quantified and filling pressures not estimable. Reader gives an indeterminate HF statement, neither supporting nor refuting HF."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1562,
+  "output_tokens": 584,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

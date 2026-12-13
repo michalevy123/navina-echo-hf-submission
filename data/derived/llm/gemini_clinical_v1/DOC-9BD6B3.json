@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-9BD6B3",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": null,
+  "diastolic_grade": "Not reported",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Uncertain",
+  "acuity": "NA",
+  "rationale": "Technically limited study with mild structural abnormalities and dilated IVC in a patient with symptoms of heart failure."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 1760,
+  "output_tokens": 143,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

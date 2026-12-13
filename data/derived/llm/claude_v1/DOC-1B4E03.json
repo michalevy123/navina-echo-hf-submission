@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-1B4E03",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Joshua Black",
+   "dob": "11/24/1986 (Age 38)",
+   "sex": "Male",
+   "mrn": "PT85025"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52\u201372",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Global LV function is moderately to severely reduced, LVEF 25\u201335% (biplane Simpson 30%).",
+    "value_as_written": "25\u201335%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of ischemic cardiomyopathy with chronic HFrEF, NYHA class II.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings fit chronic HFrEF, NYHA class II.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global LV function is moderately to severely reduced, LVEF 25\u201335% (biplane Simpson 30%).",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Complains of exertional dyspnea after two flights of stairs, no syncope.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on GDMT.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings fit chronic HFrEF, NYHA class II.",
+  "notes": "Report says diastolic grade is not given, though E/e' 16 and elevated LA filling pressure are stated. The Doppler section calls the IVC normal while the measurements list 1.9 cm with >50% collapse."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1855,
+  "output_tokens": 878,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

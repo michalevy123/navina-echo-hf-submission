@@ -1,0 +1,109 @@
+{
+ "doc_id": "DOC-8E7224",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GREEN, OMAR",
+   "dob": "1948-04-25 (Age 77)",
+   "sex": "Male",
+   "mrn": "PT82399"
+  },
+  "ef_values": [
+   {
+    "quote": "an ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Clinical trials of dapagliflozin in patients with heart failure enrolled patients with NYHA class II-IV symptoms",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Order transthoracic echocardiogram to rule out systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "He reports mild exertional fatigue and occasional ankle swelling by evening.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "occasional ankle swelling by evening",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, PND, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "He denies orthopnea, PND, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pedal edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "evaluation of chronic kidney disease, stage 3b with albuminuria",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Given his coronary disease, exertional fatigue, and edema, I would like to confirm cardiac function before adding further therapy.",
+  "notes": "Nephrology consult ordering an echo; no echo results. The EF below 40% text is from SGLT2 inhibitor prescribing information, not this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1850,
+  "output_tokens": 899,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

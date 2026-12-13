@@ -1,0 +1,49 @@
+{
+ "doc_id": "DOC-69D545",
+ "extraction": {
+  "doc_type": "insurance_questionnaire",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MARTINEZ, REGINA",
+   "dob": "July 24, 1955 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT65001"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610",
+  "notes": "Life insurance medical history questionnaire, not an echo report. Heart failure item is unchecked and no HF symptoms or therapy are documented."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1296,
+  "output_tokens": 405,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

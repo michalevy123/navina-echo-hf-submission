@@ -1,0 +1,389 @@
+{
+ "stats": {
+  "quotes": 6960,
+  "quotes_verbatim": 6949,
+  "ef_values": 1497,
+  "ef_values_confirmed": 1433,
+  "lvef_current": 858,
+  "lvef_current_consistent": 858
+ },
+ "bad_quotes": [
+  [
+   "DOC-0B2A5F",
+   "ef_values",
+   "LVEF | 30% (range 25 to 35%) | 52 to 72%"
+  ],
+  [
+   "DOC-39A11A",
+   "ef_values",
+   "LVEF 35% or less on optimized therapy"
+  ],
+  [
+   "DOC-4B7BE7",
+   "ef_values",
+   "LVEF \u2265 55%"
+  ],
+  [
+   "DOC-542698",
+   "ef_values",
+   "LVEF | 52-72%"
+  ],
+  [
+   "DOC-5A2C75",
+   "ef_values",
+   "LVEF \u226555%"
+  ],
+  [
+   "DOC-65B99D",
+   "ef_values",
+   "LVEF 54\u201374%"
+  ],
+  [
+   "DOC-789150",
+   "ef_values",
+   "LVEF | \u2265 54%"
+  ],
+  [
+   "DOC-AC7626",
+   "ef_values",
+   "LVEF | \u226552% (male)"
+  ],
+  [
+   "DOC-D1DC1A",
+   "ef_values",
+   "LVEF 52-72%"
+  ],
+  [
+   "DOC-E1E77A",
+   "ef_values",
+   "LVEF \u226552%"
+  ],
+  [
+   "DOC-EE49CA",
+   "ef_values",
+   "LVEF | \u226552% (male)"
+  ]
+ ],
+ "ef_miss": [
+  [
+   "DOC-03AB98",
+   "Use is not recommended in patients with a left ventricular ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-08AEE2",
+   "Use is contraindicated in patients with a left ventricular ejection fraction below 40%.",
+   null
+  ],
+  [
+   "DOC-0CDD02",
+   "Ejection fraction (LV) | Not reported numerically | Grossly normal, limited views",
+   null
+  ],
+  [
+   "DOC-0E8B95",
+   "those with an LVEF below 30% or an ejection fraction of 35% or less accompanied by recent decompensation",
+   null
+  ],
+  [
+   "DOC-1261E1",
+   "Patients with heart failure and an ejection fraction below 40% were included in outcome trials",
+   null
+  ],
+  [
+   "DOC-129828",
+   "such as an LVEF below 30%",
+   null
+  ],
+  [
+   "DOC-1697F2",
+   "an ejection fraction of 35% or less, or LVEF below 30% on prior imaging",
+   null
+  ],
+  [
+   "DOC-1B1C01",
+   "Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an ejection fraction of 35% or less warrant particular caution",
+   null
+  ],
+  [
+   "DOC-1FED27",
+   "Patients with heart failure and ejection fraction below 40% in the setting of eGFR under 25 mL/min/1.73 m\u00b2 is limited",
+   null
+  ],
+  [
+   "DOC-2452B6",
+   "a left ventricular ejection fraction below 40% have an increased risk of mortality",
+   null
+  ],
+  [
+   "DOC-34FECA",
+   "Patients with heart failure and an ejection fraction below 40% were studied in dedicated outcome trials.",
+   null
+  ],
+  [
+   "DOC-39A11A",
+   "LVEF 35% or less on optimized therapy",
+   null
+  ],
+  [
+   "DOC-3A5C0F",
+   "Patients with heart failure and an ejection fraction below 40% were not well represented in some trials",
+   null
+  ],
+  [
+   "DOC-3CE71D",
+   "an ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-3F6A9B",
+   "patients with an ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-415300",
+   "use in patients with an ejection fraction below 40% requires clinical judgment",
+   null
+  ],
+  [
+   "DOC-47CC2B",
+   "Use with caution in patients with heart failure and an ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-4839D7",
+   "patients with an LVEF below 30%, warrant extra monitoring",
+   null
+  ],
+  [
+   "DOC-4A31FC",
+   "such as LVEF below 30%, acute myocardial infarction",
+   null
+  ],
+  [
+   "DOC-4A8E11",
+   "Patients with heart failure and an ejection fraction below 40% were under-represented in some clinical trials.",
+   null
+  ],
+  [
+   "DOC-4E77E7",
+   "patients with heart failure and ejection fraction below 40% is based on the studied populations",
+   null
+  ],
+  [
+   "DOC-512949",
+   "Left ventricular ejection fraction is grossly normal on limited views and is not reported numerically.",
+   null
+  ],
+  [
+   "DOC-5C96BD",
+   "Patients with LVEF below 30%, unstable cardiopulmonary conditions",
+   null
+  ],
+  [
+   "DOC-5C96BD",
+   "an ejection fraction of 35% or less with recent decompensation warrant additional monitoring",
+   null
+  ],
+  [
+   "DOC-5DC3BF",
+   "experience in patients with an ejection fraction below 40% and NYHA class IV symptoms is limited",
+   null
+  ],
+  [
+   "DOC-5E298D",
+   "Not recommended in patients with a left ventricular ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-612702",
+   "including those with LVEF below 30%",
+   null
+  ],
+  [
+   "DOC-6878A1",
+   "In patients with heart failure and ejection fraction below 40%, monitor for worsening symptoms.",
+   null
+  ],
+  [
+   "DOC-6C7B31",
+   "Visually normal RV ejection fraction.",
+   null
+  ],
+  [
+   "DOC-70572C",
+   "experience in patients with an ejection fraction below 40% and NYHA class IV heart failure is limited",
+   null
+  ],
+  [
+   "DOC-72D396",
+   "Evaluate for ICD candidacy given persistent LVEF below 35% on therapy.",
+   null
+  ],
+  [
+   "DOC-768B06",
+   "Use in patients with an ejection fraction below 40% has been associated with increased mortality.",
+   null
+  ],
+  [
+   "DOC-7C34FC",
+   "symptomatic heart failure and an ejection fraction below 40% is limited",
+   null
+  ],
+  [
+   "DOC-814DF3",
+   "including those with LVEF below 30% or an ejection fraction of 35% or less",
+   null
+  ],
+  [
+   "DOC-8BF5F5",
+   "Patients with heart failure and an ejection fraction below 40% should be monitored closely",
+   null
+  ],
+  [
+   "DOC-8C0B96",
+   "Patients with an LVEF below 30%, unstable cardiopulmonary status",
+   null
+  ],
+  [
+   "DOC-8C0B96",
+   "an ejection fraction of 35% or less with recent decompensation",
+   null
+  ],
+  [
+   "DOC-8C13E5",
+   "Patients with LVEF below 30%, unstable cardiopulmonary conditions",
+   null
+  ],
+  [
+   "DOC-8E7224",
+   "an ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-9188A4",
+   "limited experience in patients with ejection fraction below 40% and eGFR under 25 mL/min/1.73 m\u00b2.",
+   null
+  ],
+  [
+   "DOC-919406",
+   "Experience in patients with heart failure and an ejection fraction below 40% is limited",
+   null
+  ],
+  [
+   "DOC-947EBD",
+   "In patients with heart failure and ejection fraction below 40%, monitor for worsening symptoms and adjust diuretic therapy as needed.",
+   null
+  ],
+  [
+   "DOC-95AF88",
+   "Patients with heart failure and an ejection fraction below 40% were excluded or underrepresented in some clinical trials.",
+   null
+  ],
+  [
+   "DOC-977363",
+   "a documented LVEF below 30%, warrant additional monitoring",
+   null
+  ],
+  [
+   "DOC-A1EEDB",
+   "Estimated RVEF mildly reduced by visual assessment.",
+   null
+  ],
+  [
+   "DOC-A3ADC6",
+   "Use in patients with heart failure and an ejection fraction below 40% should be guided by clinical status",
+   null
+  ],
+  [
+   "DOC-A8C69F",
+   "Patients with an LVEF below 30%, those with an ejection fraction of 35% or less accompanied by unstable symptoms",
+   null
+  ],
+  [
+   "DOC-AC1349",
+   "patients with heart failure and an ejection fraction below 40% has been studied in dedicated trials",
+   null
+  ],
+  [
+   "DOC-ACBEE5",
+   "particularly those with ejection fraction below 40%, should be monitored for fluid status",
+   null
+  ],
+  [
+   "DOC-ADAA55",
+   "Patients with an ejection fraction below 40% were studied in dedicated trials",
+   null
+  ],
+  [
+   "DOC-AE2C85",
+   "Use in patients with a left ventricular ejection fraction below 40% has been associated with increased mortality.",
+   null
+  ],
+  [
+   "DOC-B550F1",
+   "a baseline left ventricular ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-B8BB0F",
+   "patients with heart failure and ejection fraction below 40% were studied in dedicated trials",
+   null
+  ],
+  [
+   "DOC-B936FF",
+   "Patients with LVEF below 30%, recent acute coronary syndrome, or severe pulmonary hypertension warrant extended physiologic monitoring",
+   null
+  ],
+  [
+   "DOC-CAB1E2",
+   "Do not initiate in patients with symptomatic heart failure or with a left ventricular ejection fraction below 40%.",
+   null
+  ],
+  [
+   "DOC-CB2A7B",
+   "Persistent LVEF of 35% or less on optimized therapy supports referral",
+   null
+  ],
+  [
+   "DOC-CF9880",
+   "Experience in patients with ejection fraction below 40% is limited to selected populations",
+   null
+  ],
+  [
+   "DOC-D71E10",
+   "Do not initiate therapy in patients with symptomatic heart failure or a left ventricular ejection fraction below 40%.",
+   null
+  ],
+  [
+   "DOC-DC3F3E",
+   "Use is not recommended in patients with a left ventricular ejection fraction below 40% unless in a monitored setting.",
+   null
+  ],
+  [
+   "DOC-E62F2F",
+   "Patients with an LVEF below 30%, an ejection fraction of 35% or less on prior imaging",
+   null
+  ],
+  [
+   "DOC-E91FB0",
+   "use is not recommended in patients with a left ventricular ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-ECAD35",
+   "or with a left ventricular ejection fraction below 40%, unless assessed by a cardiologist",
+   null
+  ],
+  [
+   "DOC-EE6C67",
+   "use is not recommended in patients with left ventricular ejection fraction below 40%",
+   null
+  ],
+  [
+   "DOC-F77491",
+   "Use caution in patients with ejection fraction below 40% when adjusting concomitant therapy.",
+   null
+  ]
+ ]
+}

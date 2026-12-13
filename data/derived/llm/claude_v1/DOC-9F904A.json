@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-9F904A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RAMOS, COLLEEN",
+   "dob": "1946-03-23 (Age 79)",
+   "sex": "Female",
+   "mrn": "PT92450"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF approximately 60% by biplane method",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings consistent with Grade II to III diastolic dysfunction with elevated LV filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "dyspnea on exertion, orthopnea, and progressive bilateral lower-extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "dyspnea on exertion, orthopnea, and progressive bilateral lower-extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "dyspnea on exertion, orthopnea, and progressive bilateral lower-extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "in keeping with the patient's volume-overloaded presentation",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Grade II to III diastolic dysfunction with elevated LV filling pressures (average E/e' 19), in keeping with the patient's volume-overloaded presentation.",
+  "notes": "Diastolic grade reported as a range (II to III); recorded as II. Preserved EF with elevated filling pressures and no explicit HF statement. Impression does not mention the pleural effusions listed under findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1808,
+  "output_tokens": 822,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

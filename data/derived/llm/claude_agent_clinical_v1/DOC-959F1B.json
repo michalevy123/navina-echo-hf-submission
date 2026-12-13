@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-959F1B",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 50,
+  "diastolic_grade": "I",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Left",
+  "acuity": "NA",
+  "rationale": "Technically limited study with LVEF 45-55% and an impaired-relaxation pattern in a symptomatic patient; not decisive for HF."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

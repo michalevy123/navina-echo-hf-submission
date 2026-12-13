@@ -1,0 +1,91 @@
+{
+ "doc_id": "DOC-CAB1E2",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Gray, Angel",
+   "dob": "10/10/1966 (Age 58)",
+   "sex": "Female",
+   "mrn": "PT64655"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62 % | 55 \u2013 70",
+    "value_as_written": "62 %",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Do not initiate in patients with symptomatic heart failure or with a left ventricular ejection fraction below 40%.",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Do not initiate in patients with symptomatic heart failure or with a left ventricular ejection fraction below 40%.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Discontinue if signs of heart failure appear during treatment.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "The patient does not have heart failure by clinical history or echocardiographic findings",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Diastolic filling pattern normal with normal LA size and average E/e' of 8; normal diastolic function.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "Palpitations, intermittent over the past 3 months.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "The patient does not have heart failure by clinical history or echocardiographic findings, and LV systolic function is well above the threshold cited in the pasted medication warning.",
+  "notes": "Pasted medication warning text mentions heart failure and EF below 40% but is not about this patient. Study is normal; indication is palpitations before antiarrhythmic therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1631,
+  "output_tokens": 845,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

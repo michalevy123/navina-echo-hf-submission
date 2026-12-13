@@ -1,0 +1,127 @@
+{
+ "doc_id": "DOC-39A11A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MILLS, DEBORAH",
+   "dob": "1961-07-13 (Age 64)",
+   "sex": "Female",
+   "mrn": "PT22739"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | 54\u201374%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Prior echocardiogram showed LVEF 30%.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   },
+   {
+    "quote": "LVEF 35% or less on optimized therapy",
+    "value_as_written": "35% or less",
+    "value_pct_low": null,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": 30,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are consistent with chronic systolic heart failure (HFrEF) of ischemic etiology.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall reduced systolic function is severe, with a biplane LVEF of 25%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "consistent with grade III diastolic filling abnormality and elevated LV filling pressure",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Ms. Mills reports progressive exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "two-pillow orthopnea over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include sacubitril/valsartan, carvedilol, spironolactone, and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with chronic systolic heart failure (HFrEF) of ischemic etiology.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2293,
+  "output_tokens": 1067,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "doc_id": "DOC-CF9880",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Appended prescribing information excerpt (SGLT2 inhibitor class warnings) following the nephrology consultation note.",
+  "patient_in_document": {
+   "name": "COLLINS, WESLEY",
+   "dob": "1980-06-01 (Age 45)",
+   "sex": "Male",
+   "mrn": "PT86125"
+  },
+  "ef_values": [
+   {
+    "quote": "Experience in patients with ejection fraction below 40% is limited to selected populations",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: in patients with heart failure, monitor for signs of worsening.",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram to rule out systolic dysfunction before and alongside SGLT2 inhibitor therapy.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "He reports mild exertional fatigue over the last few months",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea, PND, or chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b A3, most consistent with diabetic and hypertensive kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "cardiac function has not been assessed and should be.",
+  "notes": "Nephrology consult, not an echo report; echo is ordered with results pending. HF and EF text comes from an appended drug-label excerpt, not the patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1915,
+  "output_tokens": 866,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

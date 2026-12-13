@@ -1,0 +1,66 @@
+{
+ "doc_id": "DOC-2966CC",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JIMENEZ, DEBORAH",
+   "dob": "February 26, 1971 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT14612"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 62% | 54-74%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Family history notable for a mother with heart failure diagnosed in her 70s.",
+    "assertion": "family_history"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Ms. Jimenez is asymptomatic, with no chest pain, dyspnea, palpitations, or syncope.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness, and function. LVEF 62% by biplane Simpson.",
+  "notes": "Heart failure mention refers only to the patient's mother (family history). Study is normal with normal filling pressures."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1505,
+  "output_tokens": 563,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

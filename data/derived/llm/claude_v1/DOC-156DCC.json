@@ -1,0 +1,105 @@
+{
+ "doc_id": "DOC-156DCC",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Erica Randall",
+   "dob": "March 5, 1959 (Age 67)",
+   "sex": "Female",
+   "mrn": "PT45536"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF approximately 30% by biplane Simpson method",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall LV systolic function is moderately to severely reduced",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function (TAPSE 1.4 cm, S' 9 cm/s).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea, orthopnea and bilateral lower-extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "exertional dyspnea, orthopnea and bilateral lower-extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "exertional dyspnea, orthopnea and bilateral lower-extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consistent with volume overload despite current diuretic therapy",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide 40 mg daily, carvedilol and lisinopril.",
+    "drug_or_device": "furosemide (loop diuretic); carvedilol"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Moderately dilated left ventricle with global hypokinesis and moderately to severely reduced LV systolic function, LVEF approximately 30%.",
+  "notes": "Report never uses the words heart failure, though findings (LVEF 30%, elevated filling pressures, volume overload on diuretic) are strongly suggestive. Diastolic grade III is inferred from the restrictive pattern, not explicitly stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1830,
+  "output_tokens": 959,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

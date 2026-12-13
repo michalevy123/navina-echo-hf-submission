@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-483176",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Kramer, Carrie",
+   "dob": "01/24/1961 (Age 65)",
+   "sex": "Female",
+   "mrn": "PT18425"
+  },
+  "ef_values": [
+   {
+    "quote": "Last echocardiogram showed LVEF 30%.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 25%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": 30,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic etiology.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced left ventricular systolic function, LVEF 25%, decreased from 30% on the prior study.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global systolic function with LVEF 25% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade III (restrictive) diastolic filling with elevated filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea (NYHA class III)",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "two-pillow orthopnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced left ventricular systolic function, LVEF 25%, decreased from 30% on the prior study.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2959,
+  "output_tokens": 975,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 29.6
+ }
+}

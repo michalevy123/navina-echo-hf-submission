@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-9EE50E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bailey, Jermaine",
+   "dob": "04/08/1966 (Age 60)",
+   "sex": "Male",
+   "mrn": "PT62509"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 33% | 52 \u2013 72%",
+    "value_as_written": "33%",
+    "value_pct_low": 33,
+    "value_pct_high": 33,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate of LVEF 30\u201335%, concordant with biplane Simpson measurement.",
+    "value_as_written": "30\u201335%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "52 \u2013 72%",
+    "value_as_written": "52 \u2013 72%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 33,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure in the appropriate clinical context.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Reported orthopnea over the past several weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Height/Weight: 178 cm / 91 kg. BSA 2.11 m\u00b2.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with heart failure in the appropriate clinical context.",
+  "notes": "Pericardium section has a garbled template phrase ('Small circumferential-free pericardial effusion absent') but concludes no effusion. Restrictive filling pattern described but no diastolic grade stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2036,
+  "output_tokens": 899,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "doc_id": "DOC-1FED27",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Appended prescribing information (reference excerpt) for SGLT2 inhibitors within the consult note.",
+  "patient_in_document": {
+   "name": "Booker, Tom",
+   "dob": "07/09/1953 (Age 72)",
+   "sex": "Male",
+   "mrn": "PT17113"
+  },
+  "ef_values": [
+   {
+    "quote": "Patients with heart failure and ejection fraction below 40% in the setting of eGFR under 25 mL/min/1.73 m\u00b2 is limited",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure should be monitored closely for fluid status and renal function.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Experience in patients with heart failure and ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "He reports mild exertional dyspnea climbing two flights of stairs and occasional ankle swelling by evening.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema at both ankles.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, PND, chest pain, syncope, gross hematuria, foamy urine, or urinary obstructive symptoms.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated at 45 degrees.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic kidney disease with a hypertensive contribution.",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "He has mild exertional dyspnea and ankle edema of uncertain cause, and no cardiac imaging has been done.",
+  "notes": "Nephrology consult, not an echo report; echo is only ordered and none is on file. HF and EF text comes from appended drug label excerpt."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2070,
+  "output_tokens": 976,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

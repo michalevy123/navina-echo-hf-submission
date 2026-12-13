@@ -1,0 +1,91 @@
+{
+ "doc_id": "DOC-2452B6",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Stefanie Anderson",
+   "dob": "March 31, 1946 (Age 80)",
+   "sex": "Female",
+   "mrn": "PT95357"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55 to 70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "a left ventricular ejection fraction below 40% have an increased risk of mortality",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with a history of heart failure or a left ventricular ejection fraction below 40% have an increased risk of mortality",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of structural heart disease or of heart failure.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Denies dyspnea, orthopnea, edema, syncope or exertional chest pain.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Denies dyspnea, orthopnea, edema, syncope or exertional chest pain.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Denies dyspnea, orthopnea, edema, syncope or exertional chest pain.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of structural heart disease or of heart failure.",
+  "notes": "Appended medication warning text mentions heart failure and LVEF below 40% as generic label text; the reader states these thresholds are not met by this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1814,
+  "output_tokens": 809,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

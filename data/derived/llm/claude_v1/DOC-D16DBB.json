@@ -1,0 +1,61 @@
+{
+ "doc_id": "DOC-D16DBB",
+ "extraction": {
+  "doc_type": "home_health_form",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Martinez, Matthew",
+   "dob": "01/02/1988 (Age 37)",
+   "sex": "Male",
+   "mrn": "PT60093"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure | \u2610 Not applicable",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "calf soft and nontender bilaterally, no pitting edema",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Obesity, BMI 33.8",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": null,
+  "notes": "Home health intake after right total knee arthroplasty, not an echocardiogram; no cardiac findings. Heart failure education item is an unchecked checkbox."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1581,
+  "output_tokens": 444,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

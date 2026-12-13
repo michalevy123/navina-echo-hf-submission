@@ -1,0 +1,105 @@
+{
+ "doc_id": "DOC-9B6720",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CALLAHAN, MARK",
+   "dob": "April 24, 1967 (Age 58)",
+   "sex": "Male",
+   "mrn": "PT38367"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 62% | Hyperdynamic, 70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "Resting LVEF 60 to 65%.",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   },
+   {
+    "quote": "Hyperdynamic, 70%",
+    "value_as_written": "70%",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "peak exercise"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "no echocardiographic evidence to support heart failure as the cause of the patient's dyspnea",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "referred by Dr. Karen Williams for exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Mild dyspnea at peak commensurate with effort.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Reason for termination | Fatigue and mild dyspnea",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "evaluation for deconditioning or other pulmonary causes",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Normal filling pressures at rest and exercise; no echocardiographic evidence to support heart failure as the cause of the patient's dyspnea.",
+  "notes": "Exercise stress echo with normal resting and peak function. Beta blocker mentioned only as held before testing, not recorded as HF therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1800,
+  "output_tokens": 912,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

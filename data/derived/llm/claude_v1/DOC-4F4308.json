@@ -1,0 +1,101 @@
+{
+ "doc_id": "DOC-4F4308",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Donna Cox",
+   "dob": "01/24/1981 (Age 45)",
+   "sex": "Female",
+   "mrn": "PT58975"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 28% | \u2265 55%",
+    "value_as_written": "28%",
+    "value_pct_low": 28,
+    "value_pct_high": 28,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF estimated at 25 to 35% (biplane 28%)",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane"
+   }
+  ],
+  "lvef_current_pct": 28,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Acute on chronic systolic heart failure; inpatient evaluation of LV function during current admission.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with the clinical picture of decompensated heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall reduced systolic function is present, with LVEF estimated at 25 to 35% (biplane 28%).",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Findings are consistent with elevated left atrial pressure (grade III diastolic filling pattern).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function; mild pulmonary hypertension, estimated RVSP 46 mmHg.",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Restrictive diastolic filling pattern with elevated filling pressures, consistent with the clinical picture of decompensated heart failure.",
+  "notes": "Small pericardial effusion (0.5 cm) without tamponade, so not counted as significant. Guideline-directed therapy is only recommended, not documented as current."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1953,
+  "output_tokens": 929,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "doc_id": "DOC-608909",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Anderson, Erica",
+   "dob": "09/23/1952 (Age 73)",
+   "sex": "Female",
+   "mrn": "PT87169"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with ejection fraction 62% by biplane method.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Normal LV size and global systolic function, LVEF approximately 60-65%.",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "referred by Dr. Anthony Scott for evaluation of exertional dyspnea over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Suggest evaluation for pulmonary, hematologic or deconditioning-related etiologies",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.",
+  "notes": "Normal study; mild septal thickening noted as likely hypertensive but no LVH category assigned."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1656,
+  "output_tokens": 708,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

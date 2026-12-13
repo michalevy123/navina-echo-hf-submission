@@ -1,0 +1,56 @@
+{
+ "doc_id": "DOC-012DC0",
+ "extraction": {
+  "doc_type": "home_health_form",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Allen Bradford",
+   "dob": "June 1, 1948 (Age 78)",
+   "sex": "Male",
+   "mrn": "PT98843"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "\u2610 Heart failure \u2013 not applicable",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Moderate periarticular edema, right calf soft and non-tender.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": null,
+  "notes": "Home health intake for post-operative knee arthroplasty rehabilitation, not an echo report. Edema is local to the surgical knee; the heart failure checklist item is unchecked."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1666,
+  "output_tokens": 422,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

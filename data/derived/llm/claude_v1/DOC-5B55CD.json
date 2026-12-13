@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-5B55CD",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Conrad, Chase",
+   "dob": "04/15/1960 (Age 65)",
+   "sex": "Male",
+   "mrn": "PT25511"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 35% | 52-72%",
+    "value_as_written": "35%",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 35,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is globally reduced LV systolic function with a biplane LVEF of approximately 35%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Doppler indices show a restrictive filling pattern with markedly elevated LV filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea, orthopnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "He is currently on loop diuretic therapy.",
+    "drug_or_device": "loop diuretic"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Moderately dilated LV with severely reduced LV systolic function, LVEF approximately 35%, with regional variation as above.",
+  "notes": "Report never uses the words heart failure, but findings (LVEF 35%, restrictive filling, elevated filling pressures) are strongly abnormal. Diastolic grade III inferred from the restrictive pattern wording."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1837,
+  "output_tokens": 887,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

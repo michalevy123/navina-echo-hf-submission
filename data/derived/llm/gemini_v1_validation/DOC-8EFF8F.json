@@ -1,0 +1,85 @@
+{
+ "doc_id": "DOC-8EFF8F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "PERKINS, ROBIN",
+   "dob": "January 14, 1971 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT96988"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "55-year-old woman with chronic diastolic (congestive) heart failure",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "chronic heart failure with preserved ejection fraction (HFpEF)",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Continue guideline-directed management of chronic diastolic heart failure",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34 kg/m\u00b2)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with chronic heart failure with preserved ejection fraction (HFpEF)",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2563,
+  "output_tokens": 643,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 33.3
+ }
+}

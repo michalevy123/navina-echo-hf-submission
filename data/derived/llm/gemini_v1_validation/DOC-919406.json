@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-919406",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ellis, Randall",
+   "dob": "01/12/1972",
+   "sex": "Male",
+   "mrn": "PT10483"
+  },
+  "ef_values": [
+   {
+    "quote": "ejection fraction below 40%",
+    "value_as_written": "40%",
+    "value_pct_low": 40.0,
+    "value_pct_high": 40.0,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Experience in patients with heart failure and an ejection fraction below 40% is limited",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "occasional ankle swelling at day's end",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "No dyspnea on exertion, orthopnea, PND, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No dyspnea on exertion, orthopnea, PND, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "No dyspnea on exertion, orthopnea, PND, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no murmur or S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pretibial edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease with persistent albuminuria",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction.",
+  "notes": "This document is a nephrology consultation note, not an echocardiogram report. Transthoracic echocardiogram results are pending."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2602,
+  "output_tokens": 948,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 35.3
+ }
+}

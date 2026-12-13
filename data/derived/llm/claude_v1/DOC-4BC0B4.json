@@ -1,0 +1,54 @@
+{
+ "doc_id": "DOC-4BC0B4",
+ "extraction": {
+  "doc_type": "home_health_form",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Lucas, Diana",
+   "dob": "03/17/1960 (Age 65)",
+   "sex": "Female",
+   "mrn": "PT76570"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "\u2610 Heart failure: not applicable",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Obesity, BMI 32.4",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": null,
+  "notes": "Home health intake after right total knee arthroplasty, not an echocardiogram. The only heart failure mention is an unchecked checklist item."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1511,
+  "output_tokens": 381,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

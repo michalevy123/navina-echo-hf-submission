@@ -1,0 +1,142 @@
+{
+ "doc_id": "DOC-E1E77A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CRUZ, CHRISTOPHER",
+   "dob": "1944-04-05 (Age 81)",
+   "sex": "Male",
+   "mrn": "PT72224"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | \u226552%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Prior echo reportedly showed LVEF 30%.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   },
+   {
+    "quote": "LVEF \u226552%",
+    "value_as_written": "\u226552%",
+    "value_pct_low": 52,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": 30,
+  "hf_mentions": [
+   {
+    "quote": "known chronic systolic heart failure (HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Indication: Heart failure, dyspnea, edema.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "consistent with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF)",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings consistent with volume overload on chronic HFrEF",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is severely reduced, LVEF 25% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Severely reduced LV systolic function, LVEF 25%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings consistent with volume overload on chronic HFrEF",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely reduced LV systolic function, LVEF 25%, with moderate to severe LV dilation and regional wall motion abnormalities in the LAD territory, consistent with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF).",
+  "notes": "Restrictive filling pattern is described without an explicit grade; recorded as grade III. Diuretic and guideline-directed therapy are only recommended, so no current HF therapy is listed."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1983,
+  "output_tokens": 1245,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

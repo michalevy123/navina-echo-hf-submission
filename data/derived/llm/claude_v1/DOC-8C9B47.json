@@ -1,0 +1,112 @@
+{
+ "doc_id": "DOC-8C9B47",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Reed, Glenn",
+   "dob": "05/19/1984 (Age 42)",
+   "sex": "Male",
+   "mrn": "PT22072"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | 52-72%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with known chronic systolic heart failure (HFrEF) from nonischemic dilated cardiomyopathy",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Consider referral to advanced heart failure clinic",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global hypokinesis with severe reduction in systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and orthopnea over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "progressive exertional dyspnea and orthopnea over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings suggest volume overload and progression compared with prior imaging",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on guideline-directed medical therapy.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely dilated left ventricle with severely reduced global systolic function, LVEF 25%, in keeping with known chronic systolic heart failure (HFrEF) from nonischemic dilated cardiomyopathy.",
+  "notes": "Restrictive filling pattern is described without an explicit grade; recorded as grade III. Prior LVEF is not stated numerically."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1871,
+  "output_tokens": 1000,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

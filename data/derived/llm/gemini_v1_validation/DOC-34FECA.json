@@ -1,0 +1,118 @@
+{
+ "doc_id": "DOC-34FECA",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Carolyn Jordan",
+   "dob": "December 25, 1978 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT50672"
+  },
+  "ef_values": [
+   {
+    "quote": "ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Experience in patients with severe or decompensated heart failure is limited.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Monitor for signs and symptoms of worsening heart failure during therapy.",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "rule out systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "assess for diastolic dysfunction",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild ankle swelling",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "dyspnea climbing two flights of stairs",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema at both ankles",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Start dapagliflozin 10 mg daily",
+    "drug_or_device": "dapagliflozin"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3b",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram to rule out systolic dysfunction and assess for diastolic dysfunction given dyspnea and edema, before further titration of therapy.",
+  "notes": "Document is a nephrology consult note. The echocardiogram has been ordered but is not yet performed."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2820,
+  "output_tokens": 938,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 61.7
+ }
+}

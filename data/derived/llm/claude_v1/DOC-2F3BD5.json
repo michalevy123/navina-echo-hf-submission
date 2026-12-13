@@ -1,0 +1,112 @@
+{
+ "doc_id": "DOC-2F3BD5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "THOMAS, JENNIFER",
+   "dob": "March 13, 1942 (Age 84)",
+   "sex": "Female",
+   "mrn": "PT88908"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | \u2265 54%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "84-year-old woman with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), NYHA class III",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with known chronic systolic heart failure (HFrEF)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced systolic function with biplane LVEF 25%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on carvedilol, sacubitril/valsartan, spironolactone and furosemide.",
+    "drug_or_device": "carvedilol, sacubitril/valsartan (ARNI), spironolactone (MRA), furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3b",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "chronic lung disease",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with severely reduced global systolic function, LVEF 25%, consistent with known chronic systolic heart failure (HFrEF).",
+  "notes": "Atrial fibrillation limits formal diastolic grading; restrictive-pattern filling reported. Small pericardial effusion is hemodynamically insignificant."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1956,
+  "output_tokens": 1025,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

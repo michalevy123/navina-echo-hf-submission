@@ -1,0 +1,69 @@
+{
+ "doc_id": "DOC-657FD6",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Barbara Richardson",
+   "dob": "July 12, 1963 (Age 62)",
+   "sex": "Female",
+   "mrn": "PT28491"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, biplane Simpson | 61 % | 55\u201370 %",
+    "value_as_written": "61 %",
+    "value_pct_low": 61,
+    "value_pct_high": 61,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Her sibling has a diagnosis of cardiomyopathy with systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "other"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "cardiac symptoms",
+    "quote": "She has no cardiac symptoms.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function and normal estimated filling pressures.",
+  "notes": "Family screening study; the systolic dysfunction mention refers to the patient's sibling, not the patient. The findings are normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1566,
+  "output_tokens": 550,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

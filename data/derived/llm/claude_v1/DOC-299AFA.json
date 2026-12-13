@@ -1,0 +1,94 @@
+{
+ "doc_id": "DOC-299AFA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michelle Graham",
+   "dob": "August 12, 1955 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT26558"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 28% | \u2265 55%",
+    "value_as_written": "28%",
+    "value_pct_low": 28,
+    "value_pct_high": 28,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF is 25\u201335% by biplane Simpson and visual assessment",
+    "value_as_written": "25\u201335%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane Simpson and visual assessment"
+   }
+  ],
+  "lvef_current_pct": 28,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Acute on chronic systolic heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Findings are compatible with acute on chronic heart failure with reduced ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with severely reduced systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function.",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are compatible with acute on chronic heart failure with reduced ejection fraction.",
+  "notes": "Diastolic grade inferred from restrictive filling pattern (grade not explicitly stated). Pericardial effusion is small and insignificant."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1940,
+  "output_tokens": 798,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-A947BA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Smith, Dylan",
+   "dob": "06/16/1985 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT77413"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 58 % | 52\u201372",
+    "value_as_written": "58 %",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade II\u2013III diastolic dysfunction and elevated LV filling pressures.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade II\u2013III diastolic dysfunction with elevated LV filling pressures (average E/e' 18.7).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Megan Stone for exertional dyspnea, orthopnea and bilateral lower-extremity edema of several weeks' duration",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "exertional dyspnea, orthopnea and bilateral lower-extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower-extremity edema of several weeks' duration",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight gain of about 4 kg.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consideration of diuretic therapy for volume overload per the referring physician",
+    "assertion": "present",
+    "where": "other"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "The echocardiographic findings, together with the patient's dyspnea and edema, indicate a congestive state due to impaired LV filling with preserved systolic function.",
+  "notes": "The report never uses the words 'heart failure'; it describes a 'congestive state' with preserved EF and grade II\u2013III diastolic dysfunction. NT-proBNP is only suggested, not reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1861,
+  "output_tokens": 922,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

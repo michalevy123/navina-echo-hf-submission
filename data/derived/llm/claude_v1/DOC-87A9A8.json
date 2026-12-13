@@ -1,0 +1,88 @@
+{
+ "doc_id": "DOC-87A9A8",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brandon Sweeney",
+   "dob": "June 7, 1986 (Age 39)",
+   "sex": "Male",
+   "mrn": "PT25482"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | Normal",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "39-year-old man with chronic diastolic (congestive) heart failure, also described as heart failure with preserved ejection fraction, chronic.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with the clinical diagnosis of heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "in keeping with chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Ongoing exertional dyspnea and intermittent lower-extremity swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Ongoing exertional dyspnea and intermittent lower-extremity swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired LV relaxation with elevated filling pressures and moderate LA enlargement, in keeping with chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction.",
+  "notes": "Impaired relaxation and elevated filling pressures are reported but no numeric diastolic grade is given. Preserved LVEF 60% with HFpEF diagnosis."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1572,
+  "output_tokens": 814,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

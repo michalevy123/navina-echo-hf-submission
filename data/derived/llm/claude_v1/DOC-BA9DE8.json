@@ -1,0 +1,66 @@
+{
+ "doc_id": "DOC-BA9DE8",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Patrick, Gina",
+   "dob": "07/17/1977 (Age 49)",
+   "sex": "Female",
+   "mrn": "PT34268"
+  },
+  "ef_values": [
+   {
+    "quote": "Global LV systolic function is normal, with LVEF 62% by biplane Simpson.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Family history: mother with heart failure diagnosed at age 74.",
+    "assertion": "family_history"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "mild exertional palpitations, no syncope, and no chest pain",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal filling pressures.",
+  "notes": "Normal study; heart failure mentioned only as maternal family history. Palpitations are not a typical HF symptom."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1561,
+  "output_tokens": 514,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

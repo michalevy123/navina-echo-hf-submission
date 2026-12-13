@@ -1,0 +1,121 @@
+{
+ "doc_id": "DOC-5AC489",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Joseph Franklin",
+   "dob": "February 27, 1942 (Age 83)",
+   "sex": "Male",
+   "mrn": "PT72834"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52-72%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 30-35%, consistent with the biplane measurement",
+    "value_as_written": "30-35%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "severely reduced LVEF (approximately 30%), consistent with heart failure",
+    "value_as_written": "approximately 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "severely reduced LVEF (approximately 30%), consistent with heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is global hypokinesis with severely reduced systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "RV is mildly dilated with mildly reduced systolic function (TAPSE 1.5 cm).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over several weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "stage 3 CKD",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "chronic lung disease",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with global hypokinesis and severely reduced LVEF (approximately 30%), consistent with heart failure.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1706,
+  "output_tokens": 1004,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

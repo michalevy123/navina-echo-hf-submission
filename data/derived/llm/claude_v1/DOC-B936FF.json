@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-B936FF",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Benjamin Salazar",
+   "dob": "01/08/1982 (Age 44)",
+   "sex": "Male",
+   "mrn": "PT44345"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62% | 52\u201372%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Patients with LVEF below 30%, recent acute coronary syndrome, or severe pulmonary hypertension warrant extended physiologic monitoring",
+    "value_as_written": "below 30%",
+    "value_pct_low": null,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "palpitations",
+    "quote": "evaluation of exertional palpitations and a family history of cardiomyopathy",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal filling pressures.",
+  "notes": "Drug safety text about perflutren (LVEF below 30%) is boilerplate, not this patient's EF. Exertional palpitations and family history of cardiomyopathy are the indication, not HF symptoms."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2014,
+  "output_tokens": 625,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

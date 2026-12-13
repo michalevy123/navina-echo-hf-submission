@@ -1,0 +1,71 @@
+{
+ "doc_id": "DOC-59BCBB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Collier, Anne",
+   "dob": "03/15/1956 (Age 69)",
+   "sex": "Female",
+   "mrn": "PT18391"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55\u201370%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressure.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "She is asymptomatic, with no dyspnea, chest pain, palpitations or syncope.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",
+  "notes": "Mild grade I diastolic dysfunction with normal filling pressures, normal LVEF, and an asymptomatic patient; no heart failure is mentioned."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1625,
+  "output_tokens": 610,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

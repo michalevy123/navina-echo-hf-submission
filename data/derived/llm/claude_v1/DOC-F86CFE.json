@@ -1,0 +1,106 @@
+{
+ "doc_id": "DOC-F86CFE",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ross, Kristen",
+   "dob": "08/24/1976 (Age 50)",
+   "sex": "Female",
+   "mrn": "PT89273"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, biplane (visual estimate) | 52\u201355 % | 54\u201374 %",
+    "value_as_written": "52\u201355 %",
+    "value_pct_low": 52,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane (visual estimate)"
+   },
+   {
+    "quote": "Estimated LVEF is approximately 50 to 55%",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Clinical picture may represent possible early heart failure versus deconditioning",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Possible mild diastolic dysfunction; findings are indeterminate and do not clearly establish elevated filling pressures.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle swelling at the end of the day",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, BMI 31, largely sedentary.",
+    "type": "obesity"
+   },
+   {
+    "quote": "Clinical picture may represent possible early heart failure versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Clinical picture may represent possible early heart failure versus deconditioning; echocardiographic findings alone cannot distinguish between the two.",
+  "notes": "Borderline/indeterminate study with preserved-to-low-normal LVEF; reader explicitly does not confirm HF and recommends BNP/NT-proBNP. Filling pressures stated as 'probably normal'."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1649,
+  "output_tokens": 950,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,1001 @@
+doc_id,issue_ids,evidence_sentence_v1,evidence_negated_v1
+DOC-5CAC52,P10,EF (Teichholz) | 0.,False
+DOC-EB4403,P21,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-A1220C,"P14, P20",There is no echocardiographic evidence of systolic dysfunction.,True
+DOC-9BBD24,P21,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-F576C3,P19,"Indication: Follow-up of known chronic diastolic (congestive) heart failure (heart failure with preserved ejection fraction, chronic) with exertional dyspnea and intermittent lower extremity edema.",False
+DOC-75D8D4,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-F6102F,P06,"Patients with an LVEF below 30%, unstable cardiopulmonary status, or a recent acute coronary syndrome may be at higher risk and warrant extended observation.",False
+DOC-8C6783,P19,"Indication: Chronic systolic heart failure (HFrEF), evaluation of ventricular function and valvular status.",False
+DOC-AAC8E9,,"David Clark for evaluation of known heart failure, on furosemide, with recent hospital admission for volume overload.",False
+DOC-D57864,,"80-year-old female with known heart failure, on furosemide, with a recent admission for volume overload.",False
+DOC-ECAD35,P06,"Contraindicated in patients with pre-existing structural heart disease, including heart failure, or with a left ventricular ejection fraction below 40%, unless assessed by a cardiologist.",False
+DOC-BF3091,"P18, P20",LVEF (visual estimate) | 45-55% | Biplane not obtained |,True
+DOC-635F48,P16,Family history notable for a parent with heart failure.,False
+DOC-CA91B1,P19,"Dana Ramirez for reassessment of chronic diastolic (congestive) heart failure, i.",False
+DOC-675299,P01,"50-year-old woman with known heart failure, on furosemide, recently admitted for volume overload.",False
+DOC-9B352A,P06,"Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or a history of prior reaction to the agent may require additional monitoring; an ejection fraction of 35% or less warrants careful risk assessment before administration.",False
+DOC-AB39B4,P19,"Known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic cardiomyopathy, on guideline-directed medical therapy.",False
+DOC-0F0F45,P15,Indication: rule out heart failure.,False
+DOC-079B12,P15,Indication: Rule out heart failure.,False
+DOC-1B5F8B,P12,3D RVEF | 47% | 45% or higher |,False
+DOC-D537E9,"P19, P21",LVEF (biplane Simpson) | 30% | Severely reduced |,False
+DOC-EDAF00,"P14, P20",Findings do not suggest diastolic dysfunction.,True
+DOC-400C80,P16,Mother had heart failure diagnosed in her late 60s.,False
+DOC-C34E89,,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-8A44A1,P16,Family history: father with heart failure diagnosed in his late 70s.,False
+DOC-A55A16,P21,Findings are consistent with Grade III diastolic dysfunction.,False
+DOC-D19D64,P19,"Indication: Chronic systolic heart failure, follow-up assessment of LV function on guideline-directed medical therapy.",False
+DOC-374699,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-3C314E,"P14, P20","Visual and biplane LVEF 62%, with no evidence of systolic dysfunction.",True
+DOC-7E8BAD,"P05, P07, P21",Heart failure | ☐ | ☑ |,False
+DOC-D793D4,P19,"60-year-old male with chronic diastolic (congestive) heart failure, hypertension and type 2 diabetes, followed for exertional dyspnea and intermittent lower extremity edema.",False
+DOC-368B7A,P15,Indication: Rule out heart failure.,False
+DOC-770D07,P19,"Marquez is a 60-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) due to ischemic cardiomyopathy, referred by Dr.",False
+DOC-96F401,"P14, P20",Normal diastolic function; findings do not suggest diastolic dysfunction.,True
+DOC-CEFD5E,"P18, P21","Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-C92042,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-72237F,P19,"Ryan Brown for follow-up of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), non-ischemic dilated cardiomyopathy.",False
+DOC-722E35,P06,"WARNING: INCREASED RISK OF DEATH, STROKE, AND HEART FAILURE IN PATIENTS WITH DECOMPENSATED HEART FAILURE OR PERMANENT ATRIAL FIBRILLATION.",False
+DOC-B1B306,,"Findings are consistent with Grade II diastolic dysfunction with elevated left ventricular filling pressures, bordering on Grade III.",False
+DOC-36DD89,P15,Indication: Rule out heart failure.,False
+DOC-831C1D,"P19, P21",Jamie Young during admission for acute on chronic systolic heart failure.,False
+DOC-FFF20C,P18,LVEF (visual estimate) | 45-55% | ≥52% (male) |,False
+DOC-1B4E03,P19,LVEF (biplane Simpson) | 30% | 52–72 |,False
+DOC-D71E10,P06,WARNINGS: Use of this drug may worsen or precipitate heart failure.,False
+DOC-35ED35,"P19, P21","History of hypertension, obesity (BMI 33), type 2 diabetes mellitus and chronic diastolic (congestive) heart failure.",False
+DOC-72576E,"P19, P21",LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-7AAA9B,,Grade II diastolic dysfunction with a restrictive-trending filling pattern.,False
+DOC-8E119E,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-9954EA,"P05, P07, P20",☐ Heart failure: not applicable,True
+DOC-D96093,P21,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-AF01FB,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-CDA965,,"79-year-old male with known heart failure, on furosemide, referred by Dr.",False
+DOC-D51779,P18,Findings indicate Grade I diastolic dysfunction with normal estimated left atrial filling pressure.,False
+DOC-D89593,P18,LVEF (visual estimate) | 45-55% | Visual estimate |,False
+DOC-EB4425,,LVEF (biplane Simpson) | 30% | ≥ 52% |,False
+DOC-A11DF0,"P07, P14","Differential included heart failure, venous insufficiency, medication-related edema, renal or hepatic causes, hypoalbuminemia and venous thrombosis.",False
+DOC-05AC90,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-415BCE,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-67182B,,Doppler indices show Grade II diastolic dysfunction with a restrictive-trending filling pattern (E/A 1.,False
+DOC-F4F40A,"P17, P20","Findings are suggestive of possible mild diastolic dysfunction (grade I pattern), but filling pressures do not appear clearly elevated and the assessment is not definitive.",True
+DOC-BEFD9A,"P07, P14","The differential included heart failure, venous insufficiency, calcium channel blocker related edema, renal or hepatic causes, hypothyroidism and venous thrombosis.",False
+DOC-DC11E3,P17,Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-03D419,P21,LVEF (biplane Simpson) | 28% | 52–72% |,False
+DOC-8F35EB,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-C8FBC0,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-42CC53,P19,"History of chronic diastolic (congestive) heart failure (heart failure with preserved ejection fraction), hypertension, obesity (BMI 34), and type 2 diabetes mellitus.",False
+DOC-815B4A,"P14, P20",Global systolic function is normal with no evidence of systolic dysfunction.,True
+DOC-C736D1,P16,Family history is notable for a father who had heart failure in his late 70s.,False
+DOC-D5C8E1,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-E7726D,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-1B4127,"P05, P07","☐ Heart failure (congestive heart failure, cardiomyopathy)",False
+DOC-4E77DB,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-6E53D7,P06,"Patients with unstable cardiopulmonary conditions, including acute myocardial infarction, acute coronary syndromes, worsening or clinically unstable chronic cardiac disease, and ventricular arrhythmias, as well as patients with severely reduced cardiac function (for example, LVEF below 30% or ejection fraction of 35% or less), should be considered for additional monitoring and risk-benefit assessment before administration.",False
+DOC-204E4A,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-517743,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-B209B7,"P18, P21",Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-C6C902,,"Known heart failure, maintained on furosemide.",False
+DOC-5A2C75,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-2A3EB2,P15,Indication: rule out heart failure.,False
+DOC-C27D2B,,LV ejection fraction (biplane Simpson) | 30% | 54-74% |,False
+DOC-52CD5F,"P18, P20, P21",LVEF (visual estimate) | 45-55% | Biplane not obtained |,True
+DOC-8BF5F5,"P06, P07, P17, P21",Transthoracic echocardiogram ordered to rule out systolic dysfunction and to assess for diastolic dysfunction and filling pressures.,False
+DOC-5B6367,,"Hawkins is a 64-year-old woman with known heart failure, maintained on furosemide, referred by Dr.",False
+DOC-B4B049,P21,Findings are consistent with Grade III diastolic dysfunction and elevated LV filling pressures.,False
+DOC-2CF386,,"Known heart failure, maintained on furosemide.",False
+DOC-E00220,P06,"Patients with unstable cardiopulmonary conditions, including acute myocardial infarction, acute coronary syndromes, worsening or clinically unstable chronic cardiac disease, and those with LVEF below 30% or a known right-to-left shunt, require closer monitoring, with vital signs and ECG observed during and after administration.",False
+DOC-95AF88,"P06, P07, P17, P21","Transthoracic echocardiogram to rule out systolic dysfunction before and during SGLT2 inhibitor therapy, given hypertension and CKD.",False
+DOC-412D6C,,"Known heart failure, on furosemide.",False
+DOC-0BB8A7,"P07, P14, P21",The question posed is whether the swelling represents heart failure.,False
+DOC-4B90C9,"P14, P21",Family history notable for a sibling with systolic dysfunction due to cardiomyopathy.,False
+DOC-F110F6,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-81B2CC,P18,"Mitral inflow shows reduced E/A ratio with prolonged deceleration time and reduced annular tissue velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-B4CE87,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-D03114,"P05, P07, P21","Heart failure (congestive heart failure, cardiomyopathy) | ☐ |",False
+DOC-9B4FE2,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-45012A,"P19, P21","White is a 74-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) of ischemic etiology, referred by Dr.",False
+DOC-28AF6E,,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-B7894D,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-FF3EC7,"P14, P20",Global systolic function is normal with no systolic dysfunction.,True
+DOC-D1DC1A,P19,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-D4BC22,"P17, P21",Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-F93FC0,P19,"85-year-old female with chronic diastolic (congestive) heart failure, hypertension, and atrial fibrillation (rate-controlled), referred by Dr.",False
+DOC-371D55,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-3A5C0F,"P06, P07, P17, P21",Transthoracic echocardiogram ordered to rule out systolic dysfunction given edema and the planned initiation of therapy.,False
+DOC-54F6E4,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-658647,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-787D02,"P07, P14",Known systolic dysfunction: none,False
+DOC-E1E77A,"P19, P21",Jaime Davis for evaluation of known chronic systolic heart failure (HFrEF) with progressive exertional dyspnea and bilateral lower extremity edema over the past 3 weeks.,False
+DOC-8AF824,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures, a common finding at this age.",False
+DOC-A86EA4,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-E687E6,P19,LVEF (biplane Simpson) | 30% | 52–72 |,False
+DOC-27BACC,P18,"Findings are consistent with Grade I diastolic dysfunction, a common age-related pattern.",False
+DOC-F13ACA,P15,Indication: rule out heart failure.,False
+DOC-70572C,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction prior to and in context of SGLT2 inhibitor therapy.,False
+DOC-CB984A,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure and normal filling pressures, a common finding for age.",False
+DOC-DD26D7,P19,"LVEF, biplane Simpson | 30% | 54 to 74% |",False
+DOC-03B8F9,"P17, P21",Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-AA375A,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-2F8B16,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-7ADF53,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-0C8D13,"P06, P20",No prior history of heart failure or cardiomyopathy.,True
+DOC-35CBC7,,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-5E53CE,,LVEF (biplane Simpson) | 30% | ≥ 52% |,False
+DOC-921D02,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-2E6878,P18,"Findings indicate Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common age-related finding.",False
+DOC-BA683A,"P07, P14","The differential included heart failure, venous insufficiency, medication-related edema, nephrotic or hepatic causes, hypothyroidism and bilateral DVT.",False
+DOC-EE6C67,"P06, P20, P21","She has no history of heart failure, no exertional dyspnea, and no peripheral edema.",True
+DOC-FA110D,P18,"74) with prolonged deceleration time and reduced annular tissue velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-1697F2,P06,"Patients with unstable cardiopulmonary conditions, an ejection fraction of 35% or less, or LVEF below 30% on prior imaging require additional monitoring, including continuous ECG and pulse oximetry during and after administration.",False
+DOC-2C4CFB,"P14, P20",Normal global systolic function with no regional wall motion abnormality; there is no evidence of systolic dysfunction.,True
+DOC-4A71A2,"P19, P21",LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-E745EC,P19,"Steven Watson for evaluation of exertional dyspnea and lower extremity edema in a 61-year-old man with hypertension, type 2 diabetes mellitus, obesity (BMI 34), and a prior diagnosis of chronic diastolic (congestive) heart failure.",False
+DOC-85297C,"P14, P20",No systolic dysfunction.,True
+DOC-378BBB,"P16, P21",Family history: Mother with heart failure diagnosed in her late 70s.,False
+DOC-6712CE,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-2A4166,,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-3AC8B7,,LVEF (biplane Simpson) | 30% | ≥52–72 |,False
+DOC-7BCE9E,"P14, P20",There is no echocardiographic evidence of diastolic dysfunction or systolic dysfunction.,True
+DOC-CAB1E2,"P06, P20",WARNING: Do not initiate in patients with symptomatic heart failure or with a left ventricular ejection fraction below 40%.,True
+DOC-DCE0B9,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-6C75D2,"P17, P21",Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-824F03,P19,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-28C271,P21,"Philip Burke for evaluation of known heart failure, on furosemide.",False
+DOC-732972,"P16, P21",Family history: mother had heart failure in her 80s.,False
+DOC-F8ACD4,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-AFBFD0,P19,"Indication: Chronic systolic heart failure (HFrEF), NYHA class III, with progressive exertional dyspnea and lower extremity edema.",False
+DOC-E534D5,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, common for age.",False
+DOC-0D8EFE,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-148C4A,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial filling pressure.,False
+DOC-2B95C3,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-3F6A9B,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction before and during SGLT2 inhibitor therapy, given the prescribing warnings below and his long-standing hypertension and diabetes.",False
+DOC-6A5C1F,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-ABDE66,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-09F9E6,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-0DD20D,"P15, P21",Indication: rule out heart failure.,False
+DOC-564902,,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-7FB9CA,P19,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-745A3A,,"Mitral inflow and tissue Doppler show Grade III diastolic dysfunction with restrictive filling pattern, shortened deceleration time, and markedly elevated average E/e' of 19, consistent with elevated LV filling pressures.",False
+DOC-1C49E8,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-3E3530,"P19, P21","61-year-old woman with chronic diastolic (congestive) heart failure, hypertension and type 2 diabetes, requested by Dr.",False
+DOC-3F2F1F,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-A57E2B,P18,"7) with reduced septal and lateral annular e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-80C6C9,P17,Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-87A9A8,P19,"39-year-old man with chronic diastolic (congestive) heart failure, also described as heart failure with preserved ejection fraction, chronic.",False
+DOC-FF07C4,"P18, P21",This pattern indicates Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-05C679,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-6BA79D,P16,Family history: father had heart failure in his late 70s.,False
+DOC-4D31F3,"P07, P14",☐ Known systolic dysfunction: none,False
+DOC-6A7348,"P18, P21",Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-5AB38C,"P15, P21",Indication: Rule out heart failure.,False
+DOC-EEEC7F,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-5C6458,"P14, P20",There is no echocardiographic evidence of diastolic dysfunction.,True
+DOC-685E26,,"Known heart failure, maintained on furosemide.",False
+DOC-8114B4,P19,"David Johnson for reassessment of chronic diastolic (congestive) heart failure, i.",False
+DOC-F35C94,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-1558A5,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure and normal filling pressures.,False
+DOC-18132A,P18,LVEF (visual estimate) | 45-55% | ≥52-54% |,False
+DOC-4CFA38,P16,Family history: Mother with heart failure diagnosed in her late 70s.,False
+DOC-56177A,P19,John Garcia for evaluation of known chronic systolic heart failure (HFrEF) with worsening exertional dyspnea and bilateral lower extremity edema over the past 3 weeks.,False
+DOC-831B5E,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-C725CF,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-006EDE,"P15, P21",Indication: Rule out heart failure.,False
+DOC-C9C4AB,"P14, P20, P21",Global systolic function is normal with no evidence of systolic dysfunction.,True
+DOC-6328B2,"P05, P07, P20",Heart failure | ☐ Not applicable |,True
+DOC-C49766,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-71DE58,"P05, P07, P20",Heart failure | ☐ Not applicable |,True
+DOC-1168C3,P21,Morgan has known heart failure and is maintained on furosemide.,False
+DOC-33AC05,P01,"John Hammond for evaluation of exertional dyspnea and bilateral lower extremity edema in an 86-year-old man with chronic diastolic (congestive) heart failure, hypertension, permanent atrial fibrillation, and stage 3b chronic kidney disease.",False
+DOC-3AB7D2,P16,Her sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-4D0569,P21,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-5E961C,"P02, P15",Indication: rule out heart failure.,False
+DOC-7D7BA4,,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-7F4725,P15,Indication: Rule out heart failure.,False
+DOC-CFF504,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-0849E1,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-D3F3A9,"P06, P21","Patients with an LVEF below 30%, or an ejection fraction of 35% or less with recent decompensation, warrant extended monitoring, including continuous ECG and pulse oximetry, for at least 30 minutes after administration.",False
+DOC-387160,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-789277,P21,LVEF (biplane Simpson) | 34% | ≥ 54% |,False
+DOC-03937E,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-7829E2,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-B23CCC,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-D78214,P06,"Patients with unstable cardiopulmonary conditions, or with LVEF below 30% or an ejection fraction of 35% or less, require additional monitoring of vital signs, ECG, and oxygen saturation during and after administration.",False
+DOC-F5AE9B,"P15, P21",Indication: rule out heart failure; exertional dyspnea and bilateral lower extremity edema.,False
+DOC-66C1D2,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-21A930,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-3A83F2,P18,"Mitral inflow shows E/A reversal with reduced e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-6ADD47,P14,Family history notable for a sibling with systolic dysfunction due to cardiomyopathy.,False
+DOC-F3D99B,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-338954,P18,Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial filling pressure.,False
+DOC-770E5C,"P07, P14, P21",Heart failure is on the differential but is unlikely.,False
+DOC-80F051,P16,Family history: mother had heart failure in her 80s.,False
+DOC-F05F86,P18,"Findings are in keeping with Grade I diastolic dysfunction, common for age.",False
+DOC-F9218F,"P06, P20, P21",Medication warning text (as supplied with prescribing information): Do not use in patients with heart failure of any severity or in patients with an ejection fraction below 40%.,True
+DOC-1BB28D,"P05, P07, P20",☐ Heart failure: not applicable,True
+DOC-33456B,,LVEF (biplane Simpson) | 33% | 54–74% |,False
+DOC-B8FA95,"P14, P20",No echocardiographic evidence of systolic dysfunction.,True
+DOC-F4F4E7,P19,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-27EC40,,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-37A7B8,"P10, P21",EF (Teichholz) | 0.,False
+DOC-5EC997,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-9A9A35,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-C2D497,"P14, P20","Global systolic performance is normal, with no evidence of systolic dysfunction.",True
+DOC-91F3A4,,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-D16DBB,"P05, P07, P20",Heart failure | ☐ Not applicable |,True
+DOC-6C7B31,"P06, P21","Patients with LVEF below 30%, unstable cardiopulmonary conditions, or pulmonary hypertension warrant additional monitoring, and an ejection fraction of 35% or less should prompt extended observation after the injection.",False
+DOC-8FB464,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-5AC489,P02,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-451FF4,"P19, P21",LVEF (biplane Simpson) | 30% | 52 - 72% |,False
+DOC-9914FD,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-F2219C,"P07, P14","The differential included heart failure, venous insufficiency, calcium channel blocker-related edema, nephrotic syndrome, hepatic disease, and thyroid disease.",False
+DOC-95A636,P19,Phillip Sanchez for reassessment of chronic diastolic (congestive) heart failure.,False
+DOC-03A291,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-3E7C65,P14,Frank Pierce to evaluate for cardiac etiology and assess for heart failure.,False
+DOC-A1EEDB,"P19, P21","Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-608909,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-50220B,,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-8E1A2B,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-A85AF4,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-CC3166,P21,Findings are consistent with Grade III diastolic dysfunction.,False
+DOC-0369A5,P13,"It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-A8C69F,"P01, P06","Patients with an LVEF below 30%, those with an ejection fraction of 35% or less accompanied by unstable symptoms, and patients with acute coronary syndromes, unstable cardiopulmonary status, or known right-to-left shunt require additional monitoring.",False
+DOC-41A7C9,,"That study reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-9B15E5,P18,"Mitral inflow shows an E/A ratio below 1 with mildly prolonged deceleration time and reduced annular e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-9BD6B3,P15,Indication: rule out heart failure.,False
+DOC-F2D05F,"P16, P21",Family history: Mother with heart failure diagnosed in her late 60s.,False
+DOC-1261E1,"P06, P07, P17","Transthoracic echocardiogram ordered to rule out systolic dysfunction before and alongside SGLT2 inhibitor initiation, given exertional dyspnea.",False
+DOC-139665,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-2AFD30,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-7A1489,"P04, P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-E0171B,P17,Findings are consistent with possible mild diastolic dysfunction (grade I pattern); filling pressures appear normal to borderline at rest.,False
+DOC-091ADA,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-388FE9,,"Williams is a 42-year-old man with known heart failure, on furosemide, recently admitted for volume overload.",False
+DOC-9C6962,,"The report from that study reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-7C6284,P15,Indication: Rule out heart failure.,False
+DOC-FD286C,"P15, P21",Indication: Rule out heart failure.,False
+DOC-D658D7,P19,Indication: Acute on chronic systolic heart failure.,False
+DOC-8E8D35,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-B8384C,P14,His sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-007B1B,P17,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-0C1F36,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-4768A0,P18,LVEF 45-55% (visual estimate).,False
+DOC-646704,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-94BFAC,P21,"Restrictive-pattern mitral inflow with shortened deceleration time, reduced annular tissue velocities and average E/e' of 18, consistent with Grade III diastolic dysfunction and elevated LV filling pressures.",False
+DOC-189D2A,"P07, P14, P21","The differential included heart failure, chronic venous insufficiency, calcium channel blocker-related edema, nephrotic or hepatic causes, and venous obstruction.",False
+DOC-28FA74,P19,LVEF (biplane Simpson) | 28% | 52 to 72% |,False
+DOC-4A31FC,"P06, P21","Patients with unstable cardiopulmonary conditions, such as LVEF below 30%, acute myocardial infarction, or recent worsening of cardiac symptoms, require additional monitoring of vital signs, ECG, and oxygen saturation.",False
+DOC-99F2DD,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-A893F3,P21,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-5B55CD,P21,LVEF (biplane Simpson) | 35% | 52-72% |,False
+DOC-AAAD96,P19,"Foster is a 72-year-old woman with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), referred by Dr.",False
+DOC-AC0DB1,,Findings are in keeping with Grade II to III diastolic dysfunction.,False
+DOC-ACFC46,"P07, P14","The differential included heart failure, venous insufficiency, dihydropyridine calcium channel blocker edema, renal or hepatic causes, and hypothyroidism.",False
+DOC-70349E,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-59F646,"P06, P21","Patients with a history of pulmonary hypertension, unstable cardiopulmonary status, or LVEF below 30% (ejection fraction of 35% or less in some institutional protocols) require extended monitoring and individualized risk-benefit assessment before administration.",False
+DOC-096351,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-25A300,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-3A6B82,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-BB1AAD,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-E56818,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-2EE0C9,P10,EF (Teichholz) | 0.,False
+DOC-3B8D6B,P19,"Sarah Brown for reassessment of known chronic systolic heart failure (HFrEF), ischemic cardiomyopathy, with increasing exertional dyspnea and 2-pillow orthopnea over the past 3 weeks.",False
+DOC-5E104B,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-0F8BB6,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-20305F,"P10, P21",EF (Teichholz) | 0.,False
+DOC-94137D,,LVEF (biplane Simpson) | 35% | ≥ 54% |,False
+DOC-3E57D3,,LVEF (biplane Simpson) | 33% | 52-72 |,False
+DOC-59DD76,"P18, P21","Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressure, a common finding at this age.",False
+DOC-20B665,"P19, P21","Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-7B145E,P19,"Indication: acute on chronic systolic heart failure; assessment of LV function, filling pressures, and valvular disease.",False
+DOC-EF5B9A,"P18, P21",Findings consistent with Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-4C0C9C,"P19, P21","Dennis Garcia for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), non-ischemic dilated cardiomyopathy diagnosed 2023.",False
+DOC-C8E5E7,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures.,False
+DOC-0807AA,,"Diastolic function: Restrictive-pattern mitral inflow with shortened deceleration time, reduced septal and lateral annular e' velocities, and average E/e' of 18, consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressure.",False
+DOC-53B22A,"P07, P14, P21","The differential included heart failure, venous insufficiency, calcium channel blocker-related edema, renal or hepatic causes, hypoalbuminemia, and venous thrombosis.",False
+DOC-191D0C,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-9B6720,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-9D99C5,"P14, P20",There is no echocardiographic evidence of diastolic dysfunction or elevated filling pressures.,True
+DOC-48ECFF,,LVEF (biplane Simpson) | 30% | Reduced |,False
+DOC-688EAB,"P05, P07, P20",☐ Heart failure: not applicable,True
+DOC-AEDDFC,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-991278,"P01, P07, P14","The differential included heart failure, venous insufficiency, medication-related edema, nephrotic or hepatic causes, and thyroid disease.",False
+DOC-6BCE16,"P15, P17, P20, P21","Findings raise the possibility of mild diastolic dysfunction, though they do not meet full criteria and may be within normal variation for age.",True
+DOC-BB299F,P20,"Prior outside study (report only, images not available for side-by-side review) reported EF 45% by visual estimate, likely underestimated due to poor image quality.",True
+DOC-7C7B7A,P14,Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-E48A45,,Findings are consistent with Grade III diastolic dysfunction.,False
+DOC-2B65D5,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-835E95,"P15, P21",Indication: rule out heart failure.,False
+DOC-A9DD34,,LVEF (biplane Simpson) | 32% | 52-72% |,False
+DOC-ADAA55,"P06, P07, P17","Echocardiogram: Ordered transthoracic echo to rule out systolic dysfunction before initiation, given edema, CAD history, and the labeling cautions below.",False
+DOC-473BAB,,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-A23BEC,P06,"WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-413436,"P04, P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-5A30CC,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-772282,P06,"Patients with an ejection fraction of 35% or less, unstable cardiopulmonary conditions, or recent acute coronary syndrome require additional monitoring.",False
+DOC-231340,"P15, P21",Indication: Rule out heart failure.,False
+DOC-59BC4A,"P14, P20","LVEF 62%, with no evidence of systolic dysfunction.",True
+DOC-6F0F18,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-A302E4,P15,Indication: rule out heart failure.,False
+DOC-FDF632,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-0E8B95,P06,"Patients with unstable cardiopulmonary conditions, including those with an LVEF below 30% or an ejection fraction of 35% or less accompanied by recent decompensation, should have extended monitoring and a documented risk-benefit review before administration.",False
+DOC-80A622,"P16, P21",Family history: Father with heart failure in his late 70s.,False
+DOC-A74549,"P01, P03","Wright is a 74-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) secondary to ischemic cardiomyopathy, referred by Dr.",False
+DOC-BDC49E,P21,"Known heart failure, on furosemide, with a recent admission for volume overload.",False
+DOC-1428A4,P14,A sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-23AC50,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-C13DB5,P15,Indication: Rule out heart failure.,False
+DOC-E628EA,P19,"Indication: Chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure), follow-up assessment of dyspnea on exertion and bilateral leg edema.",False
+DOC-44E263,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-734707,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures, a common finding at this age.",False
+DOC-C8A607,"P01, P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-355AB8,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-CB9CF5,P17,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-E7C5E1,P15,Indication: rule out heart failure.,False
+DOC-587A1F,P21,LVEF (biplane Simpson) | 35% | 52-72% |,False
+DOC-F417DA,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-84DEC7,,LVEF (biplane Simpson) | 30% | 52 to 72% |,False
+DOC-A86690,"P14, P21",A sibling has cardiomyopathy with documented systolic dysfunction.,False
+DOC-A846D2,"P19, P21","Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-B33C45,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-B8136F,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-869204,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-D8341A,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-322CD7,P16,Family history: mother had heart failure in her late 80s; father with hypertension.,False
+DOC-37E9F1,P19,Indication: Acute on chronic systolic heart failure; reassessment of LV function and filling pressures.,False
+DOC-D438E5,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-FFF8A6,P15,Indication: rule out heart failure.,False
+DOC-2791D8,P15,Indication: Rule out heart failure.,False
+DOC-653058,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-6AF3F2,P16,Family history: mother with heart failure diagnosed at age 74.,False
+DOC-89000D,P19,"Jessica Alexander for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with worsening exertional dyspnea and bilateral leg edema over the past 3 weeks.",False
+DOC-26F71D,"P01, P18",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure.,False
+DOC-5E376E,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-A96F80,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-1AD59E,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-23B5ED,"P19, P21","Samuel Mack for evaluation of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with worsening exertional dyspnea and bilateral leg swelling over the past three weeks.",False
+DOC-2BA86C,P16,Family history notable for a father with heart failure diagnosed at age 68.,False
+DOC-808A1B,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-D1F817,P16,A sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-0C4DA4,,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-2595FF,P16,Family history: mother had heart failure in her late 80s; father with hypertension.,False
+DOC-3FDB91,P15,Indication: Rule out heart failure.,False
+DOC-39A11A,P19,"Indication: Chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), follow-up assessment of LV function.",False
+DOC-3A9344,P19,"Brown is an 80-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic cardiomyopathy, hypertension, type 2 diabetes and stage 3 CKD.",False
+DOC-85EB12,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-1C61A2,P18,Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure and normal filling pressures.,False
+DOC-947EBD,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction.,False
+DOC-B1A6BA,"P05, P07","☐ Heart failure (congestive heart failure, cardiomyopathy)",False
+DOC-1B1C01,P06,"Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an ejection fraction of 35% or less warrant particular caution and extended monitoring.",False
+DOC-368AE2,"P06, P20, P21",Patients with heart failure or an ejection fraction below 40% should not receive this drug unless the potential benefit clearly outweighs the risk.,True
+DOC-81163D,P21,LVEF (biplane Simpson) | 33 % | 52–72 |,False
+DOC-8CA98E,"P14, P20, P21",No systolic dysfunction and no diastolic dysfunction.,True
+DOC-DB8966,P16,Family history: mother had heart failure in her late 70s.,False
+DOC-2334B9,P19,"Indication: Chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), known nonischemic cardiomyopathy.",False
+DOC-5733A6,P18,"Grade I diastolic dysfunction (impaired relaxation): E/A ratio below 1, prolonged deceleration time and reduced annular e' velocities.",False
+DOC-FF1AD6,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-0BD0C3,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-087D6C,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-68C418,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-C8426C,P16,A sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-6909CC,"P15, P17, P20","Findings are indeterminate for grade; there is possible mild diastolic dysfunction, but criteria are not clearly met and filling pressures are probably not elevated.",True
+DOC-CBCDCB,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-D87CE4,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-F7629C,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-A8EBA2,,"51-year-old male with known heart failure, on furosemide, referred by Dr.",False
+DOC-542698,P19,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-7526A4,,"Known heart failure, on furosemide, with recent admission for volume overload.",False
+DOC-DC3F3E,P06,"WARNING: Dronedarone is contraindicated in patients with symptomatic heart failure with recent decompensation requiring hospitalization, and in patients with NYHA Class IV heart failure.",False
+DOC-A525E0,,LVEF (biplane Simpson) | 30% | 52-72 |,False
+DOC-359830,"P15, P21",Indication: Rule out heart failure.,False
+DOC-4B2540,"P14, P20",There is no evidence of systolic dysfunction; global systolic function is normal with LVEF 62%.,True
+DOC-B60129,,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-5458E4,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-59BCBB,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressure.,False
+DOC-822DC0,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",False
+DOC-C23EC0,"P18, P21",Findings are consistent with grade I diastolic dysfunction (impaired relaxation) with normal estimated left ventricular filling pressures.,False
+DOC-BD9778,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-CD4387,P15,Indication: Rule out heart failure.,False
+DOC-CDF9FD,,LVEF (biplane Simpson) | 30% | 54 to 74% |,False
+DOC-D3D216,"P16, P20",Family history: father with heart failure diagnosed at age 71; no known premature coronary disease or sudden death.,True
+DOC-EE49CA,P18,LVEF | 45–55% (visual estimate) | ≥52% (male) |,False
+DOC-55CBBC,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-68908F,"P10, P21",EF (Teichholz) | 0.,False
+DOC-EB50BB,P15,Indication: Rule out heart failure.,False
+DOC-689480,"P19, P21","72-year-old man with chronic diastolic (congestive) heart failure, hypertension, type 2 diabetes and atrial fibrillation (rate controlled), referred by Dr.",False
+DOC-49E35E,"P19, P21","77-year-old woman with chronic diastolic (congestive) heart failure, hypertension, type 2 diabetes and persistent exertional dyspnea with bilateral ankle edema.",False
+DOC-4A8E11,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction given dyspnea and edema before initiating therapy.,False
+DOC-75E046,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-ABC646,"P15, P21",Indication: Rule out heart failure.,False
+DOC-512949,"P15, P21",Indication: Rule out heart failure.,False
+DOC-D964FD,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-1BA1BD,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-639B2D,P19,"Alison Roberts for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), with increasing exertional dyspnea and bilateral lower extremity edema over the past three weeks.",False
+DOC-AC421B,P19,"73-year-old man with chronic systolic heart failure (HFrEF), NYHA class III, referred by Dr.",False
+DOC-CF9880,"P06, P07, P17",Transthoracic echocardiogram to rule out systolic dysfunction before and alongside SGLT2 inhibitor therapy.,False
+DOC-254C21,P19,LVEF (biplane Simpson) | 30% | 52 to 72% |,False
+DOC-34FECA,"P06, P07, P17","Transthoracic echocardiogram to rule out systolic dysfunction and assess for diastolic dysfunction given dyspnea and edema, before further titration of therapy.",False
+DOC-69D545,"P05, P07","Heart failure (congestive heart failure, cardiomyopathy) | ☐ |",False
+DOC-0F3A23,P06,"Patients with an LVEF below 30%, or an ejection fraction of 35% or less with unstable symptoms, pulmonary hypertension, or recent acute coronary syndrome, require extended monitoring after administration.",False
+DOC-4E5F11,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-AC4A9F,P19,"Duncan is a 72-year-old woman with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic cardiomyopathy, hypertension, and type 2 diabetes.",False
+DOC-E61F2D,P19,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-EBC26D,"P14, P20, P21",No systolic dysfunction.,True
+DOC-2439D8,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-7D13CF,P21,"72-year-old woman with known heart failure, on furosemide, with a recent admission for volume overload.",False
+DOC-828D34,P16,Family history: mother with heart failure diagnosed in her late 60s.,False
+DOC-959F1B,"P18, P20, P21",LVEF (visual estimate) | 45-55% | No biplane measurement |,True
+DOC-B8ED00,"P14, P20",Global systolic function is normal with LVEF 62%; there is no evidence of systolic dysfunction.,True
+DOC-E8CB76,"P07, P14, P21","Question of cardiac etiology, specifically heart failure.",False
+DOC-00670A,"P16, P21",Family history: mother with heart failure diagnosed in her 70s.,False
+DOC-38E997,"P07, P14","Differential includes heart failure, chronic venous insufficiency, calcium channel blocker-related edema, nephrotic syndrome, hepatic disease, hypothyroidism, and bilateral DVT.",False
+DOC-B0DE6F,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-B15545,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-2499A6,,Findings consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressures.,False
+DOC-AFE625,"P10, P21",EF (Teichholz) | 0.,False
+DOC-47CC2B,"P06, P07, P17","Transthoracic echocardiogram to rule out systolic dysfunction given edema, fatigue, and the planned SGLT2 inhibitor.",False
+DOC-5800CB,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-D9068F,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-2AF3D8,P19,Diagnosis: chronic systolic heart failure (HFrEF) with progressive exertional dyspnea and bilateral leg edema over the past 3 weeks.,False
+DOC-BCAF90,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-608685,P14,A sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-9F1276,"P19, P21","87-year-old man with chronic heart failure with preserved ejection fraction, hypertension, permanent atrial fibrillation and CKD stage 3, requested by Dr.",False
+DOC-B550F1,"P06, P20","Use is not recommended in patients with heart failure or a baseline left ventricular ejection fraction below 40%, as these patients were excluded from pivotal trials.",True
+DOC-129828,"P06, P21","Patients with unstable cardiopulmonary conditions, such as an LVEF below 30%, recent acute coronary syndrome, or worsening or clinically unstable congestive cardiac conditions, require additional monitoring, including vital signs, ECG and oxygen saturation, during and after administration.",False
+DOC-344DD5,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-84CDAF,P18,"Mitral inflow shows E/A ratio less than 1 with prolonged deceleration time, and reduced tissue Doppler e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-5182D0,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures, a common finding at this age.",False
+DOC-7C14A2,"P17, P21",Findings are indeterminate and may represent possible mild diastolic dysfunction (grade I pattern) versus age-related change.,False
+DOC-C7E7F2,P16,Father had heart failure diagnosed in his 70s.,False
+DOC-46E380,"P19, P21","Known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with ischemic cardiomyopathy, on guideline-directed medical therapy.",False
+DOC-2B4BE0,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-373E62,P17,"Findings may represent possible mild diastolic dysfunction (grade I), although age-related change and hypertension could contribute.",False
+DOC-F3BAED,"P19, P21",LVEF (biplane Simpson) | 32% | 54-74% |,False
+DOC-0CDD02,"P15, P21",Indication: rule out heart failure.,False
+DOC-1ECB97,"P05, P07","Heart failure (congestive heart failure, cardiomyopathy) | ☐ Yes |",False
+DOC-F560AF,"P15, P21",Indication: rule out heart failure.,False
+DOC-F6AB58,"P19, P21","Shaun Villanueva for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), non-ischemic dilated cardiomyopathy.",False
+DOC-123803,,LVEF (biplane Simpson) | 34% | 54–74% |,False
+DOC-1FC0FA,"P14, P20, P21","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-4BA502,"P16, P21",Family history: Mother had heart failure in her 80s; brother with atrial fibrillation.,False
+DOC-AAF35E,"P14, P20, P21",No systolic dysfunction and no diastolic dysfunction.,True
+DOC-D5856D,P21,LVEF (biplane Simpson) | 28% | 52–72% |,False
+DOC-6606D4,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-B725AF,,LVEF (biplane Simpson) | 28% | 52-72 |,False
+DOC-8C0B96,P06,"Patients with an LVEF below 30%, unstable cardiopulmonary status, or an ejection fraction of 35% or less with recent decompensation warrant extended monitoring and individualized risk-benefit assessment before administration.",False
+DOC-9F3B53,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-B14885,,LVEF (biplane Simpson) | 28% | 52-72% |,False
+DOC-9F904A,,"Findings consistent with Grade II to III diastolic dysfunction with elevated LV filling pressures (average E/e' 19, restrictive-leaning mitral inflow pattern with shortened deceleration time).",False
+DOC-D98644,P15,Indication: Rule out heart failure.,False
+DOC-9C4468,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-E740B7,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-FB48A9,P15,Indication: Rule out heart failure.,False
+DOC-0F4C8C,P16,"Family history: Mother with heart failure, diagnosed in her late 70s.",False
+DOC-4C9074,,"Torres has known heart failure, maintained on furosemide, with a recent admission for volume overload.",False
+DOC-4CEDD5,"P06, P20","She has no history of heart failure, no exertional dyspnea, orthopnea or edema, and no prior cardiac imaging in our system.",True
+DOC-C40078,P11,RVEF (3D) | 47 % | 45 % or higher |,False
+DOC-299AFA,P19,Indication: Acute on chronic systolic heart failure.,False
+DOC-A44980,"P14, P20, P21",There is no echocardiographic evidence of diastolic dysfunction.,True
+DOC-002FCC,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-8C8D09,,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-3881AE,"P14, P20",There is no echocardiographic evidence of diastolic dysfunction or systolic dysfunction.,True
+DOC-84EB5C,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-308422,P19,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-6ADF77,,LVEF (biplane Simpson) | 33% | 54-74 |,False
+DOC-AFE19B,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-6118B0,"P07, P14",Heart failure: unlikely.,False
+DOC-733F41,P16,Family history: mother with heart failure diagnosed in her late seventies.,False
+DOC-8A16D7,"P15, P21",Indication: Rule out heart failure.,False
+DOC-CEE320,P18,Findings consistent with grade I diastolic dysfunction (impaired relaxation).,False
+DOC-4BC0B4,"P05, P07, P20",☐ Heart failure: not applicable,True
+DOC-FB40FA,,Findings are consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressures.,False
+DOC-977363,P06,"Patients with unstable cardiopulmonary conditions, such as acute coronary syndrome, recent myocardial infarction, or a documented LVEF below 30%, warrant additional monitoring.",False
+DOC-E62F2F,P06,"Patients with an LVEF below 30%, an ejection fraction of 35% or less on prior imaging, unstable cardiopulmonary status, or recent acute coronary syndrome warrant extra monitoring during and after administration.",False
+DOC-65D647,"P18, P21",LVEF (visual estimate) | 45-55% | ≥52% (male) |,False
+DOC-A3ADC6,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction before and during initiation, given edema and long-standing diabetes and hypertension.",False
+DOC-AE2C85,"P06, P20",No echocardiographic evidence of heart failure.,True
+DOC-5C96BD,P06,"Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an ejection fraction of 35% or less with recent decompensation warrant additional monitoring.",False
+DOC-9F2C96,"P15, P17, P20, P21","Findings are suggestive of possible mild diastolic dysfunction, grade I versus indeterminate; filling pressures are not clearly elevated.",True
+DOC-E6D94B,P06,"Patients with unstable cardiopulmonary conditions, including acute myocardial infarction, worsening or unstable congestive cardiac status, serious ventricular arrhythmias, respiratory failure, or those with LVEF below 30%, require extra monitoring, with ECG and vital sign monitoring during and after administration.",False
+DOC-0BFB9B,P14,A sibling has been diagnosed with systolic dysfunction due to cardiomyopathy.,False
+DOC-549198,"P06, P21","Patients with unstable cardiopulmonary conditions, acute coronary syndromes, or an LVEF below 30% or an ejection fraction of 35% or less with clinical instability may require additional monitoring.",False
+DOC-D69BEE,,LVEF (biplane Simpson) | 30% | ≥52% |,False
+DOC-414DDE,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-B25722,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-02717E,P19,LVEF (biplane Simpson) | 32% | ≥ 54% |,False
+DOC-12E4BE,"P06, P21",Patients with pulmonary hypertension or an LVEF below 30% (or ejection fraction of 35% or less) may be at higher risk and warrant extended hemodynamic and ECG monitoring after administration.,False
+DOC-447B5E,P19,"Weaver is a 55-year-old man with hypertension, obesity, type 2 diabetes and a history of chronic diastolic (congestive) heart failure, referred by Dr.",False
+DOC-EF9B80,"P19, P21",LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-0E0FF5,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-1BDF15,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures.,False
+DOC-6C7182,"P15, P17, P20","Findings may represent possible mild diastolic dysfunction (grade I pattern, impaired relaxation), though they are not definitive and may be age and blood pressure related.",True
+DOC-6D5AEA,"P01, P03",Findings are consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressures.,False
+DOC-85DF8C,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",False
+DOC-95FCAE,"P02, P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-2548EA,P16,Family history: father with heart failure diagnosed at age 66.,False
+DOC-6740AF,P21,LVEF (biplane Simpson) | 28% | 52–72 |,False
+DOC-DA5E56,P19,"Sara Bell for reassessment of known chronic diastolic (congestive) heart failure, with exertional dyspnea and intermittent lower extremity edema.",False
+DOC-24CC6C,"P01, P21",LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-6AA681,,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-BFA727,P19,Deborah Rice for reassessment of chronic diastolic (congestive) heart failure with dyspnea on exertion and lower extremity edema.,False
+DOC-EE41B3,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated filling pressures.,False
+DOC-31F2E2,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-A68B73,"P10, P21",EF (Teichholz) | 0.,False
+DOC-B466AD,P16,Family history: mother had heart failure in her late 70s.,False
+DOC-D52F82,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-EF3EA2,,LVEF (biplane Simpson) | 34% | 52–72% |,False
+DOC-589EB0,P16,Family history: Mother with heart failure diagnosed in her 70s.,False
+DOC-DD10D3,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-E34E95,"P07, P14, P21","The differential included heart failure, venous insufficiency, medication-related edema, nephrotic or hepatic causes, and venous thrombosis.",False
+DOC-633725,"P05, P07, P20",Heart failure | ☐ Not applicable |,True
+DOC-85835D,P16,Family history: Mother had heart failure diagnosed in her late 70s.,False
+DOC-919406,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction.,False
+DOC-A94BDA,P14,Her sibling carries a diagnosis of cardiomyopathy with documented systolic dysfunction.,False
+DOC-1FA88D,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-11A2C8,,LVEF (biplane Simpson) | 28% | ≥52% (male) |,False
+DOC-03E31A,P20,"Prior outside transthoracic study (images not available for side-by-side review, report only) reported EF 45% by visual estimate, likely underestimated due to poor image quality.",True
+DOC-167EB1,P14,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-208D00,P06,"Patients with LVEF below 30%, unstable angina, acute myocardial infarction, or significant ventricular arrhythmias require additional monitoring of vital signs and rhythm during and after administration.",False
+DOC-5FDFAA,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-50F77C,P13,"Prior outside transthoracic study reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-DF1D1D,P19,Susan Hess for reassessment of chronic systolic heart failure (HFrEF) with progressive exertional dyspnea and bilateral ankle edema over the past 6 weeks.,False
+DOC-F13CCF,"P18, P20, P21",LVEF (visual estimate) | 45-55% | Biplane not performed |,True
+DOC-3CE71D,"P06, P20","No history of heart failure, cardiomyopathy, or myocardial infarction.",True
+DOC-A106CC,"P06, P20",WARNING: This drug has negative inotropic properties and may cause or worsen heart failure.,True
+DOC-CC70CF,"P06, P20","No prior diagnosis of cardiomyopathy or heart failure, and no history of myocardial infarction.",True
+DOC-0AA8BB,P06,"WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-F54DA4,P18,"Mitral inflow shows reduced E/A ratio with prolonged deceleration time and reduced annular e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-0082EC,"P16, P21",Family history: mother with heart failure diagnosed at age 68.,False
+DOC-5180C3,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-DA1EFE,"P13, P21","Prior outside transthoracic study reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-047FCE,P16,Family history: mother had heart failure in her late seventies.,False
+DOC-1E0152,"P07, P14, P21",☑ Known systolic dysfunction: none,False
+DOC-66BFFC,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-709E49,P19,"Indication: Chronic systolic heart failure, follow-up assessment of LV function.",False
+DOC-ACBEE5,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction.,False
+DOC-4E8553,P17,"Findings are suggestive of possible mild diastolic dysfunction (grade I pattern), but filling pressures cannot be confidently classified and may be age-related.",False
+DOC-C890B3,"P16, P21",Family history: father with heart failure diagnosed in his late 70s.,False
+DOC-A63D80,P15,Indication: Rule out heart failure.,False
+DOC-23D8DD,P18,LVEF (visual estimate) | 45-55% | TAPSE | 2.,False
+DOC-814DF3,"P06, P21","Patients with unstable cardiopulmonary conditions, including those with LVEF below 30% or an ejection fraction of 35% or less, recent acute coronary syndrome, or serious ventricular arrhythmias, require additional monitoring of vital signs, ECG and oxygen saturation.",False
+DOC-A9F28C,P18,Findings indicate Grade I diastolic dysfunction with normal estimated left atrial filling pressures.,False
+DOC-98C3D9,"P01, P21","Restrictive-pattern mitral inflow with shortened deceleration time, reduced septal and lateral e' velocities, and average E/e' of 18, consistent with Grade III diastolic dysfunction and elevated LV filling pressures.",False
+DOC-D02953,"P02, P06, P21","Patients with unstable cardiopulmonary conditions, or with LVEF below 30% or an ejection fraction of 35% or less, should be monitored closely, with vital signs and rhythm observed during and after administration.",False
+DOC-FFAC50,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-A655CA,P16,Mother had heart failure in her late 70s.,False
+DOC-576CFE,P18,LVEF (visual estimate) | 45-55% | ≥52% (male) |,False
+DOC-8C13E5,"P06, P21","Patients with LVEF below 30%, unstable cardiopulmonary conditions, or recent acute coronary syndrome warrant extra monitoring during and after administration.",False
+DOC-9A6042,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-25F3C6,"P05, P07","Heart failure (congestive heart failure, cardiomyopathy) | ☐ | ☐ |",False
+DOC-836B97,,"51-year-old woman with known heart failure, maintained on furosemide, referred by Dr.",False
+DOC-BF4A89,P19,"Alexander Blake for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), NYHA class III, with progressive exertional dyspnea and orthopnea over the past 3 weeks.",False
+DOC-DE9FE1,P15,Indication: rule out heart failure.,False
+DOC-15394C,P21,LVEF (biplane Simpson) | 33% | 52–72% |,False
+DOC-8CA85E,"P01, P03","Known heart failure, on furosemide.",False
+DOC-B882F7,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-BE3EDB,,LVEF (biplane Simpson) | 30 % | ≥54 % |,False
+DOC-576CD0,P21,"Known heart failure, on furosemide, with a recent admission for volume overload.",False
+DOC-BE2F94,,LVEF (biplane Simpson) | 33% | ≥54% |,False
+DOC-479DBC,P21,LVEF (biplane Simpson) | 30% | 54 to 74% |,False
+DOC-3EB07F,P14,Robertson's sibling has a diagnosis of systolic dysfunction attributed to cardiomyopathy.,False
+DOC-5E298D,"P06, P21","WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-A1A143,P16,Family history: mother with heart failure diagnosed in her 70s.,False
+DOC-0ECD6A,P21,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-415300,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction given edema and long-standing diabetes and hypertension.,False
+DOC-1BE205,,LVEF (biplane Simpson) | 30% | 52 - 72% |,False
+DOC-1D33A4,P19,"54-year-old man with chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, referred by Dr.",False
+DOC-6D09EB,P19,"Carries a diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, followed since 2024.",False
+DOC-C2B90E,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-708766,P19,"History of chronic diastolic (congestive) heart failure, hypertension, obesity (BMI 34), and type 2 diabetes.",False
+DOC-D9EA39,,"Known heart failure, on furosemide.",False
+DOC-85CD11,"P18, P21","Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures, a common finding for age.",False
+DOC-D7D0A5,"P16, P21",A sibling has been diagnosed with familial cardiomyopathy and documented systolic dysfunction.,False
+DOC-DF14C6,"P07, P14, P21","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-56BE38,"P19, P21","Julie Martinez for reassessment of known chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, chronic.",False
+DOC-8AB421,"P07, P14, P21","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-D81531,"P16, P21",Family history is notable for a sibling with systolic dysfunction due to cardiomyopathy.,False
+DOC-F95C3E,P10,EF (Teichholz) | 0.,False
+DOC-47C653,"P07, P14","The differential included heart failure, venous insufficiency, calcium channel blocker-related edema, nephrotic or hepatic causes, and hypothyroidism.",False
+DOC-4E77E7,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction before initiation, given her dyspnea and edema.",False
+DOC-E1F103,P18,Findings consistent with Grade I diastolic dysfunction (impaired relaxation).,False
+DOC-2BE1E2,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-8F9764,"P18, P21",LVEF 45-55% (visual estimate).,False
+DOC-06723D,P17,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-23C911,P16,Family history is notable for a sibling with systolic dysfunction due to cardiomyopathy.,False
+DOC-D3D0A7,P15,Indication: rule out heart failure.,False
+DOC-980108,P19,"Christopher Avila for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) of ischemic etiology.",False
+DOC-EBC0F5,"P14, P20",No systolic dysfunction.,True
+DOC-0EA130,P18,LVEF | 45-55% | Visual estimate |,False
+DOC-8E7224,"P06, P07, P17",Order transthoracic echocardiogram to rule out systolic dysfunction.,False
+DOC-7E2851,P14,A sibling has known systolic dysfunction attributed to cardiomyopathy.,False
+DOC-71DE7C,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-FAC924,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-657FD6,P16,Her sibling has a diagnosis of cardiomyopathy with systolic dysfunction.,False
+DOC-24C840,"P16, P21",Family history: mother had heart failure in her late 70s.,False
+DOC-EC3B55,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-17B483,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-847640,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-88BD02,"P02, P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-C651BB,P06,"Patients with an LVEF below 30%, ejection fraction of 35% or less on prior imaging, unstable cardiopulmonary status, acute coronary syndromes, or right-to-left shunts warrant additional physician review and extended monitoring after administration.",False
+DOC-B936FF,P06,"Patients with LVEF below 30%, recent acute coronary syndrome, or severe pulmonary hypertension warrant extended physiologic monitoring and a documented risk-benefit assessment before administration.",False
+DOC-36E294,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-758B7A,,LVEF (biplane Simpson) | 33% | 52–72% |,False
+DOC-EF92D1,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-2816ED,,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-37B32D,"P05, P07, P20",Heart failure | ☐ Not applicable |,True
+DOC-75ED4A,"P17, P20, P21","Findings are suggestive of possible mild diastolic dysfunction (grade I versus indeterminate), but criteria are not fully met.",True
+DOC-1F310D,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-869BBB,"P19, P21","Thomas Brooks for evaluation of exertional dyspnea and bilateral lower extremity edema in a patient with a history of hypertension, atrial fibrillation (rate controlled), and chronic diastolic (congestive) heart failure.",False
+DOC-D53250,,"Known heart failure, maintained on furosemide.",False
+DOC-E90217,"P19, P21","Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-91F3EA,P21,"Hernandez has known heart failure, maintained on furosemide, with a recent hospital admission for volume overload.",False
+DOC-CCAE7E,"P17, P21",Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-D535E0,P19,"Indication: Chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), evaluation of LV function.",False
+DOC-F4DCE7,P21,"Known heart failure, maintained on furosemide.",False
+DOC-660180,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-EE695E,P18,LVEF | 45-55% (visual estimate) | ≥52-54% |,False
+DOC-4E398A,"P15, P21",Indication: rule out heart failure; exertional dyspnea and bilateral lower extremity edema for approximately 3 weeks.,False
+DOC-887F08,"P01, P06","Patients with an LVEF below 30%, or an ejection fraction of 35% or less with unstable symptoms, should have extended monitoring of vital signs and rhythm.",False
+DOC-5DF73C,"P19, P21","History of chronic systolic heart failure (HFrEF) due to ischemic cardiomyopathy, prior anterior MI, hypertension, type 2 diabetes, and CKD stage 3.",False
+DOC-6878A1,"P06, P07, P17","Transthoracic echocardiogram ordered to rule out systolic dysfunction, given edema, diabetes and the prescribing considerations below.",False
+DOC-6A858A,"P15, P21",Indication: Rule out heart failure.,False
+DOC-6B5B77,,LVEF (biplane Simpson) | 35 % | 52–72 |,False
+DOC-73B3D9,"P14, P20",Normal diastolic function; there is no echocardiographic evidence of diastolic dysfunction or of systolic dysfunction.,True
+DOC-EC3D5F,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-43559C,"P07, P14, P21","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-4A9797,,Findings are consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressures.,False
+DOC-1F003E,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-789150,"P19, P21","Indication: Chronic systolic heart failure (HFrEF), evaluation of LV function and surveillance of ventricular remodeling.",False
+DOC-8CD489,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-963698,,"5, consistent with Grade II-III diastolic dysfunction and elevated LV filling pressures.",False
+DOC-241BB0,P14,Question of structural heart disease or heart failure as a cause of symptoms.,False
+DOC-9E52E2,P16,Family history: mother with heart failure diagnosed at age 72.,False
+DOC-2552CC,"P11, P14","Global systolic function is normal, with ejection fraction visually and quantitatively normal at 62%.",False
+DOC-59909C,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-9ECBC5,P15,Indication: Rule out heart failure.,False
+DOC-E3050A,"P06, P20, P21","He has no history of heart failure, cardiomyopathy, or valvular disease.",True
+DOC-182B01,"P14, P20",There is no echocardiographic evidence of diastolic dysfunction.,True
+DOC-3F72FD,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-612702,P06,"Patients with unstable cardiopulmonary conditions, including those with LVEF below 30%, recent myocardial infarction, unstable angina, serious ventricular arrhythmias or high-risk QT prolongation, should undergo extended monitoring of vital signs, ECG and oxygen saturation.",False
+DOC-F77491,"P06, P07, P17","Transthoracic echocardiogram ordered to rule out systolic dysfunction prior to initiation, given age, coronary disease, and exertional limitation.",False
+DOC-374213,"P05, P07, P20","☐ Heart failure, not applicable",True
+DOC-D1B5EA,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-3D2C54,"P15, P21",Indication: Rule out heart failure.,False
+DOC-BD7746,"P17, P21","Findings may represent possible mild diastolic dysfunction (grade I–II, indeterminate), though this is age- and hypertension-related change that is difficult to separate from normal aging.",False
+DOC-474326,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-53A8CA,,"62-year-old female with known heart failure, maintained on furosemide, referred by Dr.",False
+DOC-73E1A7,P15,Indication: rule out heart failure.,False
+DOC-4D9BAF,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-58E305,P19,"Indication: Known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic cardiomyopathy.",False
+DOC-C5E57A,P19,"Jodi Jenkins for reassessment of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with progressive exertional dyspnea and bilateral leg edema over the past 3 weeks.",False
+DOC-6596F6,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressure.,False
+DOC-8468AD,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-85DA5E,P19,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-735ABD,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-BB9193,P15,Indication: Rule out heart failure.,False
+DOC-67D5A2,"P15, P21",Indication: Rule out heart failure.,False
+DOC-AA7B4D,P21,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-4A968C,P06,"Patients with LVEF below 30% or an ejection fraction of 35% or less, unstable cardiopulmonary status, or known hypersensitivity to perflutren or polyethylene glycol require additional monitoring and risk assessment before and after administration.",False
+DOC-81D360,"P01, P18, P21",Findings are consistent with grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure and normal filling pressures.,False
+DOC-E430C2,"P04, P18","Mitral inflow shows E/A reversal with prolonged deceleration time, and reduced annular tissue velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-156DCC,,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-898F4A,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding for age.",False
+DOC-9E47BF,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-C7534C,"P11, P21",RVEF (3D) | 47 % | ≥ 45 % |,False
+DOC-D220C7,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-460544,"P01, P16, P21",Family history: Mother with heart failure diagnosed in her late 60s.,False
+DOC-4411D7,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-622C01,P15,Indication: Rule out heart failure.,False
+DOC-3649AA,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-73762C,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-78F1B2,P19,"Joshua Wright for reassessment of chronic diastolic (congestive) heart failure with preserved ejection fraction (heart failure with preserved EF, chronic).",False
+DOC-B34750,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-E9C4F0,,Findings are consistent with Grade II (pseudonormal) to early Grade III diastolic dysfunction with elevated LV filling pressures.,False
+DOC-34473D,P19,"Brian Duarte for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with nonischemic dilated cardiomyopathy.",False
+DOC-75A515,"P18, P20, P21",LVEF (visual estimate) | 45-55% | Biplane not obtained |,True
+DOC-EC2AB3,P15,Indication: Rule out heart failure.,False
+DOC-1FED27,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction, given his exertional dyspnea and edema, and to establish a cardiac baseline before therapy.",False
+DOC-6F3E9C,"P19, P21","Tyler Taylor for reassessment of known chronic systolic heart failure (HFrEF), ischemic etiology.",False
+DOC-848BC4,P15,Indication: Rule out heart failure.,False
+DOC-B12C8A,P06,"WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-E2BB53,P18,"Findings are consistent with grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures, a common finding at this age.",False
+DOC-285C4A,P17,"The pattern may reflect age and hypertensive remodeling, but possible diastolic dysfunction cannot be excluded.",False
+DOC-3814CB,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-EC64C2,P16,Family history: mother had heart failure in her late 70s.,False
+DOC-F42339,"P19, P21",LVEF (biplane Simpson) | 32% | ≥54 |,False
+DOC-380E42,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-5057E5,P15,Indication: Rule out heart failure.,False
+DOC-D1C4EF,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-134FF9,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-16FB49,P16,Family history: Mother had heart failure diagnosed in her seventies.,False
+DOC-4E5ACF,"P19, P21",LVEF (biplane Simpson) | 30% | ≥ 52% |,False
+DOC-7C34FC,"P06, P07, P17","Transthoracic echocardiogram ordered to rule out systolic dysfunction before and in conjunction with SGLT2 inhibitor initiation, given age, murmur, and long-standing diabetes.",False
+DOC-7CAE71,"P15, P21",Indication: Rule out heart failure.,False
+DOC-179B7D,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-705BE1,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-DB55EA,"P14, P20",Normal global systolic function with no evidence of systolic dysfunction.,True
+DOC-2F0C28,P18,LVEF (visual estimate) | 45-55% | ≥55% |,False
+DOC-399098,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-7C5774,,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-C5BA90,P19,"Indication: Chronic dyspnea on exertion, bilateral lower extremity edema, follow-up of known chronic diastolic (congestive) heart failure.",False
+DOC-64D1F5,P21,LVEF (biplane Simpson) | 30% | 52 - 72 |,False
+DOC-EAA4CE,P21,LVEF (biplane Simpson) | 33% | 52–72% |,False
+DOC-F72834,P21,"History of known heart failure, maintained on furosemide, with a recent hospital admission for volume overload.",False
+DOC-011045,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-25D07C,"P18, P21","Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated filling pressures, a common finding at this age.",False
+DOC-4EC091,P15,Indication: Rule out heart failure.,False
+DOC-08AEE2,"P06, P20, P21",WARNING: This medication should not be used in patients with heart failure of any severity.,True
+DOC-89A900,,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-0B2A5F,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-18832E,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-4839D7,P06,"Patients with unstable cardiopulmonary conditions, including acute myocardial infarction, acute coronary syndromes, worsening or clinically unstable congestive cardiac conditions, serious ventricular arrhythmias, or respiratory failure, and patients with an LVEF below 30%, warrant extra monitoring.",False
+DOC-5CB95F,"P07, P14","The differential includes heart failure, chronic venous insufficiency, calcium channel blocker-related edema, nephrotic or hepatic causes, and venous thrombosis.",False
+DOC-FDCB50,P15,Indication: Rule out heart failure.,False
+DOC-8B17DA,P15,Indication: Rule out heart failure.,False
+DOC-A749AC,"P18, P21",Findings are consistent with grade I diastolic dysfunction with normal estimated left atrial filling pressure.,False
+DOC-CD3D18,P19,"Carries a diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, chronic.",False
+DOC-39C547,"P01, P03, P05, P07, P20",☐ Heart failure: not applicable,True
+DOC-D89618,,"Amanda Daniels for evaluation of known heart failure, on furosemide.",False
+DOC-774A9E,P15,Indication: rule out heart failure.,False
+DOC-8B7F36,"P18, P21",Findings consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressure.,False
+DOC-E99FE1,P18,LVEF (visual estimate) | 45-55% | - |,False
+DOC-5DC3BF,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction before and in the context of starting therapy, given dyspnea and edema.",False
+DOC-8E0E89,,LVEF (biplane Simpson) | 31% | ≥ 55% |,False
+DOC-97BD72,P19,"History of hypertension, obesity (BMI 36), and chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, diagnosed 2024.",False
+DOC-F418CF,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-5E8ABA,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-84B047,P21,"86-year-old female with known heart failure, on furosemide, referred by Dr.",False
+DOC-8E4F7F,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-B3CBA0,P19,"History of hypertension, type 2 diabetes, atrial fibrillation (rate-controlled), and chronic diastolic (congestive) heart failure.",False
+DOC-B62C1C,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-C7D613,"P07, P14, P20, P21","Heart failure (congestive heart failure, cardiomyopathy) | ☐ Yes   ☑ No |",True
+DOC-E73C52,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-A3184E,P19,Evaluation for chronic diastolic (congestive) heart failure.,False
+DOC-C25BBA,"P05, P07, P21","☐ | Heart failure (congestive heart failure, cardiomyopathy) |",False
+DOC-049C45,"P05, P07, P21","Heart failure (congestive heart failure, cardiomyopathy) | ☐ Yes |",False
+DOC-4B7BE7,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-12CD1A,"P15, P21",Indication: Rule out heart failure.,False
+DOC-AD81D4,"P14, P20, P21",No systolic dysfunction or diastolic dysfunction.,True
+DOC-BDB4D2,P19,"Williams is a 56-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), NYHA class III, referred by Dr.",False
+DOC-CF071A,,LVEF (biplane Simpson) | 32% | ≥ 54% |,False
+DOC-BC8A6B,"P19, P21","Rebecca Hughes for reassessment of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, chronic.",False
+DOC-DB001B,P17,Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-0F4C62,,LVEF (biplane Simpson) | 35% | 52-72% |,False
+DOC-1403AA,"P13, P20","Prior outside transthoracic study (images not available for side-by-side review) reported EF 45% by visual estimate, likely underestimated due to poor image quality.",True
+DOC-4FB37C,P21,"41-year-old male with known heart failure, on furosemide, referred by Dr.",False
+DOC-45446E,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial filling pressures, a common finding at this age.",False
+DOC-012DC0,"P05, P07, P20",☐ Heart failure – not applicable,True
+DOC-2BC28B,P06,"Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or an ejection fraction of 35% or less with recent decompensation should be monitored closely, including continuous ECG and pulse oximetry, during and after administration.",False
+DOC-5BAEDB,P19,LVEF (biplane Simpson) | 30% | 52-72 |,False
+DOC-5EC2A3,P12,3D RV ejection fraction | RVEF 47% | 45% or higher |,False
+DOC-C1A29C,"P16, P20, P21",Family history: father had heart failure in his late 70s; no known cardiomyopathy or sudden cardiac death.,True
+DOC-C7DE48,P06,"Patients with an ejection fraction of 35% or less, or LVEF below 30%, unstable cardiopulmonary conditions, or known hypersensitivity to the agent or its components require additional monitoring.",False
+DOC-F07CD7,"P02, P18","Mitral inflow shows E/A ratio less than 1 with normal deceleration time and reduced annular e' velocities, consistent with Grade I diastolic dysfunction (impaired relaxation).",False
+DOC-FAE2D3,"P14, P20, P21",There is no echocardiographic evidence of diastolic dysfunction or elevated filling pressures.,True
+DOC-5041A9,P13,"It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-A947BA,,Findings are consistent with Grade II–III diastolic dysfunction and elevated LV filling pressures.,False
+DOC-263598,"P14, P20","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-7D2C77,P15,Indication: Rule out heart failure.,False
+DOC-52D5B6,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-59539B,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-28D350,P19,"Tyler Ross for evaluation of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with worsening exertional dyspnea and bilateral leg swelling over the past 3 weeks.",False
+DOC-39A49A,"P05, P07","Heart failure (congestive heart failure, cardiomyopathy) | ☐ Yes |",False
+DOC-6C053E,,"Indication: Known heart failure, on furosemide.",False
+DOC-A2038D,"P14, P20",Global systolic function is normal; there is no evidence of systolic dysfunction.,True
+DOC-C525CD,P17,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-6421CC,"P06, P07, P17","Given exertional fatigue, ankle edema, and known coronary disease, I am ordering a transthoracic echocardiogram to rule out systolic dysfunction before and alongside starting therapy, and to establish a cardiac baseline.",False
+DOC-6BC410,P21,LVEF (biplane Simpson) | 34% | 54-74% |,False
+DOC-AC80D3,"P19, P21","86-year-old woman with chronic diastolic (congestive) heart failure, also described as heart failure with preserved ejection fraction, chronic.",False
+DOC-3D0E3F,,LVEF (biplane) | 32% | 52–72 |,False
+DOC-12806F,"P02, P14, P20, P21","Global systolic function is normal, with no evidence of systolic dysfunction.",True
+DOC-9EE50E,,LVEF (biplane Simpson) | 33% | 52 – 72% |,False
+DOC-DAFD99,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-2966CC,P16,Family history notable for a mother with heart failure diagnosed in her 70s.,False
+DOC-6ABAAE,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-72FFD5,P21,LVEF (biplane Simpson) | 35% | ≥ 54% |,False
+DOC-8416D0,P15,Indication: Rule out heart failure.,False
+DOC-F61787,P17,Findings may reflect age-related relaxation change; possible diastolic dysfunction cannot be excluded.,False
+DOC-6B2CC0,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-EFC961,P15,Indication: Rule out heart failure.,False
+DOC-072B38,"P15, P21",Indication: Rule out heart failure.,False
+DOC-2F3BD5,"P19, P21","84-year-old woman with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), NYHA class III, referred by Dr.",False
+DOC-3C04B2,"P14, P20, P21",No evidence of diastolic dysfunction and no elevation of estimated filling pressures.,True
+DOC-494249,"P01, P07, P14, P21","Michael Walsh for exertional dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-7611E8,"P05, P07, P21","☐ Heart failure (congestive heart failure, cardiomyopathy)",False
+DOC-8D64A4,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left ventricular filling pressures.,False
+DOC-C16683,,"85-year-old female with known heart failure, on furosemide, referred by Dr.",False
+DOC-4F4308,"P19, P21",Indication: Acute on chronic systolic heart failure; inpatient evaluation of LV function during current admission.,False
+DOC-7F1E2E,P17,"Findings are indeterminate and may represent possible mild diastolic dysfunction, grade I at most; filling pressures are probably normal to borderline elevated.",False
+DOC-A2D651,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-A1B83D,,Findings represent Grade III diastolic dysfunction.,False
+DOC-E8FCB3,P16,Family history: mother had heart failure in her 80s; father with hypertension.,False
+DOC-0B8E7C,P19,"Robert Stephens for evaluation of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with worsening exertional dyspnea and bilateral lower extremity edema over the past 3 weeks.",False
+DOC-1EE6CF,"P06, P21",WARNING: This medication is contraindicated in patients with symptomatic heart failure or an ejection fraction below 40%.,False
+DOC-8146AC,"P07, P14","Differential for bilateral leg edema included heart failure, chronic venous insufficiency, calcium channel blocker related edema, NSAID effect, nephrotic or hepatic causes, hypothyroidism, and obstructive sleep apnea.",False
+DOC-357646,P21,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-72D396,"P19, P21","Stephanie Davidson for reassessment of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with known ischemic cardiomyopathy.",False
+DOC-806FC5,,LVEF (biplane Simpson) | 32% | 52–72% |,False
+DOC-AC1349,"P06, P07, P17, P20","Transthoracic echocardiogram to rule out systolic dysfunction before initiation, given ankle edema and no prior cardiac imaging.",True
+DOC-12CEA2,P15,Indication: Rule out heart failure.,False
+DOC-B52369,P21,LVEF (biplane Simpson) | 32% | Severely reduced |,False
+DOC-16CAE1,"P05, P07","Heart failure (congestive heart failure, cardiomyopathy) | ☐ |",False
+DOC-5956C9,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial pressure and normal filling pressures, a common finding at this age.",False
+DOC-BF0A73,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-1A3B5A,"P16, P21",Family history: mother had heart failure in her late 70s.,False
+DOC-BB4C26,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-B36B50,P21,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-0990BF,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-2B26B3,P21,Findings are consistent with Grade II diastolic dysfunction and elevated LV filling pressures.,False
+DOC-31C8FF,P12,3D RVEF | 47% | 45% or higher |,False
+DOC-10ACE4,P21,LVEF (biplane Simpson) | 31% | 52-72% |,False
+DOC-D5384A,"P06, P21","Patients with unstable cardiopulmonary conditions, including those with an LVEF below 30%, a recent myocardial infarction, or an ejection fraction of 35% or less with symptoms at rest, require extra monitoring, and risk versus benefit must be weighed before use.",False
+DOC-28E88F,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-E380F9,,Findings are in keeping with Grade III diastolic dysfunction.,False
+DOC-1BEBED,"P19, P21","Indication: Chronic dyspnea on exertion, lower extremity edema, follow-up of known heart failure with preserved ejection fraction.",False
+DOC-638B3B,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-6ACA20,"P18, P21",Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures.,False
+DOC-6DEF75,"P10, P21",EF (Teichholz) | 0.,False
+DOC-57E53D,P19,LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-581553,"P14, P20, P21",There is no evidence of systolic dysfunction.,True
+DOC-B5C38C,"P19, P21","Indication: acute on chronic systolic heart failure, with dyspnea, orthopnea and bilateral lower extremity edema.",False
+DOC-7AA206,P06,"Patients with unstable cardiopulmonary conditions, pulmonary hypertension, or an LVEF below 30% warrant additional monitoring, including extended observation of vital signs and ECG after administration.",False
+DOC-483176,P19,"Joshua Harrison for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic etiology.",False
+DOC-1D2D31,,LVEF (biplane) | 34 % | 52-72 % |,False
+DOC-1DF285,,"Diastolic indices show a restrictive filling pattern with markedly reduced annular velocities, consistent with Grade III diastolic dysfunction and elevated LV filling pressures.",False
+DOC-FBC1F4,"P19, P21","Judith Jacobs for reassessment of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, with exertional dyspnea and intermittent lower extremity edema.",False
+DOC-49D9F3,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-06F196,P14,Family history notable for a sibling with systolic dysfunction due to cardiomyopathy.,False
+DOC-66EE49,P10,EF (Teichholz) | 0.,False
+DOC-D7E386,P18,LVEF (visual estimate) | 45–55% | ≥ 52–54% |,False
+DOC-9AA091,P19,"Hogan is a 67-year-old man with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) of ischemic etiology, referred by Dr.",False
+DOC-AC7626,P18,LVEF | 45-55% (visual estimate) | ≥52% (male) |,False
+DOC-C2902A,P18,LVEF (visual estimate) | 45-55% | ≥ 52% (male) |,False
+DOC-DE267E,P02,LVEF (biplane Simpson) | 30% | 54-74 |,False
+DOC-0AF348,"P15, P17, P20","Findings may represent possible mild diastolic dysfunction (grade I versus indeterminate), but several indices are at the threshold and the study is not definitive.",True
+DOC-13E566,P17,"Findings are indeterminate and may represent possible mild diastolic dysfunction (grade I pattern), although age, blood pressure and body habitus may contribute.",False
+DOC-2D2EE1,P16,Family history notable for a mother with heart failure diagnosed in her late 60s.,False
+DOC-2E70C2,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-1401A4,P17,Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-591847,"P07, P14",Known systolic dysfunction: none,False
+DOC-59E103,,"52-year-old woman with known heart failure, on furosemide, referred by Dr.",False
+DOC-9B3CCD,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-C0F846,"P19, P21","81-year-old woman with chronic diastolic (congestive) heart failure, hypertension, and exertional dyspnea with intermittent lower extremity edema.",False
+DOC-1EA51C,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-4B5092,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-EF9E96,P21,LVEF (biplane Simpson) | 28% | ≥52% |,False
+DOC-F5710C,P16,Family history significant for a parent with heart failure; screening study requested.,False
+DOC-0356F7,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-AC13F1,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-6461E0,"P18, P20, P21",LVEF (visual estimate) | 45-55% | Biplane not obtained |,True
+DOC-9659B7,"P06, P21","Patients with unstable cardiopulmonary conditions, and those with an LVEF below 30% or an ejection fraction of 35% or less documented on prior imaging, warrant additional monitoring after administration.",False
+DOC-9B3FEF,P06,WARNING: Contraindicated in patients with heart failure of any severity.,False
+DOC-B22F0E,P16,Family history is notable for heart failure in his mother.,False
+DOC-EADB4C,P21,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-1E7F60,P15,Indication: rule out heart failure.,False
+DOC-27B075,P15,Indication: Rule out heart failure.,False
+DOC-FBC8B6,P15,Indication: Rule out heart failure.,False
+DOC-EE5B92,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-7BFC23,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-ACEDBB,,LVEF (biplane Simpson) | 32% | 54-74% |,False
+DOC-174B51,P21,"Findings are consistent with Grade II diastolic dysfunction with elevated LV filling pressures, approaching Grade III physiology.",False
+DOC-691760,P18,LVEF | 45-55% (visual estimate) | ≥52% (male) |,False
+DOC-7F7B21,"P18, P21","Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures, a common finding at this age.",False
+DOC-E91FB0,"P06, P21","WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-EBC68C,P16,Family history: Father had heart failure in his 80s.,False
+DOC-29CA08,,"Known heart failure, on furosemide, with recent admission for volume overload.",False
+DOC-FD4730,P13,"It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-B312E8,"P13, P21","It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",False
+DOC-116261,P21,LVEF (biplane Simpson) | 28% | 52-72 |,False
+DOC-65B99D,,LVEF (biplane Simpson) | 33% | 54–74% |,False
+DOC-6F2F0B,P21,LVEF (biplane Simpson) | 30% | ≥ 52% |,False
+DOC-768B06,P06,WARNING: Contraindicated in patients with heart failure of any severity.,False
+DOC-B0EF0B,"P13, P20","Prior outside transthoracic study (report available for review, images not available) reported EF 45% by visual estimate, likely underestimated due to poor image quality.",True
+DOC-53E9B3,"P06, P20, P21","No history of heart failure, no dyspnea, orthopnea or edema.",True
+DOC-88DA65,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-B9B5C0,P18,"Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left ventricular filling pressures, a common finding at this age.",False
+DOC-F81EC9,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-7A3C18,P19,"Known chronic systolic heart failure (HFrEF), chronic, NYHA class II-III, on guideline-directed medical therapy.",False
+DOC-D3F27F,,"Findings are consistent with grade III diastolic dysfunction with markedly elevated left ventricular filling pressures (average E/e' 20, short deceleration time, reduced annular velocities).",False
+DOC-1B6B4F,"P19, P21","Known chronic systolic heart failure (HFrEF), ischemic etiology, with progressive exertional dyspnea and bilateral ankle edema over the past 3 weeks.",False
+DOC-AB2B64,"P05, P07","☐ Heart failure (congestive heart failure, cardiomyopathy)",False
+DOC-C2C7C0,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-FFD6E7,"P07, P14, P21","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-34C4FB,"P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-4EA1E7,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-5A5D58,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-5BF8B6,P19,"History of chronic systolic heart failure (HFrEF) due to ischemic cardiomyopathy, prior anterior MI, hypertension, and type 2 diabetes.",False
+DOC-BAC5C1,P15,Indication: Rule out heart failure.,False
+DOC-9350BA,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-B6F62A,P19,"Kelly Edwards for reassessment of chronic systolic heart failure (HFrEF), ischemic etiology, with progressive exertional dyspnea and bilateral lower extremity edema over the past 3 weeks.",False
+DOC-7DA210,P19,Kayla Deleon to evaluate for chronic diastolic (congestive) heart failure.,False
+DOC-351314,,LVEF (biplane Simpson) | 28% | 52-72% |,False
+DOC-85A9F1,"P14, P20, P21",There is no echocardiographic evidence of diastolic dysfunction.,True
+DOC-B75820,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-CFD4F5,,LVEF (biplane Simpson) | 30% | ≥55% |,False
+DOC-8C89CB,"P15, P21",Indication: Rule out heart failure.,False
+DOC-28A5DB,"P19, P21","Bell is a 77-year-old woman with chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF), ischemic etiology, referred by Dr.",False
+DOC-9BFF3A,P18,Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures.,False
+DOC-814098,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-E5C8BA,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-1272AD,P19,"Carries a diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction.",False
+DOC-4CD3B4,P19,"History of hypertension, type 2 diabetes mellitus, obesity (BMI 34), and chronic diastolic (congestive) heart failure.",False
+DOC-62ACC7,"P05, P07","☐ Heart failure (congestive heart failure, cardiomyopathy)",False
+DOC-C8B456,P21,Findings are consistent with Grade II to III diastolic dysfunction.,False
+DOC-DE0897,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-15A36F,"P14, P20",No systolic dysfunction or diastolic dysfunction.,True
+DOC-B8BB0F,"P06, P07, P17, P21","Transthoracic echocardiogram ordered to rule out systolic dysfunction given exertional dyspnea and edema, before and during SGLT2 inhibitor therapy.",False
+DOC-D196B3,,"Mitral inflow shows a restrictive-leaning pattern with shortened deceleration time, and tissue Doppler shows reduced annular velocities with average E/e' of 19, consistent with Grade II diastolic dysfunction and elevated LV filling pressures.",False
+DOC-D237BB,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-4498D5,"P19, P21","Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-AF800C,,LVEF (biplane Simpson) | 30% | 54-74% |,False
+DOC-2452B6,"P06, P20, P21",Patients with a history of heart failure or a left ventricular ejection fraction below 40% have an increased risk of mortality and should not receive this drug.,True
+DOC-E4BEE7,P19,Findings represent Grade III diastolic dysfunction.,False
+DOC-29A5CA,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-3869A6,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-38E69A,"P14, P20",No evidence of systolic dysfunction or diastolic dysfunction.,True
+DOC-CB0F7A,"P14, P20, P21",No evidence of systolic dysfunction.,True
+DOC-EFD1E1,,LVEF (biplane Simpson) | 35% | 52–72% |,False
+DOC-040E89,P19,Carries a diagnosis of chronic diastolic (congestive) heart failure.,False
+DOC-094C2B,P17,Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.,False
+DOC-656577,P21,"Indication: Known heart failure, on furosemide.",False
+DOC-69EBD0,"P14, P20, P21",No evidence of systolic dysfunction; LVEF approximately 62% by biplane Simpson method.,True
+DOC-6ECBD3,"P15, P17, P20","Taken together, these findings are indeterminate and may represent possible mild diastolic dysfunction, but criteria are not clearly met.",True
+DOC-77057A,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-031CC1,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-0D0750,"P14, P20",No echocardiographic evidence of heart failure; heart failure is not supported by this study as an explanation for the patient's dyspnea.,True
+DOC-109A56,"P16, P21",Family history: mother had heart failure in her late 80s.,False
+DOC-14D441,"P12, P21",3D RVEF | 47% | 45% or higher |,False
+DOC-2D2008,,"48-year-old female with known heart failure, on furosemide, referred by Dr.",False
+DOC-666D68,"P15, P21",Indication: Rule out heart failure.,False
+DOC-98C1BA,"P14, P20, P21",No echocardiographic evidence of heart failure; heart failure is not supported by this study.,True
+DOC-E3639C,"P07, P14","The differential included heart failure, but the absence of orthopnea or exertional symptoms, flat JVP, clear lungs, stable weight, normal BNP, and preserved LVEF on prior echo make a cardiac cause unlikely.",False
+DOC-1BEED0,P21,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-486D3B,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-6C0388,P18,Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures.,False
+DOC-CB7A7A,P21,LVEF (biplane Simpson) | 28% | 52-72% |,False
+DOC-3581F6,,LVEF (biplane) | 28 % | 52 - 72 % |,False
+DOC-CC56A0,,LVEF (biplane Simpson) | 30% | ≥52% (male) |,False
+DOC-F86CFE,"P17, P20, P21","Findings are possibly consistent with mild diastolic dysfunction (grade I pattern), but criteria are not fully met and the assessment is indeterminate.",True
+DOC-47429C,P14,Rule out structural heart disease and heart failure.,False
+DOC-055A14,P21,Findings are consistent with Grade II-III diastolic dysfunction and elevated left atrial and LV end-diastolic filling pressures.,False
+DOC-14CF97,"P18, P21","Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal estimated left atrial filling pressures, a common age-related finding.",False
+DOC-931BBC,"P19, P21",LVEF (biplane Simpson) | 30% | ≥54% |,False
+DOC-3CE3D7,"P16, P21",Family history: mother had heart failure in her late 80s.,False
+DOC-CF823A,P19,"Indication: Acute on chronic systolic heart failure, inpatient admission.",False
+DOC-D12EDD,"P04, P14, P20, P21",No echocardiographic evidence of heart failure.,True
+DOC-39D47B,"P15, P17, P20",Findings are indeterminate and may represent mild diastolic dysfunction versus an age-related relaxation pattern; filling pressures are not clearly elevated.,True
+DOC-7F14CF,,LVEF (biplane Simpson) | 30% | 52-72% |,False
+DOC-8101E5,"P06, P21","Patients with an LVEF below 30%, an ejection fraction of 35% or less, pulmonary hypertension, unstable angina, acute myocardial infarction, or ventricular arrhythmias warrant additional monitoring, with continuous ECG and vital sign observation during and after administration.",False
+DOC-811A41,"P19, P21","History of hypertension, type 2 diabetes mellitus, atrial fibrillation (rate-controlled) and chronic diastolic (congestive) heart failure.",False
+DOC-AA8A44,P14,A sibling has systolic dysfunction due to cardiomyopathy.,False
+DOC-B482EB,P16,Family history notable for a mother with heart failure diagnosed in her late 60s.,False
+DOC-B6C334,P16,Family history: mother had heart failure in her late 80s.,False
+DOC-CB2A7B,P19,LVEF (biplane Simpson) | 30% | ≥ 55% |,False
+DOC-68C27C,,LVEF (biplane Simpson) | 30% | 52–72% |,False
+DOC-6B4680,,LVEF (biplane) | 33% | 52-72 |,False
+DOC-98D4E7,P18,"Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, a common finding at this age.",False
+DOC-ACEEBA,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-F1CA63,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-49678B,P15,Indication: rule out heart failure; dyspnea on exertion and bilateral lower extremity edema.,False
+DOC-2DA4EA,"P19, P21","Doris Sullivan for evaluation of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with worsening exertional dyspnea and bilateral leg edema over the past three weeks.",False
+DOC-51B487,P06,"Patients with a left ventricular ejection fraction of 35% or less, or LVEF below 30% on prior imaging, unstable cardiopulmonary status, or known right-to-left shunt require extra monitoring.",False
+DOC-561153,"P14, P20",No echocardiographic evidence of heart failure.,True
+DOC-807216,P06,"WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",False
+DOC-B9A361,"P06, P21","Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or known hypersensitivity to perflutren or polyethylene glycol (PEG) require additional monitoring.",False
+DOC-BDFC54,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-FECF44,"P19, P21","Gabriela Sanders for reassessment of known chronic systolic heart failure (HFrEF), ischemic cardiomyopathy, on guideline-directed medical therapy.",False
+DOC-59A078,"P07, P14","Indication: dyspnea, evaluate for ischemia vs heart failure.",False
+DOC-7C5ECF,P11,RVEF (3D) | 47% | 45% or higher |,False
+DOC-364A0A,,LVEF (biplane Simpson) | 30% | ≥ 54% |,False
+DOC-C7ED7D,,"Grade II diastolic dysfunction with a pseudonormal-to-restrictive filling pattern, reduced septal and lateral annular e' velocities, and average E/e' of 18, consistent with elevated LV filling pressures.",False
+DOC-C99759,"P18, P21",LVEF (visual estimate) | 45-55% | ≥52-54% |,False
+DOC-8C9B47,P19,"Nicole Combs for reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF) with progressive exertional dyspnea and orthopnea over the past 3 weeks.",False
+DOC-8EFF8F,P19,"55-year-old woman with chronic diastolic (congestive) heart failure, hypertension, and obesity (BMI 34 kg/m²) presenting with exertional dyspnea and intermittent lower extremity edema.",False
+DOC-9188A4,"P06, P07, P17",Transthoracic echocardiogram ordered to rule out systolic dysfunction and assess structure and filling pressures before initiation.,False
+DOC-01F1C6,P19,Inpatient study during admission for acute on chronic systolic heart failure.,False
+DOC-BF93FB,P19,Carries a diagnosis of chronic diastolic (congestive) heart failure.,False
+DOC-35EDAF,"P14, P20",No evidence of systolic dysfunction.,True
+DOC-03AB98,"P06, P20, P21","He has no history of heart failure, no orthopnea, and no peripheral edema.",True
+DOC-B90F22,"P14, P20",There is no evidence of systolic dysfunction.,True
+DOC-BA9DE8,P16,Family history: mother with heart failure diagnosed at age 74.,False
+DOC-EA3A18,"P05, P07, P20",☐ Heart failure: not applicable,True

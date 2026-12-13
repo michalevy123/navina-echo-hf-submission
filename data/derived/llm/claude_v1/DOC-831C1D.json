@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-831C1D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Rebecca Bond",
+   "dob": "April 5, 1986 (Age 39)",
+   "sex": "Female",
+   "mrn": "PT66827"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 54-74%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate LVEF 25-35%, biplane Simpson 30%.",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 54-74%",
+    "value_as_written": "54-74%",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Inpatient study requested by Dr. Jamie Young during admission for acute on chronic systolic heart failure.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with the clinical diagnosis of acute on chronic heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "worsening dyspnea, orthopnea, and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "worsening dyspnea, orthopnea, and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "worsening dyspnea, orthopnea, and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "consistent with the clinical diagnosis of acute on chronic heart failure.",
+  "notes": "Restrictive filling pattern with elevated LA pressure, but no explicit diastolic grade or the term diastolic dysfunction. Apical thrombus not excluded due to limited views."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1972,
+  "output_tokens": 944,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

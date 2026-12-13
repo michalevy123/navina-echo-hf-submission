@@ -1,0 +1,105 @@
+{
+ "doc_id": "DOC-DF14C6",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Willis, Ashley",
+   "dob": "11/16/1954 (Age 71)",
+   "sex": "Female",
+   "mrn": "PT36695"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 62% | 54-74%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "Resting LVEF 60-65%.",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Peak exercise LVEF visually estimated at greater than 70%.",
+    "value_as_written": "greater than 70%",
+    "value_pct_low": 70,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic evidence to support heart failure as the cause of dyspnea.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Reason for termination | Fatigue and dyspnea",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Reason for termination | Fatigue and dyspnea",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "The patient reported dyspnea at peak exertion consistent with deconditioning; no chest pain.",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence to support heart failure as the cause of dyspnea.",
+  "notes": "Septal thickness 1.0 cm described as mildly increased but LVH not otherwise stated. Exercise stress echo negative for ischemia."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1983,
+  "output_tokens": 908,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

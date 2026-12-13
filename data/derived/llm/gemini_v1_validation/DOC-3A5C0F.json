@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-3A5C0F",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JOHNSON, SAVANNAH",
+   "dob": "August 1, 1949 (Age 75)",
+   "sex": "Female",
+   "mrn": "PT76329"
+  },
+  "ef_values": [
+   {
+    "quote": "ejection fraction below 40%",
+    "value_as_written": "40%",
+    "value_pct_low": 40.0,
+    "value_pct_high": 40.0,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "rule out systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "mild fatigue",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral ankle swelling",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "denies orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "PND",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to the mid-shin bilaterally",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "No echocardiogram results are available at this time.",
+  "notes": "Document is a nephrology consultation note ordering a TTE to rule out systolic dysfunction; no echocardiogram report is attached."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2549,
+  "output_tokens": 755,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 79.8
+ }
+}

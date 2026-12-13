@@ -1,0 +1,104 @@
+{
+ "doc_id": "DOC-7F1E2E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "English, Brittany",
+   "dob": "12/01/1958 (Age 67)",
+   "sex": "Female",
+   "mrn": "PT57176"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane, estimated) | 50-55% | 52-72%",
+    "value_as_written": "50-55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane, estimated"
+   }
+  ],
+  "lvef_current_pct": 52.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "possible early heart failure (preserved or mildly reduced range) versus deconditioning as the cause of exertional symptoms",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are indeterminate and may represent possible mild diastolic dysfunction, grade I at most",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction with borderline E/e' and LA size; not definitive.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Mary Park for exertional dyspnea and fatigue over the past several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "referred by Dr. Mary Park for exertional dyspnea and fatigue over the past several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity.",
+    "type": "obesity"
+   },
+   {
+    "quote": "possible early heart failure (preserved or mildly reduced range) versus deconditioning as the cause of exertional symptoms",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings are nonspecific: possible early heart failure (preserved or mildly reduced range) versus deconditioning as the cause of exertional symptoms.",
+  "notes": "Borderline study; the reader explicitly says echo cannot distinguish possible early HF from deconditioning and suggests BNP/NT-proBNP. No natriuretic peptide value is reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1600,
+  "output_tokens": 961,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

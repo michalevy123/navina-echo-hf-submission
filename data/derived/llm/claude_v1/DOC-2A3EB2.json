@@ -1,0 +1,86 @@
+{
+ "doc_id": "DOC-2A3EB2",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michael West",
+   "dob": "February 17, 1943 (Age 82)",
+   "sex": "Male",
+   "mrn": "PT44001"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Diastolic filling assessment is indeterminate on this study.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "referred by Dr. Courtney Gibson for evaluation of dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "referred by Dr. Courtney Gibson for evaluation of dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of COPD and obesity (BMI 36).",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "History of COPD and obesity (BMI 36).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; LVEF explicitly not reported numerically. Elevated RA pressure estimated, but LV filling pressure not stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1614,
+  "output_tokens": 689,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

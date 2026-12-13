@@ -1,0 +1,106 @@
+{
+ "doc_id": "DOC-9F1276",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Christopher Rodriguez",
+   "dob": "11/18/1938 (Age 87)",
+   "sex": "Male",
+   "mrn": "PT67311"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF is 60% by biplane method, concordant with visual estimate",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "87-year-old man with chronic heart failure with preserved ejection fraction, hypertension",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with the known clinical diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings are consistent with volume overload in chronic HFpEF",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with elevated filling pressures and moderate LA enlargement",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "reassessment of exertional dyspnea and increased bilateral leg edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "increased bilateral leg edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings are consistent with volume overload in chronic HFpEF",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "permanent atrial fibrillation and CKD stage 3",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "windows limited by body habitus and chronic lung disease",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with elevated filling pressures and moderate LA enlargement, in keeping with the known clinical diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction.",
+  "notes": "Diastolic grade not explicitly stated; impaired relaxation with elevated filling pressures described. Recommendation mentions optimization of diuretic therapy but does not state the patient currently takes a diuretic."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1755,
+  "output_tokens": 996,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

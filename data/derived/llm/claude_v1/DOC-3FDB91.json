@@ -1,0 +1,77 @@
+{
+ "doc_id": "DOC-3FDB91",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CALDWELL, KATHERINE",
+   "dob": "November 12, 1973 (Age 52)",
+   "sex": "Female",
+   "mrn": "PT72596"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "hyperinflated lungs (known COPD)",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "weight 104 kg, BSA 2.14 m\u00b2",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Average E/e' is approximately 13 but the tissue Doppler signal is suboptimal, so filling pressures are indeterminate.",
+  "notes": "Technically limited study; EF not reported numerically and diastolic grade not assigned. Reader states HF cannot be excluded, which is neither support nor exclusion."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1744,
+  "output_tokens": 627,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

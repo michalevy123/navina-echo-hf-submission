@@ -1,0 +1,130 @@
+{
+ "doc_id": "DOC-5CB95F",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jesse Andrews",
+   "dob": "November 6, 1967",
+   "sex": "Male",
+   "mrn": "PT87831"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential includes heart failure",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "swelling of both ankles and lower legs",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "denies orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "paroxysmal nocturnal dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea beyond his baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "weight gain",
+    "quote": "recent weight gain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs clear bilaterally without crackles",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "symmetric 1+ pitting edema to mid-shin, bilateral",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP: 48 pg/mL",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Obesity",
+    "type": "obesity"
+   },
+   {
+    "quote": "Chronic venous insufficiency",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely.",
+  "notes": "Cardiology consultation note evaluating lower extremity edema. The consultant notes heart failure is unlikely based on clinical exam, normal BNP, and normal prior echocardiogram."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2666,
+  "output_tokens": 968,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 35.9
+ }
+}

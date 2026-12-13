@@ -1,0 +1,97 @@
+{
+ "doc_id": "DOC-91F3EA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HERNANDEZ, MICHAEL",
+   "dob": "1965-03-13 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT17947"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, with LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Mr. Hernandez has known heart failure, maintained on furosemide",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports ongoing exertional dyspnea and intermittent ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports ongoing exertional dyspnea and intermittent ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "with a recent hospital admission for volume overload",
+    "assertion": "historical",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consistent with persistent volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "maintained on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and type 2 diabetes mellitus.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings indicate elevated left ventricular filling pressures.",
+  "notes": "Known HF with preserved EF (60%); echo shows elevated filling pressures and volume overload, but the reader does not explicitly state HF. No diastolic grade is given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1762,
+  "output_tokens": 789,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

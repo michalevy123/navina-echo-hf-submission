@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-42CC53",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bob Schwartz",
+   "dob": "12/09/1977 (Age 47)",
+   "sex": "Male",
+   "mrn": "PT72176"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52-72",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of chronic diastolic (congestive) heart failure (heart failure with preserved ejection fraction)",
+    "assertion": "historical"
+   },
+   {
+    "quote": "consistent with the known diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Doppler findings consistent with impaired relaxation and elevated filling pressures.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Mild concentric LV hypertrophy, impaired relaxation, and elevated filling pressures with mild left atrial enlargement, consistent with the known diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction.",
+  "notes": "Diastolic grade not explicitly stated; E/e' 13.7 is borderline, though the reader reports elevated filling pressures. SGLT2 inhibitor is only recommended, not current therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1653,
+  "output_tokens": 839,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

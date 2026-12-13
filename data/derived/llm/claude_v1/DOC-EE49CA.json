@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-EE49CA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "WILLIAMS, CLINTON",
+   "dob": "1984-09-28 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT45897"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction estimated visually at 45\u201355%.",
+    "value_as_written": "45\u201355%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF | \u226552% (male)",
+    "value_as_written": "\u226552%",
+    "value_pct_low": 52,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Dyspnea on exertion, palpitations.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Estimated filling pressures are not elevated.",
+  "notes": "LVEF reported as a wide visual range (45\u201355%) straddling the lower reference limit; the report does not state whether it is normal or mildly reduced. No heart failure statement is made."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1618,
+  "output_tokens": 579,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

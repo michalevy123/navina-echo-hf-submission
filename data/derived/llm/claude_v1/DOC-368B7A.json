@@ -1,0 +1,77 @@
+{
+ "doc_id": "DOC-368B7A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Sims, Stacey",
+   "dob": "08/24/1953 (Age 71)",
+   "sex": "Female",
+   "mrn": "PT40284"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Conclusion: Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "body habitus (BMI 36)",
+    "type": "obesity"
+   },
+   {
+    "quote": "chronic obstructive pulmonary disease with hyperinflated lungs",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Conclusion: Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; no numeric EF reported (visually grossly normal) and filling pressures indeterminate. Repeat with contrast recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1939,
+  "output_tokens": 608,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

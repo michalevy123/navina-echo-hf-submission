@@ -1,0 +1,121 @@
+{
+ "doc_id": "DOC-6D5AEA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Charles, Mary",
+   "dob": "07/04/1987 (Age 38)",
+   "sex": "Female",
+   "mrn": "PT50356"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372%",
+    "value_as_written": "52\u201372%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade III diastolic dysfunction and elevated left ventricular filling pressures.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade III diastolic dysfunction (restrictive filling) with elevated LV filling pressures; average E/e' 19.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight up approximately 9 lb.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP elevated on recent outpatient labs.",
+    "value": null,
+    "unit": null
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "BMI 36.2 kg/m\u00b2.",
+    "type": "obesity"
+   },
+   {
+    "quote": "History of hypertension and obstructive sleep apnea.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Echocardiographic findings, in the context of dyspnea, orthopnea, edema, and elevated BNP, are consistent with a clinical syndrome of congestion with preserved ejection fraction.",
+  "notes": "The report never uses the term 'heart failure'; it describes 'congestion with preserved ejection fraction'. The Pericardium section contains an awkwardly worded sentence but states there is no pericardial effusion."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1997,
+  "output_tokens": 1091,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

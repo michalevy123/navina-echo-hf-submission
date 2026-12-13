@@ -1,0 +1,106 @@
+{
+ "doc_id": "DOC-C7ED7D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brown, Sean",
+   "dob": "10/28/1977 (Age 48)",
+   "sex": "Male",
+   "mrn": "PT83537"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic function with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "are consistent with a clinical syndrome of congestion due to preserved-EF cardiac dysfunction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Grade II diastolic dysfunction with a pseudonormal-to-restrictive filling pattern",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea, orthopnea, and bilateral lower extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight up 6 lb over 2 weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "consideration of diuretic therapy for volume overload.",
+    "assertion": "present",
+    "where": "other"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity (BMI 34).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings, together with Mr. Brown's dyspnea and edema, are consistent with a clinical syndrome of congestion due to preserved-EF cardiac dysfunction.",
+  "notes": "Reader does not use the term heart failure explicitly but describes congestion due to preserved-EF cardiac dysfunction (HFpEF-type picture). BNP recommended but no value given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1802,
+  "output_tokens": 936,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

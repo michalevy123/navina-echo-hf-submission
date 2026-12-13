@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-A893F3",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 30,
+  "diastolic_grade": "III",
+  "hf_named": "Yes",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HF with reduced EF",
+  "side": "Biventricular",
+  "acuity": "Acute",
+  "rationale": "Dilated LV with LVEF 30%, restrictive filling, RV dysfunction and congestion; report states consistent with HF, new presentation."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-3F6A9B",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Pasted prescribing information (SGLT2 inhibitor warnings and precautions) embedded in the consult note",
+  "patient_in_document": {
+   "name": "WRIGHT, ERIC",
+   "dob": "1972-04-08 (Age 53)",
+   "sex": "Male",
+   "mrn": "PT45704"
+  },
+  "ef_values": [
+   {
+    "quote": "patients with an ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: Use caution in patients with a history of heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction before and during SGLT2 inhibitor therapy",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "He reports mild fatigue and occasional nocturia x1.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "He denies gross hematuria, foamy urine, flank pain, dysuria, edema, orthopnea, PND and exertional chest pain.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies gross hematuria, foamy urine, flank pain, dysuria, edema, orthopnea, PND and exertional chest pain.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "He denies gross hematuria, foamy urine, flank pain, dysuria, edema, orthopnea, PND and exertional chest pain.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic kidney disease with hypertensive contribution.",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 32",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction before and during SGLT2 inhibitor therapy",
+  "notes": "Nephrology consult, not an echo report; no echo results. Heart failure and EF text comes from pasted drug prescribing information, not about this patient; SGLT2 inhibitor is for renal protection."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1786,
+  "output_tokens": 1077,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

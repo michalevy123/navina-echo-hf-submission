@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-F07CD7",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "No",
+  "lvef_pct": 61,
+  "diastolic_grade": "I",
+  "hf_named": "No",
+  "symptoms_signs": "No",
+  "stage": "Not assessable",
+  "insight_level": "DQ",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "The document belongs to another patient because the date of birth does not match."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1931,
+  "output_tokens": 138,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

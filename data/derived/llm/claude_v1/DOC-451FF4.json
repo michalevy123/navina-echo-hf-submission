@@ -1,0 +1,106 @@
+{
+ "doc_id": "DOC-451FF4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brown, Jeremy",
+   "dob": "05/21/1971 (Age 54)",
+   "sex": "Male",
+   "mrn": "PT31616"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 30% by biplane Simpson (visual estimate range 25 to 35%)",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visual estimate range 25 to 35%",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52 - 72%",
+    "value_as_written": "52 - 72%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "54-year-old man with chronic HFrEF due to ischemic cardiomyopathy, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with ischemic cardiomyopathy and chronic HFrEF, NYHA class II",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports stable exertional dyspnea at two flights of stairs",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone, and dapagliflozin.",
+    "drug_or_device": "sacubitril/valsartan (ARNI), carvedilol (beta-blocker), spironolactone (MRA), dapagliflozin (SGLT2i)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated LV with severely reduced global function, LVEF 30% (25 to 35%), with regional wall motion abnormalities in the inferior, inferoseptal, and apical territories, consistent with ischemic cardiomyopathy and chronic HFrEF, NYHA class II.",
+  "notes": "Internal inconsistency: IVC measured 1.8 cm in table but described as normal caliber in findings. Established HFrEF patient on four-drug GDMT."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2049,
+  "output_tokens": 1054,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-F1CA63",
+ "labels": {
+  "echo_report": "No",
+  "same_patient": "Yes",
+  "lvef_pct": 62.5,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "Not assessable",
+  "insight_level": "0",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "This is an exercise stress echocardiogram rather than a resting echocardiogram report."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2002,
+  "output_tokens": 140,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

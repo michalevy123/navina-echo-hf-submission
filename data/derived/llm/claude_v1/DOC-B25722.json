@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-B25722",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jamie Church",
+   "dob": "08/25/1940 (Age 85)",
+   "sex": "Female",
+   "mrn": "PT48779"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 68%",
+    "value_as_written": "62% rest; 68% peak",
+    "value_pct_low": 62,
+    "value_pct_high": 68,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF 60 to 65% by visual and biplane estimate",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual and biplane"
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "findings do not support heart failure as the cause of dyspnea",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Reason for termination | Dyspnea and leg fatigue",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Exercise limited by dyspnea and leg fatigue, likely related to age and deconditioning.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "likely related to age and deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of elevated filling pressures at rest or with exercise; findings do not support heart failure as the cause of dyspnea.",
+  "notes": "Metoprolol is taken for non-HF reasons (hypertension), so not recorded as HF therapy. Normal study with preserved LVEF and no elevated filling pressures."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1862,
+  "output_tokens": 861,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

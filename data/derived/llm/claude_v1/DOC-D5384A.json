@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-D5384A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Williams, Billy",
+   "dob": "12/24/1981 (Age 44)",
+   "sex": "Male",
+   "mrn": "PT74783"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62% | 52\u201372%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Visually estimated LVEF is 60\u201365%, consistent with the biplane measurement.",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "including those with an LVEF below 30%",
+    "value_as_written": "below 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction of 35% or less with symptoms at rest",
+    "value_as_written": "35% or less",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Dyspnea on exertion, evaluation of cardiac structure and function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Baseline images were technically limited by body habitus",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal filling pressures.",
+  "notes": "The ejection fraction thresholds (below 30%, 35% or less) come from the ultrasound enhancing agent safety text, not from this patient's findings. Study is entirely normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2027,
+  "output_tokens": 789,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

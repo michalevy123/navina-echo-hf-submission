@@ -1,0 +1,88 @@
+{
+ "doc_id": "DOC-3E3530",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ho, Shannon",
+   "dob": "10/17/1963 (Age 61)",
+   "sex": "Female",
+   "mrn": "PT21777"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | Preserved",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "61-year-old woman with chronic diastolic (congestive) heart failure, hypertension and type 2 diabetes",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic diastolic (congestive) heart failure, i.e. heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings are consistent with the clinical diagnosis.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "She reports progressive exertional dyspnea and mild bilateral ankle swelling over the past two months.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "She reports progressive exertional dyspnea and mild bilateral ankle swelling over the past two months.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "61-year-old woman with chronic diastolic (congestive) heart failure, hypertension and type 2 diabetes",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic diastolic (congestive) heart failure, i.e. heart failure with preserved ejection fraction.",
+  "notes": "Diastolic grade is not explicitly stated, though impaired relaxation with elevated filling pressures is described. Hypertension and diabetes are listed in the clinical information."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1722,
+  "output_tokens": 800,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

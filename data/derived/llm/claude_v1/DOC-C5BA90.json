@@ -1,0 +1,99 @@
+{
+ "doc_id": "DOC-C5BA90",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "WILLIAMS, JULIE",
+   "dob": "October 13, 1948 (Age 77)",
+   "sex": "Female",
+   "mrn": "PT21901"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55\u201370",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 55\u201360%",
+    "value_as_written": "55\u201360%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "follow-up of known chronic diastolic (congestive) heart failure",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Findings are consistent with the clinical diagnosis of heart failure with preserved ejection fraction, chronic.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Chronic dyspnea on exertion, bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Elevated right atrial pressure (estimated 15 mmHg), suggesting volume overload.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 33)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the clinical diagnosis of heart failure with preserved ejection fraction, chronic.",
+  "notes": "Diastolic grade not formally assigned, though impaired relaxation with elevated filling pressures is described. Recommendation mentions diuretic adjustment, but no current HF drug is explicitly listed."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1870,
+  "output_tokens": 853,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "doc_id": "DOC-1261E1",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bradley, Dylan",
+   "dob": "11/23/1966 (Age 58)",
+   "sex": "Male",
+   "mrn": "PT37437"
+  },
+  "ef_values": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were included in outcome trials",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: Patients with heart failure and an ejection fraction below 40% were included in outcome trials",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "use in patients with heart failure should follow current guideline-directed therapy and clinical monitoring",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction before and alongside SGLT2 inhibitor initiation",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Reports mild exertional dyspnea climbing two flights of stairs, stable for several months.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea, PND, leg swelling",
+    "quote": "No orthopnea, PND, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "Jugular venous pressure not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral ankle edema absent on repeat exam; no pitting.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic and hypertensive kidney disease.",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Mild exertional dyspnea of uncertain cause; cardiac status has not been assessed.",
+  "notes": "Nephrology consult, not an echo; no echocardiogram has been done yet (ordered). The heart failure and EF text comes from an appended prescribing information excerpt, not patient findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1767,
+  "output_tokens": 975,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

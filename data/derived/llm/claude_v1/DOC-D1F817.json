@@ -1,0 +1,76 @@
+{
+ "doc_id": "DOC-D1F817",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Stephanie Duran",
+   "dob": "March 16, 1945 (Age 80)",
+   "sex": "Female",
+   "mrn": "PT72353"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 52 to 72 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "A sibling carries a diagnosis of cardiomyopathy with systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "other"
+   },
+   {
+    "quote": "despite the sibling's history of systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "other"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Ms. Duran is asymptomatic, with no exertional dyspnea, syncope, palpitations or chest pain.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of cardiomyopathy in this patient despite the sibling's history of systolic dysfunction.",
+  "notes": "Family screening study; the systolic dysfunction mentions refer to a sibling, not the patient. Normal LVEF and diastolic function."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1723,
+  "output_tokens": 662,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

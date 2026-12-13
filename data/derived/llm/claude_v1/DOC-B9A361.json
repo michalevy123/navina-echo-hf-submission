@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-B9A361",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Tucker, Ashley",
+   "dob": "07/20/1940 (Age 86)",
+   "sex": "Female",
+   "mrn": "PT41469"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson, contrast) | 62% | 55\u201370%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Global LV systolic function is normal with an estimated LVEF of 60\u201365%.",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Patients with an LVEF below 30%, unstable cardiopulmonary conditions",
+    "value_as_written": "below 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and an elevated NT-proBNP of 410 pg/mL",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "an elevated NT-proBNP of 410 pg/mL",
+    "value": 410,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "consideration of non-cardiac causes (pulmonary, anemia, deconditioning)",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No structural or functional cardiac explanation for dyspnea identified on this study.",
+  "notes": "Diastolic grade is not formally assigned; report describes age-related impaired relaxation pattern with normal filling pressures, so recorded as normal. The LVEF below 30% text is contrast agent safety boilerplate."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2047,
+  "output_tokens": 818,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

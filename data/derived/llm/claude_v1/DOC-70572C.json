@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-70572C",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Sandra Smith",
+   "dob": "08/09/1973 (Age 51)",
+   "sex": "Female",
+   "mrn": "PT37793"
+  },
+  "ef_values": [
+   {
+    "quote": "experience in patients with an ejection fraction below 40% and NYHA class IV heart failure is limited",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Use in patients with heart failure: experience in patients with an ejection fraction below 40% and NYHA class IV heart failure is limited",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction prior to and in context of SGLT2 inhibitor therapy.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "Reports mild fatigue and occasional ankle swelling at end of day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports mild fatigue and occasional ankle swelling at end of day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "No dyspnea at rest, orthopnea, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No dyspnea at rest, orthopnea, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pretibial edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease, stage 3b, with persistent albuminuria",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Intermittent ankle edema is nonspecific, but cardiac function has never been assessed.",
+  "notes": "Nephrology consult, not an echo report; echocardiogram ordered with results pending (\"No echocardiogram on file\"). The heart failure/EF text is from an appended drug-label excerpt, not about this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1730,
+  "output_tokens": 1009,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

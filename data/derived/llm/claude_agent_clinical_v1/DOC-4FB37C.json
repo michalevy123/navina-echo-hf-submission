@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-4FB37C",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 60,
+  "diastolic_grade": "II",
+  "hf_named": "Yes",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HFpEF",
+  "side": "Left",
+  "acuity": "Acute on chronic",
+  "rationale": "Known HF with preserved LVEF, elevated filling pressures and persistent venous congestion after recent volume-overload admission."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

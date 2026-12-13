@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-447B5E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Anthony Weaver",
+   "dob": "06/21/1970 (Age 55)",
+   "sex": "Male",
+   "mrn": "PT97718"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55\u201365%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "a history of chronic diastolic (congestive) heart failure",
+    "assertion": "historical"
+   },
+   {
+    "quote": "findings consistent with the known diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is normal with calculated LVEF of 60%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "He reports exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "He reports exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "hypertension, obesity, type 2 diabetes",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with elevated filling pressures and mild left atrial enlargement, findings consistent with the known diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction.",
+  "notes": "Preserved LVEF 60% with grade II diastolic pattern and elevated filling pressures; HFpEF phenotype. SGLT2 inhibitor only suggested, not documented as current therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1603,
+  "output_tokens": 820,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

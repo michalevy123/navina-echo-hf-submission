@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-34FECA",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Pasted prescribing information (SGLT2 inhibitor warnings and precautions) appended within the nephrology note.",
+  "patient_in_document": {
+   "name": "Carolyn Jordan",
+   "dob": "December 25, 1978 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT50672"
+  },
+  "ef_values": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were studied in dedicated outcome trials.",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure and an ejection fraction below 40% were studied in dedicated outcome trials.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Monitor for signs and symptoms of worsening heart failure during therapy.",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram to rule out systolic dysfunction and assess for diastolic dysfunction given dyspnea and edema",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Transthoracic echocardiogram to rule out systolic dysfunction and assess for diastolic dysfunction given dyspnea and edema",
+    "type": "diastolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "dyspnea climbing two flights of stairs",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "She reports mild ankle swelling in the evenings",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema at both ankles",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "Jugular venous pressure not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Evaluation and management of chronic kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "CKD stage 3b, A3, most consistent with diabetic kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Ms. Jordan has dyspnea and edema that could be renal or cardiac in origin.",
+  "notes": "Nephrology consult stating the echocardiogram has been ordered and not yet performed; no EF or echo findings exist. Heart failure text is from the pasted drug label, not the patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1981,
+  "output_tokens": 1100,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

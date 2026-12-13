@@ -1,0 +1,71 @@
+{
+ "doc_id": "DOC-5182D0",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Peterson, Richard",
+   "dob": "11/28/1947 (Age 78)",
+   "sex": "Male",
+   "mrn": "PT69127"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 52-72",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures; an age-related finding.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Mr. Peterson is asymptomatic, with no dyspnea, chest pain, palpitations, syncope, or exertional limitation.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures; an age-related finding.",
+  "notes": "Grade I diastolic dysfunction is mild with normal filling pressures and normal LVEF in an asymptomatic patient; no HF statement is made."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1738,
+  "output_tokens": 614,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

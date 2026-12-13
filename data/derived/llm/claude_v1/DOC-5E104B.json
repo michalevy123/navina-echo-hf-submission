@@ -1,0 +1,108 @@
+{
+ "doc_id": "DOC-5E104B",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MITCHELL, MICHAEL",
+   "dob": "October 18, 1972 (Age 53)",
+   "sex": "Male",
+   "mrn": "PT19102"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, biplane, rest | 62% | 55% or higher",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "with resting LVEF estimated at 60 to 65%",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF, post-exercise | 71% | Increase from rest",
+    "value_as_written": "71%",
+    "value_pct_low": 71,
+    "value_pct_high": 71,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "post-exercise"
+   },
+   {
+    "quote": "with post-exercise LVEF approximately 70%",
+    "value_as_written": "approximately 70%",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "post-exercise visual estimate"
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic evidence to support heart failure as the cause of the patient's dyspnea.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "evaluated at the request of Dr. Valerie Brewer for exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Leg fatigue and dyspnea at target workload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "pulmonary function testing, anemia and thyroid screening, deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence to support heart failure as the cause of the patient's dyspnea.",
+  "notes": "Exercise stress echo with normal resting and peak function; negative for ischemia."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1852,
+  "output_tokens": 947,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-B8BB0F",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "BURNETT, ERIC",
+   "dob": "August 31, 1938 (Age 88)",
+   "sex": "Male",
+   "mrn": "PT83449"
+  },
+  "ef_values": [
+   {
+    "quote": "patients with heart failure and ejection fraction below 40% were studied in dedicated trials",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: patients with heart failure and ejection fraction below 40% were studied in dedicated trials",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "in patients with heart failure, monitor for worsening symptoms and adjust concomitant therapy as needed",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction given exertional dyspnea and edema",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "ankle edema",
+    "quote": "He reports occasional ankle swelling in the evenings and mild exertional dyspnea walking two blocks.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "mild exertional dyspnea walking two blocks",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No orthopnea or PND.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "He reports stable appetite and mild fatigue.",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic and hypertensive kidney disease.",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction given exertional dyspnea and edema, before and during SGLT2 inhibitor therapy.",
+  "notes": "This is a nephrology consult, not an echo report; no EF or HF diagnosis for the patient. HF/EF text comes from appended drug prescribing information."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1761,
+  "output_tokens": 1032,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

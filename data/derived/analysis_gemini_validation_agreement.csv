@@ -1,0 +1,13 @@
+field,n,agreement,kappa
+is_echo_report,80,1.0,1.0
+doc_type,80,1.0,1.0
+wrong_patient,80,1.0,1.0
+diastolic_grade,80,0.95,0.93
+filling_pressure_elevated,80,0.975,0.96
+lvef_reduced,80,1.0,1.0
+hf_documented_in_doc,80,0.962,0.86
+reader_conclusion,80,0.888,0.85
+hf_type_stated_in_doc,80,1.0,1.0
+stage_2026,80,0.975,0.97
+primary_cause,80,0.975,0.97
+lvef_current_pct (±5 points or both absent),80,1.0,

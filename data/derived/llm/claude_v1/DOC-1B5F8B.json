@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-1B5F8B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "BRIGGS, JOANNA",
+   "dob": "1964-06-09 (Age 60)",
+   "sex": "Female",
+   "mrn": "PT18833"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60% by biplane Simpson",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "3D volumetric analysis yields RVEF 47%",
+    "value_as_written": "47%",
+    "value_pct_low": 47,
+    "value_pct_high": 47,
+    "ventricle": "RV",
+    "source": "current_study_measurement",
+    "method": "3D"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "referred by Dr. Jason King for evaluation of exertional dyspnea and palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "No structural cause for the patient's symptoms is identified on this study.",
+  "notes": "Normal study with mild concentric remodeling; no heart failure statement. Lisinopril is for hypertension."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1865,
+  "output_tokens": 567,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

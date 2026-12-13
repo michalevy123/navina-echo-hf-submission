@@ -1,0 +1,83 @@
+{
+ "doc_id": "DOC-F9218F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Reed, Ashley",
+   "dob": "07/29/1952 (Age 73)",
+   "sex": "Female",
+   "mrn": "PT27770"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 55-70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "or in patients with an ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Do not use in patients with heart failure of any severity",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Discontinue if signs or symptoms of heart failure develop.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea, orthopnea, edema",
+    "quote": "Denies dyspnea, orthopnea, edema or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure, and LVEF is well above the 40% threshold cited in the medication warning.",
+  "notes": "Medication warning text embedded in the indication section is drug-label boilerplate, not a finding about this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1707,
+  "output_tokens": 697,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

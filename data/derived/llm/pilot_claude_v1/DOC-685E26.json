@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-685E26",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Wheeler, John",
+   "dob": "05/30/1954 (Age 71)",
+   "sex": "Male",
+   "mrn": "PT40414"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with preserved LVEF of 58%.",
+    "value_as_written": "58%",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Mitral inflow E/A 1.5 with reduced annular velocities and average E/e' of 16, indicating elevated left ventricular filling pressure.",
+  "notes": "Preserved LVEF with elevated filling pressure, LA enlargement and LVH in a patient with known HF on furosemide (HFpEF pattern), though the reader does not name HF or a diastolic grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1764,
+  "output_tokens": 834,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "attempts": 1,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 4.3
+ }
+}

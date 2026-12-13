@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-E9C4F0",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brett Odonnell",
+   "dob": "December 24, 1982 (Age 43)",
+   "sex": "Male",
+   "mrn": "PT74825"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 55\u201370",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade II (pseudonormal) to early Grade III diastolic dysfunction with elevated LV filling pressures.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade II to early Grade III diastolic dysfunction with elevated LV filling pressures (average E/e' 18.7).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea, orthopnea and bilateral lower-extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "progressive exertional dyspnea, orthopnea and bilateral lower-extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea, orthopnea and bilateral lower-extremity edema over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "In the setting of dyspnea, orthopnea and peripheral edema, these findings indicate a congestive state due to impaired LV relaxation and elevated filling pressures with preserved LVEF.",
+  "notes": "The report never uses the words 'heart failure'; it describes a 'congestive state' with preserved LVEF. Moderate pulmonary hypertension and elevated RAP are also reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1806,
+  "output_tokens": 866,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "attempts": 1,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 4.3
+ }
+}

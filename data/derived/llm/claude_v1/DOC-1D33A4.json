@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-1D33A4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Lopez, Mike",
+   "dob": "03/24/1972 (Age 54)",
+   "sex": "Male",
+   "mrn": "PT31306"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 52-72",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "54-year-old man with chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "findings consistent with chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction in the appropriate clinical context",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "reassessment of symptoms of exertional dyspnea and intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "reassessment of symptoms of exertional dyspnea and intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 33)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with elevated left ventricular filling pressures and moderate left atrial enlargement, findings consistent with chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction in the appropriate clinical context.",
+  "notes": "Diastolic grade is not explicitly stated; impaired relaxation with elevated filling pressures is described. Recommendations suggest diuretic optimization but do not state the patient is currently on therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1685,
+  "output_tokens": 797,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

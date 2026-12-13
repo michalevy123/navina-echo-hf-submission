@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-1D2D31",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jones, Gerald",
+   "dob": "05/30/1958 (Age 68)",
+   "sex": "Male",
+   "mrn": "PT43782"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 34 % | 52-72 %",
+    "value_as_written": "34%",
+    "value_pct_low": 34,
+    "value_pct_high": 34,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 34,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure in the appropriate clinical setting.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is moderately to severely reduced, with a biplane LVEF of 34%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Orthopnea reported.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with heart failure in the appropriate clinical setting.",
+  "notes": "Diastolic grade III inferred from the restrictive-pattern filling profile; the report does not state a numeric grade. Prior inferior MI noted in history."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1809,
+  "output_tokens": 742,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

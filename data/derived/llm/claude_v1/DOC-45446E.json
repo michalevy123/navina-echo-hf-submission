@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-45446E",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Laurie Jimenez",
+   "dob": "March 2, 1959 (Age 67)",
+   "sex": "Female",
+   "mrn": "PT17697"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 62% | 54-74%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate of LVEF is 60-65%, concordant with biplane calculation.",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF (biplane) | 62% | 54-74%",
+    "value_as_written": "54-74%",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are consistent with Grade I diastolic dysfunction (impaired relaxation) with normal left atrial filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "no exertional dyspnea, edema, palpitations, or syncope reported",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "no exertional dyspnea, edema, palpitations, or syncope reported",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures; an expected age-related finding.",
+  "notes": "Asymptomatic patient with normal LVEF and mild grade I diastolic dysfunction with normal filling pressures. No explicit heart failure statement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1655,
+  "output_tokens": 825,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

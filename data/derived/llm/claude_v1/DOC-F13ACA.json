@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-F13ACA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Elaine King",
+   "dob": "04/07/1964 (Age 61)",
+   "sex": "Female",
+   "mrn": "PT13002"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Conclusion: Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Presenting symptoms: exertional dyspnea and bilateral lower extremity edema for several weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Presenting symptoms: exertional dyspnea and bilateral lower extremity edema for several weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of obesity (BMI 38) and COPD.",
+    "type": "obesity"
+   },
+   {
+    "quote": "History of obesity (BMI 38) and COPD.",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Conclusion: Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; no numeric EF reported and filling pressures not assessed. Reader neither supports nor refutes HF; contrast echo or cardiac MRI recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1677,
+  "output_tokens": 629,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

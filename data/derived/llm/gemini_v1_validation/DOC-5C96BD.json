@@ -1,0 +1,76 @@
+{
+ "doc_id": "DOC-5C96BD",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Robert Carroll",
+   "dob": "July 8, 1956 (Age 69)",
+   "sex": "Male",
+   "mrn": "PT53930"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62%",
+    "value_as_written": "62%",
+    "value_pct_low": 62.0,
+    "value_pct_high": 62.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "LVEF below 30%",
+    "value_as_written": "30%",
+    "value_pct_low": 30.0,
+    "value_pct_high": 30.0,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "ejection fraction of 35% or less",
+    "value_as_written": "35%",
+    "value_pct_low": 35.0,
+    "value_pct_high": 35.0,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic cause for dyspnea identified.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2824,
+  "output_tokens": 611,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 33.9
+ }
+}

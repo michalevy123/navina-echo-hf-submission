@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-811A41",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 60,
+  "diastolic_grade": "II",
+  "hf_named": "Yes",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HFpEF",
+  "side": "Left",
+  "acuity": "Acute on chronic",
+  "rationale": "Known chronic HFpEF with LVH, elevated filling pressures and volume overload; AF so no E/A."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

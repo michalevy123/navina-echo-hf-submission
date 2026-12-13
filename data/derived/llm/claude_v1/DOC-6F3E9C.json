@@ -1,0 +1,111 @@
+{
+ "doc_id": "DOC-6F3E9C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bennett, Amber",
+   "dob": "12/18/1943 (Age 82)",
+   "sex": "Female",
+   "mrn": "PT21012"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u2265 54%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of known chronic systolic heart failure (HFrEF), ischemic etiology",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Worsening dyspnea, known heart failure, assess LV function and filling pressures.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Ischemic cardiomyopathy with chronic systolic heart failure (HFrEF).",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with severely reduced systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Increasing exertional dyspnea and bilateral ankle edema over the past 3 weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Increasing exertional dyspnea and bilateral ankle edema over the past 3 weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings consistent with volume overload on a background of advanced ischemic cardiomyopathy",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include sacubitril/valsartan, carvedilol, spironolactone, furosemide.",
+    "drug_or_device": "sacubitril/valsartan (ARNI), carvedilol, spironolactone (MRA), furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Ischemic cardiomyopathy with chronic systolic heart failure (HFrEF). LVEF 30% by biplane Simpson, severely reduced.",
+  "notes": "Restrictive filling pattern described without an explicit grade; grade III inferred from the restrictive description."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2115,
+  "output_tokens": 1020,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

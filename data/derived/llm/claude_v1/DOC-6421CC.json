@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-6421CC",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RANGEL, NATHANIEL",
+   "dob": "1963-11-26 (Age 62)",
+   "sex": "Male",
+   "mrn": "PT92352"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: SGLT2 inhibitors reduce the risk of hospitalization for heart failure in adults with type 2 diabetes and established cardiovascular disease.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Monitor volume status in patients with heart failure, particularly those with an ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "I am ordering a transthoracic echocardiogram to rule out systolic dysfunction before and alongside starting therapy",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "He reports mild exertional fatigue and occasional ankle swelling at the end of the day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "He reports mild exertional fatigue and occasional ankle swelling at the end of the day.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No orthopnea, PND, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "No orthopnea, PND, chest pain, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pretibial edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs clear.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "evaluation and management of chronic kidney disease, stage 3b, with persistent albuminuria",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "No echocardiogram is on file at this time.",
+  "notes": "Nephrology consult ordering an echo; no echo results exist. The SGLT2 inhibitor prescribing-information excerpt is drug-label text, not a finding for this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1751,
+  "output_tokens": 1002,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

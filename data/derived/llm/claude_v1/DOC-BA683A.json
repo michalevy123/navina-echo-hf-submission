@@ -1,0 +1,115 @@
+{
+ "doc_id": "DOC-BA683A",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jackson, Emily",
+   "dob": "09/19/1951 (Age 73)",
+   "sex": "Female",
+   "mrn": "PT31599"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior echocardiogram (summary report): LVEF 60%, normal chamber sizes",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, venous insufficiency, medication-related edema",
+    "assertion": "other"
+   },
+   {
+    "quote": "Heart failure is unlikely: there is no jugular venous distension, no pulmonary congestion",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Bilateral lower extremity edema, evaluated at the request of Dr. Isabella Lewis.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Legs: 1+ pitting edema to mid-shin bilaterally, symmetric",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, paroxysmal nocturnal dyspnea, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated at 45 degrees, no hepatojugular reflux.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "normal S1 and S2, no S3, no murmur",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs clear to auscultation bilaterally.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP: 48 pg/mL (reference below 100)",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Chronic venous insufficiency, varicose veins bilaterally",
+    "type": "other"
+   },
+   {
+    "quote": "dihydropyridine calcium channel blocker edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Heart failure is unlikely: there is no jugular venous distension, no pulmonary congestion, no orthopnea or dyspnea, BNP is low, and the prior echo showed preserved LVEF of 60%.",
+  "notes": "Cardiology consult, not an echo report; the only echo data is a prior summary LVEF of 60%. Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1779,
+  "output_tokens": 1026,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

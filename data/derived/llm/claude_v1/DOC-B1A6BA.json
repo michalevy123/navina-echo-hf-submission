@@ -1,0 +1,54 @@
+{
+ "doc_id": "DOC-B1A6BA",
+ "extraction": {
+  "doc_type": "insurance_questionnaire",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TAYLOR, SAMANTHA",
+   "dob": "August 10, 1985 (Age 40)",
+   "sex": "Female",
+   "mrn": "PT35202"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "\u2610 Heart failure (congestive heart failure, cardiomyopathy)",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "\u2611 Asthma (mild, seasonal)",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "She confirmed that she has not been told of any cardiac or pulmonary diagnosis other than mild asthma.",
+  "notes": "Life insurance questionnaire, not an echocardiogram report; no cardiac measurements. Heart failure checkbox is unchecked."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1228,
+  "output_tokens": 451,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "doc_id": "DOC-CA91B1",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Patricia Fuller",
+   "dob": "August 7, 1967 (Age 57)",
+   "sex": "Female",
+   "mrn": "PT12460"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55-70%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic diastolic (congestive) heart failure, i.e., heart failure with preserved ejection fraction, chronic",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "fit the clinical picture of heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with elevated filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Persistent exertional dyspnea and intermittent lower extremity edema despite diuretic therapy.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Persistent exertional dyspnea and intermittent lower extremity edema despite diuretic therapy.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "despite diuretic therapy",
+    "drug_or_device": "diuretic"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34.2 kg/m\u00b2)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with grade II pattern and fit the clinical picture of heart failure with preserved ejection fraction.",
+  "notes": "HFpEF with LVEF 60%, grade II diastolic pattern, elevated filling pressures and LA enlargement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1882,
+  "output_tokens": 860,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "doc_id": "DOC-8114B4",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "WILSON, MELISSA",
+   "dob": "November 13, 1968 (Age 56)",
+   "sex": "Female",
+   "mrn": "PT94878"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 55-70",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic diastolic (congestive) heart failure, i.e. heart failure with preserved ejection fraction, chronic",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Indication: Dyspnea, known heart failure, evaluation of LV function and filling pressures.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "findings consistent with the known diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with elevated filling pressures: reduced annular e' velocities",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   },
+   {
+    "quote": "Findings are consistent with grade II LV filling abnormality.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "II",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea and intermittent lower extremity edema.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports exertional dyspnea and intermittent lower extremity edema.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Indication: Dyspnea, known heart failure, evaluation of LV function and filling pressures.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on furosemide, lisinopril and empagliflozin.",
+    "drug_or_device": "furosemide (loop diuretic), empagliflozin (SGLT2i)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Impaired relaxation with elevated filling pressures and mild left atrial enlargement, findings consistent with the known diagnosis of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction.",
+  "notes": "HFpEF with preserved LVEF 60%, grade II diastolic filling abnormality and elevated filling pressures. NT-proBNP only suggested as a future trend, no value given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1770,
+  "output_tokens": 1077,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

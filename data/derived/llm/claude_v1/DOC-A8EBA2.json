@@ -1,0 +1,74 @@
+{
+ "doc_id": "DOC-A8EBA2",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michael Morris",
+   "dob": "09/07/1974 (Age 51)",
+   "sex": "Male",
+   "mrn": "PT21841"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic performance with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "51-year-old male with known heart failure, on furosemide",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "following a recent admission for volume overload",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "51-year-old male with known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Elevated left-sided filling pressures by Doppler indices (average E/e' 16, LAVI 46 mL/m\u00b2, TR velocity 3.0 m/s).",
+  "notes": "Preserved LVEF 60% with elevated filling pressures and known HF on furosemide, consistent with HFpEF physiology, though the reader does not explicitly state HF. Diastolic grade not formally reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1681,
+  "output_tokens": 627,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "doc_id": "DOC-F2219C",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "STEELE, STEPHANIE",
+   "dob": "April 23, 1974 (Age 51)",
+   "sex": "Female",
+   "mrn": "PT46832"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echo summary (outside report, 2024): LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, venous insufficiency, calcium channel blocker-related edema, nephrotic syndrome, hepatic disease, and thyroid disease.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely: she has no orthopnea or PND, JVP is normal",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "1+ symmetric pitting edema to mid-shin",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Evaluation of bilateral lower extremity edema, referred by Dr. Jennifer Flores.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No orthopnea, PND, exertional dyspnea beyond baseline, chest pain, palpitations, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "No orthopnea, PND, exertional dyspnea beyond baseline, chest pain, palpitations, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP | Not elevated, about 6 cm H2O",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight is up about 3 lb over 4 months.",
+    "assertion": "present",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 38 pg/mL (normal <100).",
+    "value": 38,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "hypertension and obesity (BMI 33)",
+    "type": "obesity"
+   },
+   {
+    "quote": "Two pregnancies, varicose veins noted after the second",
+    "type": "other"
+   },
+   {
+    "quote": "Chronic venous insufficiency (CEAP C3-C4)",
+    "type": "other"
+   },
+   {
+    "quote": "Amlodipine-induced peripheral edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Heart failure is unlikely: she has no orthopnea or PND, JVP is normal, there is no S3, rales, or hepatojugular reflux, BNP is 38 pg/mL, and the prior echo showed LVEF 60% with a normal ECG.",
+  "notes": "This is a cardiology consult, not an echo report; the only echo data is an outside 2024 summary. Edema is attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1827,
+  "output_tokens": 1175,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

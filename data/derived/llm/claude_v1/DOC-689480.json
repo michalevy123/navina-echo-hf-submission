@@ -1,0 +1,104 @@
+{
+ "doc_id": "DOC-689480",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Davis, Jeffrey",
+   "dob": "03/26/1953 (Age 72)",
+   "sex": "Male",
+   "mrn": "PT91811"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52-72%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "72-year-old man with chronic diastolic (congestive) heart failure, hypertension",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings consistent with heart failure with preserved ejection fraction, chronic",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings support volume overload in the setting of chronic diastolic (congestive) heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Tissue Doppler shows impaired relaxation with elevated filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Normal LV systolic function, LVEF approximately 60%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "recent worsening exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "recent worsening exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings support volume overload in the setting of chronic diastolic (congestive) heart failure",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with heart failure with preserved ejection fraction, chronic: mild concentric LV hypertrophy, impaired relaxation, elevated filling pressures (E/e' 16) and moderate left atrial enlargement.",
+  "notes": "Diastolic grade is not explicitly stated; atrial fibrillation limits the A-wave assessment. LVEF is preserved (HFpEF pattern)."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1857,
+  "output_tokens": 944,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

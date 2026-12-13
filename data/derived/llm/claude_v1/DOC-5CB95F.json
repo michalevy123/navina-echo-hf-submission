@@ -1,0 +1,123 @@
+{
+ "doc_id": "DOC-5CB95F",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jesse Andrews",
+   "dob": "November 6, 1967 (Age 58)",
+   "sex": "Male",
+   "mrn": "PT87831"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram summary: LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential includes heart failure, chronic venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Bilateral lower extremity edema, evaluation requested by Dr. Cynthia Mueller.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Legs: symmetric 1+ pitting edema to mid-shin, bilateral.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, exertional dyspnea beyond his baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated, no hepatojugular reflux.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "weight gain",
+    "quote": "recent weight gain",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP: 48 pg/mL (reference below 100).",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Obesity",
+    "type": "obesity"
+   },
+   {
+    "quote": "BMI | 31.4 kg/m2",
+    "type": "obesity"
+   },
+   {
+    "quote": "Chronic venous insufficiency is likely a major contributor",
+    "type": "other"
+   },
+   {
+    "quote": "Amlodipine-induced edema is likely contributing.",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely.",
+  "notes": "Cardiology consult, not an echo report; the only echo data is a prior study summary (LVEF 60%, normal diastolic function). Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1867,
+  "output_tokens": 972,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

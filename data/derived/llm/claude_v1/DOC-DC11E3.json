@@ -1,0 +1,82 @@
+{
+ "doc_id": "DOC-DC11E3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JOHNSON, KELLY",
+   "dob": "1948-02-28 (Age 77)",
+   "sex": "Female",
+   "mrn": "PT91412"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 55-60 % | Normal",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 57.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "weight 74 kg, BSA 1.80 m\u00b2",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "No definite conclusion regarding filling pressures.",
+  "notes": "Normal LVEF with indeterminate diastolic function; no heart failure statement by reader. The hf_mimics entry is weak: no true mimic is documented, only weight and BSA."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1866,
+  "output_tokens": 688,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

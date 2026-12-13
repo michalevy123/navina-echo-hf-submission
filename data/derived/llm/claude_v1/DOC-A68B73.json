@@ -1,0 +1,54 @@
+{
+ "doc_id": "DOC-A68B73",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RAY, HEATHER",
+   "dob": "1978-07-15 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT40909"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with an EF (Teichholz) of 0.62",
+    "value_as_written": "0.62",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "Teichholz"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness and global systolic function, EF (Teichholz) 0.62.",
+  "notes": "Normal study; indication was palpitations and a murmur, not heart failure."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1758,
+  "output_tokens": 431,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

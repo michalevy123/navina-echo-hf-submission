@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-A893F3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Nicole Snow",
+   "dob": "09/18/1980",
+   "sex": "Female",
+   "mrn": "PT98675"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30%",
+    "value_as_written": "30%",
+    "value_pct_low": 30.0,
+    "value_pct_high": 30.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate of ejection fraction is 30-35%",
+    "value_as_written": "30-35%",
+    "value_pct_low": 30.0,
+    "value_pct_high": 35.0,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 30.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with heart failure.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2589,
+  "output_tokens": 645,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 16.0
+ }
+}

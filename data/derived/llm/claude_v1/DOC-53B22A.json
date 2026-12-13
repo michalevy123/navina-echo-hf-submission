@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-53B22A",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Campbell, Caleb",
+   "dob": "10/22/1943 (Age 82)",
+   "sex": "Male",
+   "mrn": "PT45878"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram (summary reviewed): LVEF 60%, normal chamber sizes",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely: no orthopnea or PND, JVP is normal",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally, symmetric, non-tender",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated at 45 degrees (approx. 6 cm H2O)",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "NT-proBNP 118 pg/mL (normal for age, drawn 2025-11-27)",
+    "value": 118,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a, stable",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Chronic venous insufficiency, varicose veins",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely: no orthopnea or PND, JVP is normal, no S3 or rales, weight is stable, natriuretic peptide is normal",
+  "notes": "Cardiology consult, not an echo report; the only echo data is a prior study summary. Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1837,
+  "output_tokens": 885,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

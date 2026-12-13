@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-040E89",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TRAVIS, NATHANIEL",
+   "dob": "January 14, 1940 (Age 86)",
+   "sex": "Male",
+   "mrn": "PT68461"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 60% | 55\u201365%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "overall ejection fraction visually estimated at 60%, in agreement with the biplane calculation",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Carries a diagnosis of chronic diastolic (congestive) heart failure.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "support the clinical diagnosis of heart failure with preserved ejection fraction, chronic",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "consistent with chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "Recent BNP elevated.",
+    "value": null,
+    "unit": null
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease stage 3",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with grade II filling abnormality and support the clinical diagnosis of heart failure with preserved ejection fraction, chronic.",
+  "notes": "Preserved LVEF 60% with grade II diastolic filling abnormality and elevated filling pressures; BNP elevated but no value given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1844,
+  "output_tokens": 897,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

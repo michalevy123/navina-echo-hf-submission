@@ -1,0 +1,122 @@
+{
+ "doc_id": "DOC-72D396",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HAMILTON, JESSE",
+   "dob": "October 20, 1967 (Age 58)",
+   "sex": "Male",
+   "mrn": "PT79519"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 27% | 52\u201372%",
+    "value_as_written": "27%",
+    "value_pct_low": 27,
+    "value_pct_high": 27,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Evaluate for ICD candidacy given persistent LVEF below 35% on therapy.",
+    "value_as_written": "below 35%",
+    "value_pct_low": null,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 27,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Worsening dyspnea, chronic HFrEF, assessment of LV function and filling pressures.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with chronic systolic heart failure (HFrEF) of ischemic etiology.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is severely reduced, with LVEF 27% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function; estimated RVSP 52 mmHg",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "He reports progressive exertional dyspnea (NYHA class III)",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "mild orthopnea over the past several weeks",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Indication: Worsening dyspnea, chronic HFrEF",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "He is on guideline-directed medical therapy.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely dilated left ventricle with severely reduced global systolic function, LVEF 27%, in keeping with chronic systolic heart failure (HFrEF) of ischemic etiology.",
+  "notes": "Restrictive filling pattern is described without an explicit grade; recorded as grade III."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2021,
+  "output_tokens": 1096,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

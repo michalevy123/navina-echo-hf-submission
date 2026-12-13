@@ -1,0 +1,73 @@
+{
+ "doc_id": "DOC-2F0C28",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Leslie Lewis",
+   "dob": "March 23, 1956 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT55678"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (visual estimate) | 45-55%",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45.0,
+    "value_pct_high": 55.0,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF (visual estimate) | 45-55% | \u226555%",
+    "value_as_written": "\u226555%",
+    "value_pct_low": 55.0,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 50.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and fatigue",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "evaluation of exertional dyspnea and fatigue",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Global LV systolic function is estimated visually at LVEF 45-55%.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2606,
+  "output_tokens": 598,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 43.1
+ }
+}

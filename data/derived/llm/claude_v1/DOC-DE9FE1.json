@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-DE9FE1",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Johnson, Ryan",
+   "dob": "01/20/1947 (Age 79)",
+   "sex": "Male",
+   "mrn": "PT74172"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Given the limitations, heart failure cannot be excluded.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Mr. Johnson is a 79-year-old man with exertional dyspnea and bilateral lower-extremity swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Mr. Johnson is a 79-year-old man with exertional dyspnea and bilateral lower-extremity swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of COPD, hypertension, and obesity.",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "History of COPD, hypertension, and obesity.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Given the limitations, heart failure cannot be excluded.",
+  "notes": "Technically limited study; no numeric EF reported (global LV function described as grossly normal). Elevated right atrial pressure suggested by dilated IVC; diastolic function not assessed."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1649,
+  "output_tokens": 650,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

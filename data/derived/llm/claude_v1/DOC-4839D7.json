@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-4839D7",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Burns, James",
+   "dob": "06/03/1943 (Age 83)",
+   "sex": "Male",
+   "mrn": "PT45179"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, contrast biplane Simpson | 62% | 52 to 72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "contrast biplane Simpson"
+   },
+   {
+    "quote": "patients with an LVEF below 30%, warrant extra monitoring",
+    "value_as_written": "below 30%",
+    "value_pct_low": null,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "worsening or clinically unstable congestive cardiac conditions",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "evaluation of exertional dyspnea and a soft systolic murmur noted on recent examination",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size and systolic performance, LVEF 62%.",
+  "notes": "Safety text about ultrasound enhancing agent is drug-label boilerplate, not about this patient. Impression notes age-related impaired relaxation pattern but normal filling pressures; no diastolic dysfunction grade assigned."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2016,
+  "output_tokens": 662,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

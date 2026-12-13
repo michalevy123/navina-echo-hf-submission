@@ -1,0 +1,95 @@
+{
+ "doc_id": "DOC-94BFAC",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Martinez, Susan",
+   "dob": "01/02/1946 (Age 79)",
+   "sex": "Female",
+   "mrn": "PT15641"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with Grade III diastolic dysfunction and elevated LV filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea, orthopnea and progressive bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight up 4 kg.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease stage 3a",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings are consistent with a clinical picture of elevated left-sided filling pressures with volume overload in a patient with preserved ejection fraction and symptomatic edema.",
+  "notes": "Report never uses the term heart failure, but describes preserved-EF physiology with Grade III diastolic dysfunction, elevated filling pressures and volume overload."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1772,
+  "output_tokens": 844,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

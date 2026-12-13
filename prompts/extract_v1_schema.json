@@ -1,0 +1,409 @@
+{
+ "type": "object",
+ "properties": {
+  "doc_type": {
+   "type": "string",
+   "enum": [
+    "tte_echo",
+    "stress_echo",
+    "tee_echo",
+    "cardiology_consult",
+    "nephrology_consult",
+    "other_consult_or_progress_note",
+    "preop_assessment",
+    "home_health_form",
+    "insurance_questionnaire",
+    "discharge_summary",
+    "medication_or_drug_info",
+    "other"
+   ]
+  },
+  "is_echo_report": {
+   "type": "boolean"
+  },
+  "contains_multiple_documents": {
+   "type": "boolean"
+  },
+  "extra_parts": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "patient_in_document": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "dob": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "sex": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "mrn": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "name",
+    "dob",
+    "sex",
+    "mrn"
+   ]
+  },
+  "ef_values": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "value_as_written": {
+      "type": "string"
+     },
+     "value_pct_low": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "value_pct_high": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "ventricle": {
+      "type": "string",
+      "enum": [
+       "LV",
+       "RV",
+       "unknown"
+      ]
+     },
+     "source": {
+      "type": "string",
+      "enum": [
+       "current_study_measurement",
+       "current_study_visual_estimate",
+       "prior_study",
+       "reference_range",
+       "other"
+      ]
+     },
+     "method": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "required": [
+     "quote",
+     "value_as_written",
+     "value_pct_low",
+     "value_pct_high",
+     "ventricle",
+     "source",
+     "method"
+    ]
+   }
+  },
+  "lvef_current_pct": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "prior_lvef_pct": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "hf_mentions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "assertion": {
+      "type": "string",
+      "enum": [
+       "affirmed_current",
+       "historical",
+       "reader_supports",
+       "negated",
+       "indication_or_question",
+       "family_history",
+       "drug_warning_or_boilerplate",
+       "form_unchecked",
+       "form_checked",
+       "other"
+      ]
+     }
+    },
+    "required": [
+     "quote",
+     "assertion"
+    ]
+   }
+  },
+  "dysfunction_mentions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "diastolic",
+       "systolic"
+      ]
+     },
+     "ventricle": {
+      "type": "string",
+      "enum": [
+       "LV",
+       "RV",
+       "unknown"
+      ]
+     },
+     "grade": {
+      "type": "string",
+      "enum": [
+       "I",
+       "II",
+       "III",
+       "indeterminate",
+       "not_stated"
+      ]
+     },
+     "assertion": {
+      "type": "string",
+      "enum": [
+       "present",
+       "negated",
+       "possible_or_indeterminate",
+       "historical",
+       "other"
+      ]
+     }
+    },
+    "required": [
+     "quote",
+     "type",
+     "ventricle",
+     "grade",
+     "assertion"
+    ]
+   }
+  },
+  "diastolic_grade": {
+   "type": "string",
+   "enum": [
+    "normal",
+    "I",
+    "II",
+    "III",
+    "indeterminate",
+    "not_reported"
+   ]
+  },
+  "filling_pressure_elevated": {
+   "type": [
+    "boolean",
+    "null"
+   ]
+  },
+  "structural_findings": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "lvh",
+     "lv_dilation",
+     "la_enlargement",
+     "regional_wall_motion_abnormality",
+     "global_hypokinesis",
+     "significant_valve_disease",
+     "rv_dysfunction",
+     "pericardial_effusion_significant"
+    ]
+   }
+  },
+  "symptoms_signs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "item": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "assertion": {
+      "type": "string",
+      "enum": [
+       "present",
+       "denied",
+       "historical"
+      ]
+     },
+     "where": {
+      "type": "string",
+      "enum": [
+       "indication",
+       "history",
+       "exam_or_findings",
+       "other"
+      ]
+     }
+    },
+    "required": [
+     "item",
+     "quote",
+     "assertion",
+     "where"
+    ]
+   }
+  },
+  "hf_therapy": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "drug_or_device": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "quote",
+     "drug_or_device"
+    ]
+   }
+  },
+  "natriuretic_peptide": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "value": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "required": [
+     "quote",
+     "value",
+     "unit"
+    ]
+   }
+  },
+  "hf_mimics": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "ckd_or_dialysis",
+       "obesity",
+       "pregnancy",
+       "copd_or_lung_disease",
+       "deconditioning",
+       "other"
+      ]
+     }
+    },
+    "required": [
+     "quote",
+     "type"
+    ]
+   }
+  },
+  "reader_conclusion": {
+   "type": "string",
+   "enum": [
+    "hf_supported",
+    "hf_not_supported",
+    "abnormal_no_hf_statement",
+    "normal_no_hf_statement",
+    "not_an_echo"
+   ]
+  },
+  "best_evidence_quote": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "notes": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "required": [
+  "doc_type",
+  "is_echo_report",
+  "contains_multiple_documents",
+  "extra_parts",
+  "patient_in_document",
+  "ef_values",
+  "lvef_current_pct",
+  "prior_lvef_pct",
+  "hf_mentions",
+  "dysfunction_mentions",
+  "diastolic_grade",
+  "filling_pressure_elevated",
+  "structural_findings",
+  "symptoms_signs",
+  "hf_therapy",
+  "natriuretic_peptide",
+  "hf_mimics",
+  "reader_conclusion",
+  "best_evidence_quote",
+  "notes"
+ ]
+}

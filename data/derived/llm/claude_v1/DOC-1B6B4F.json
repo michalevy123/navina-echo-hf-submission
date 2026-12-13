@@ -1,0 +1,115 @@
+{
+ "doc_id": "DOC-1B6B4F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hunter, John",
+   "dob": "11/01/1947 (Age 78)",
+   "sex": "Male",
+   "mrn": "PT90667"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 28% | 52-72",
+    "value_as_written": "28%",
+    "value_pct_low": 28,
+    "value_pct_high": 28,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF 25-30%, biplane 28%.",
+    "value_as_written": "25-30%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 28,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known chronic systolic heart failure (HFrEF), ischemic etiology",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF).",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings consistent with volume overload in the setting of chronic HFrEF",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Moderately dilated left ventricle with severely reduced systolic function, LVEF 28% (biplane)",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral ankle edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral ankle edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings consistent with volume overload in the setting of chronic HFrEF",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "hypertension, type 2 diabetes mellitus, and CKD stage 3",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated left ventricle with severely reduced systolic function, LVEF 28% (biplane), with regional wall motion abnormalities in the LAD territory, consistent with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF).",
+  "notes": "Restrictive filling pattern is described without an explicit grade; diastolic grade III is inferred from it. No HF drug therapy is listed in the document."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1779,
+  "output_tokens": 1083,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

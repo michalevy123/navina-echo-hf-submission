@@ -1,0 +1,110 @@
+{
+ "doc_id": "DOC-75ED4A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Frazier, Desiree",
+   "dob": "07/26/1954 (Age 71)",
+   "sex": "Female",
+   "mrn": "PT91388"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 52% | Low normal, range 50 to 55%",
+    "value_as_written": "52%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 50 to 55%",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual and biplane"
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings may represent possible early heart failure with preserved or mildly reduced function versus deconditioning",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are suggestive of possible mild diastolic dysfunction (grade I versus indeterminate), but criteria are not fully met.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction, indeterminate by current criteria",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "progressive exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral ankle swelling noted intermittently",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Findings may represent possible early heart failure with preserved or mildly reduced function versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings may represent possible early heart failure with preserved or mildly reduced function versus deconditioning; echocardiographic findings alone cannot distinguish these.",
+  "notes": "HF is raised only as a possibility alongside deconditioning, so the reader does not support or exclude it. Filling pressures are described as indeterminate, and BNP/NT-proBNP is recommended but not reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1734,
+  "output_tokens": 1015,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

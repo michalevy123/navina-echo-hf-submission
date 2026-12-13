@@ -1,0 +1,97 @@
+{
+ "doc_id": "DOC-1272AD",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "LARSON, SUSAN",
+   "dob": "1971-02-17 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT83205"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | \u226555%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Normal global systolic function with estimated LVEF 55\u201360%.",
+    "value_as_written": "55\u201360%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Carries a diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction. LVEF 55\u201360% with impaired relaxation",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "consider SGLT2 inhibitor therapy given HFpEF and diabetes.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of chronic exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of chronic exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, obesity (BMI 34), and type 2 diabetes.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction. LVEF 55\u201360% with impaired relaxation, elevated filling pressures, and moderate left atrial enlargement.",
+  "notes": "Impression states HFpEF diagnosis directly, with preserved EF and elevated filling pressures. Recommendations mention diuretic titration, but the report does not name a current diuretic."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1786,
+  "output_tokens": 935,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

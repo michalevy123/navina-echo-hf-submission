@@ -1,0 +1,10 @@
+field,agree,disagree,n,agreement,michal_uncertain
+HF named in doc,25,3,28,0.893,2
+HF type named,26,4,30,0.867,0
+LVEF (±5),27,3,30,0.9,0
+card decision,23,5,28,0.821,2
+diastolic grade,18,12,30,0.6,0
+echo report,30,0,30,1.0,0
+same patient,30,0,30,1.0,0
+stage,25,5,30,0.833,0
+symptoms/signs/therapy,27,3,30,0.9,0

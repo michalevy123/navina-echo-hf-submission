@@ -1,0 +1,94 @@
+{
+ "doc_id": "DOC-1BEBED",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HENDERSON, KAREN",
+   "dob": "July 20, 1966 (Age 60)",
+   "sex": "Female",
+   "mrn": "PT70908"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | \u2265 55%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "follow-up of known heart failure with preserved ejection fraction",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Ms. Henderson carries a diagnosis of chronic diastolic (congestive) heart failure.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are consistent with the clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Chronic dyspnea on exertion, lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Chronic dyspnea on exertion, lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "Last NT-proBNP elevated at 1,240 pg/mL.",
+    "value": 1240,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+  "notes": "HFpEF supported by preserved LVEF 60% with grade II diastolic pattern and elevated filling pressures. SGLT2 inhibitor only recommended, not documented as current therapy."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1793,
+  "output_tokens": 805,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

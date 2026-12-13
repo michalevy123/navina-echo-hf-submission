@@ -1,0 +1,81 @@
+{
+ "doc_id": "DOC-591847",
+ "extraction": {
+  "doc_type": "preop_assessment",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JORDAN, BENJAMIN",
+   "dob": "1964-08-22 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT93659"
+  },
+  "ef_values": [
+   {
+    "quote": "Transthoracic echocardiogram | LVEF 60%, normal LV size and wall thickness",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Known systolic dysfunction: none",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "No chest pain, exertional dyspnea, orthopnea, syncope, or palpitations",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "61-year-old man with controlled hypertension and hyperlipidemia, no cardiac symptoms, normal ECG, and preserved LV function on echocardiography.",
+  "notes": "Pre-operative risk assessment that only summarizes an echo result (LVEF 60%, normal diastolic function); it is not an echo report and has no heart failure mention. The LVEF is cited from a separate echo and is not a measurement of this document."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1550,
+  "output_tokens": 699,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

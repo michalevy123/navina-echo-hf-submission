@@ -1,0 +1,102 @@
+{
+ "doc_id": "DOC-4E8553",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HATFIELD, CARL",
+   "dob": "March 13, 1942 (Age 84)",
+   "sex": "Male",
+   "mrn": "PT65580"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, visual estimate) | 52-55% | Low-normal to normal",
+    "value_as_written": "52-55%",
+    "value_pct_low": 52,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane Simpson, visual estimate"
+   },
+   {
+    "quote": "LVEF approximately 50-55%, low-normal to normal, with limited endocardial definition.",
+    "value_as_written": "50-55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Symptoms may represent possible early heart failure versus deconditioning; echocardiographic findings alone do not distinguish between them.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Possible mild diastolic dysfunction (indeterminate E/e', mildly enlarged LA, reduced e' velocities).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Symptoms may represent possible early heart failure versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Symptoms may represent possible early heart failure versus deconditioning; echocardiographic findings alone do not distinguish between them.",
+  "notes": "Borderline, technically limited study; LVEF low-normal to normal with possible grade I diastolic dysfunction. Reader recommends BNP/NT-proBNP; none reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1666,
+  "output_tokens": 931,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

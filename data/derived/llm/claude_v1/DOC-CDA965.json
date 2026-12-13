@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-CDA965",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Walker, Larry",
+   "dob": "09/26/1945 (Age 79)",
+   "sex": "Male",
+   "mrn": "PT52649"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 52 - 72",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "79-year-old male with known heart failure, on furosemide",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with elevated right atrial pressure and with the clinical picture of volume overload in this patient with heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "following a recent admission for volume overload",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Mr. Walker reports persistent exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Mr. Walker reports persistent exertional dyspnea and mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "79-year-old male with known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated IVC with reduced collapsibility, consistent with elevated right atrial pressure and with the clinical picture of volume overload in this patient with heart failure.",
+  "notes": "Preserved LVEF 60% with elevated filling pressures (E/e' 17, restrictive-type inflow) and no explicit diastolic grade stated; pattern consistent with HFpEF."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1793,
+  "output_tokens": 807,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "doc_id": "DOC-B52369",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Amber Williams",
+   "dob": "09/19/1955 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT37261"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 32% | Severely reduced",
+    "value_as_written": "32%",
+    "value_pct_low": 32,
+    "value_pct_high": 32,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visually estimated LVEF is 30 to 35%, concordant with the biplane calculation of 32%.",
+    "value_as_written": "30 to 35%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 32,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Dilated left ventricle with severely reduced LV systolic function, LVEF approximately 32%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic) and spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with severely reduced LV systolic function, LVEF approximately 32%, global hypokinesis with regional accentuation in the anteroseptal and apical segments.",
+  "notes": "Report never uses the term heart failure, but shows severely reduced LVEF, elevated filling pressures, and a clinical picture of exertional dyspnea, orthopnea and edema on diuretics."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1759,
+  "output_tokens": 980,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "doc_id": "DOC-806FC5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Zachary Vasquez",
+   "dob": "December 24, 1948 (Age 77)",
+   "sex": "Male",
+   "mrn": "PT59227"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 32% | 52\u201372%",
+    "value_as_written": "32%",
+    "value_pct_low": 32,
+    "value_pct_high": 32,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 30\u201335% by biplane Simpson",
+    "value_as_written": "30\u201335%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "52\u201372%",
+    "value_as_written": "52\u201372%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 32,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Findings are consistent with heart failure in the appropriate clinical setting.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall systolic function is moderately to severely reduced with LVEF approximately 30\u201335% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Weight gain of approximately 6 lb over two weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated left ventricle with global hypokinesis and markedly reduced LVEF of approximately 32%, worse inferiorly.",
+  "notes": "Diastolic grade is not explicitly stated; restrictive-pattern inflow was recorded as grade III by inference. Prior inferior MI is documented."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1858,
+  "output_tokens": 955,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-7DA210",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 60,
+  "diastolic_grade": "II",
+  "hf_named": "Yes",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HFpEF",
+  "side": "Left",
+  "acuity": "Chronic",
+  "rationale": "Preserved LVEF with LVH, grade II diastolic dysfunction, LA enlargement and congestion; report states chronic HFpEF."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

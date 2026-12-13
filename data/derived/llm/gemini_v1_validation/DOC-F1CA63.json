@@ -1,0 +1,94 @@
+{
+ "doc_id": "DOC-F1CA63",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hudson, Monica",
+   "dob": "02/29/1964",
+   "sex": "Female",
+   "mrn": "PT39326"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60 to 65% by visual estimate and biplane Simpson.",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60.0,
+    "value_pct_high": 65.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "visual estimate and biplane Simpson"
+   },
+   {
+    "quote": "Peak LVEF greater than 70%.",
+    "value_as_written": "greater than 70%",
+    "value_pct_low": 70.0,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure at rest or with exercise.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "62-year-old woman referred by Dr. Shari Conway for exertional dyspnea.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Exercise was terminated for leg fatigue and mild shortness of breath at a level appropriate for the workload.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Exercise was terminated for leg fatigue and mild shortness of breath at a level appropriate for the workload.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure at rest or with exercise.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2692,
+  "output_tokens": 799,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 32.7
+ }
+}

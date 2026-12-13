@@ -1,0 +1,110 @@
+{
+ "doc_id": "DOC-6D09EB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JACKSON, TRACI",
+   "dob": "June 24, 1986 (Age 39)",
+   "sex": "Female",
+   "mrn": "PT31170"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 55-70%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 55-60%, concordant with biplane measurement of 60%",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Carries a diagnosis of chronic diastolic (congestive) heart failure, heart failure with preserved ejection fraction, followed since 2024.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are consistent with the known diagnosis of chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure).",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide, losartan and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic) and spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP at last visit 312 pg/mL.",
+    "value": 312,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity (BMI 36).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the known diagnosis of chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure).",
+  "notes": "Preserved LVEF with grade II diastolic pattern and elevated filling pressures; consistent with HFpEF. Recommendations mention considering an SGLT2 inhibitor."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1880,
+  "output_tokens": 1037,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-5C96BD",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Robert Carroll",
+   "dob": "July 8, 1956 (Age 69)",
+   "sex": "Male",
+   "mrn": "PT53930"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62% | 52\u201372",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Patients with LVEF below 30%, unstable cardiopulmonary conditions",
+    "value_as_written": "below 30%",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction of 35% or less with recent decompensation warrant additional monitoring",
+    "value_as_written": "35% or less",
+    "value_pct_low": null,
+    "value_pct_high": 35,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Maureen Barnes for exertional dyspnea and evaluation of left ventricular function",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic cause for dyspnea identified.",
+  "notes": "The ultrasound-enhancing agent safety paragraph contains EF thresholds (30%, 35%) that are template text, not this patient's findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2085,
+  "output_tokens": 680,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

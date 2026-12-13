@@ -1,0 +1,73 @@
+{
+ "doc_id": "DOC-ABC646",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Amy Wang",
+   "dob": "June 6, 1969 (Age 56)",
+   "sex": "Female",
+   "mrn": "PT77123"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Conclusion: Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Amanda Alvarez for dyspnea on exertion and bilateral lower extremity edema, 3 months in duration",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema, 3 months in duration",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Body habitus: Obese; BMI 38 kg/m\u00b2.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Conclusion: Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; EF not reported numerically (global LV function grossly normal on limited views). E/e' borderline elevated and nonspecific, so filling pressure was not clearly stated as elevated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1707,
+  "output_tokens": 606,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

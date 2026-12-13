@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-51B487",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Watson, Brandon",
+   "dob": "11/04/1976 (Age 49)",
+   "sex": "Male",
+   "mrn": "PT27706"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic performance is normal, with LVEF 61% by biplane Simpson's method.",
+    "value_as_written": "61%",
+    "value_pct_low": 61,
+    "value_pct_high": 61,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Patients with a left ventricular ejection fraction of 35% or less, or LVEF below 30% on prior imaging",
+    "value_as_written": "35% or less",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "referred by Dr. Katherine Roberts for evaluation of exertional dyspnea and a prior abnormal ECG",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function and normal estimated filling pressures.",
+  "notes": "The LVEF thresholds of 35% and 30% come from the ultrasound enhancing agent safety boilerplate and are not this patient's values."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1904,
+  "output_tokens": 611,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

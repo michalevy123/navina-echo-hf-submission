@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-344DD5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Williams, Amanda",
+   "dob": "03/12/1982 (Age 43)",
+   "sex": "Female",
+   "mrn": "PT69143"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No evidence of heart failure by echocardiographic criteria.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "No systolic dysfunction or diastolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "No systolic dysfunction or diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and palpitations over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "other",
+    "quote": "evaluation of exertional dyspnea and palpitations over the past 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No evidence of heart failure by echocardiographic criteria.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2548,
+  "output_tokens": 638,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 25.2
+ }
+}

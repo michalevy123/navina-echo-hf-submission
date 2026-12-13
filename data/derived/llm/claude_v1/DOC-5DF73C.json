@@ -1,0 +1,127 @@
+{
+ "doc_id": "DOC-5DF73C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MILLER, ANNA",
+   "dob": "1943-08-18 (Age 82)",
+   "sex": "Female",
+   "mrn": "PT96817"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 27% | \u2265 54%",
+    "value_as_written": "27%",
+    "value_pct_low": 27,
+    "value_pct_high": 27,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF 25-30% by biplane Simpson, visually concordant.",
+    "value_as_written": "25-30%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 27%",
+    "value_as_written": "27%",
+    "value_pct_low": 27,
+    "value_pct_high": 27,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 27,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of chronic systolic heart failure (HFrEF) due to ischemic cardiomyopathy",
+    "assertion": "historical"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF), ischemic cardiomyopathy: moderately dilated LV with severely reduced systolic function",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced systolic function with global hypokinesis",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "consistent with grade III diastolic filling abnormality and elevated left atrial pressure",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports progressive exertional dyspnea (NYHA class III)",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "two-pillow orthopnea over recent weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings consistent with volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF), ischemic cardiomyopathy: moderately dilated LV with severely reduced systolic function, LVEF approximately 27%.",
+  "notes": "Apical windows limited; LV apex incompletely evaluated for thrombus. Prior echo 14 months ago, no EF given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1996,
+  "output_tokens": 1116,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

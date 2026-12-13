@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-4E77E7",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Pasted prescribing information excerpt for SGLT2 inhibitors (drug label text) appended within the nephrology note.",
+  "patient_in_document": {
+   "name": "Chelsea Cherry",
+   "dob": "05/13/1939 (Age 86)",
+   "sex": "Female",
+   "mrn": "PT99886"
+  },
+  "ef_values": [
+   {
+    "quote": "patients with heart failure and ejection fraction below 40% is based on the studied populations",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: Clinical trial experience in patients with heart failure and ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "evaluate cardiac function and volume status in patients with symptoms of heart failure before and after initiation",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction before initiation",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "She reports mild exertional dyspnea on one flight of stairs and trace ankle swelling by evening.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "ankle edema",
+    "quote": "trace ankle swelling by evening",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, chest pain, syncope",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "pedal edema",
+    "quote": "Trace bilateral pedal edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/G4, A3, most consistent with diabetic and hypertensive kidney disease.",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Exertional dyspnea and trace edema of uncertain cause; cardiac contribution to be clarified.",
+  "notes": "This is a nephrology consult, not an echo report; echo is only ordered. The heart failure text comes from a pasted drug label excerpt, not a diagnosis."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1946,
+  "output_tokens": 991,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

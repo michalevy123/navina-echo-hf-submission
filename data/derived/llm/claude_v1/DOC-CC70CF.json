@@ -1,0 +1,91 @@
+{
+ "doc_id": "DOC-CC70CF",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Clarke, Thomas",
+   "dob": "09/20/1967 (Age 58)",
+   "sex": "Male",
+   "mrn": "PT98223"
+  },
+  "ef_values": [
+   {
+    "quote": "LV ejection fraction (biplane Simpson) | 60 % | 52 to 72",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Use of this drug should be avoided in patients with a left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No prior diagnosis of cardiomyopathy or heart failure, and no history of myocardial infarction.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Do not use in patients with NYHA Class IV heart failure, or symptomatic heart failure with recent decompensation requiring hospitalization.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Clinical reassessment for heart failure symptoms at follow-up per prescribing guidance",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea, orthopnea, peripheral edema",
+    "quote": "No dyspnea, orthopnea, or peripheral edema reported at the time of the study.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure.",
+  "notes": "The pasted dronedarone-style warning text is drug label boilerplate and does not describe this patient. Study is entirely normal with LVEF 60%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1758,
+  "output_tokens": 876,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

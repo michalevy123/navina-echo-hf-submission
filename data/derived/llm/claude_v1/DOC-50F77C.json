@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-50F77C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "KELLEY, RUSSELL",
+   "dob": "1953-11-12 (Age 72)",
+   "sex": "Male",
+   "mrn": "PT95713"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Prior outside transthoracic study reported EF 45% by visual estimate",
+    "value_as_written": "45%",
+    "value_pct_low": 45,
+    "value_pct_high": 45,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF (biplane) | 60% | 52\u201372%",
+    "value_as_written": "52\u201372%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": 45,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: exertional dyspnea and reassessment after a prior outside echocardiogram",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "The previously reported EF of 45% is not confirmed. The current quantitative study supersedes the outside estimate.",
+  "notes": "Prior outside EF 45% was superseded by the current normal quantitative LVEF of 60%. Recommends non-cardiac evaluation of exertional dyspnea."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1756,
+  "output_tokens": 698,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

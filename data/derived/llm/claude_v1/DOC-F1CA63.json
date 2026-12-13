@@ -1,0 +1,96 @@
+{
+ "doc_id": "DOC-F1CA63",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hudson, Monica",
+   "dob": "02/29/1964 (Age 62)",
+   "sex": "Female",
+   "mrn": "PT39326"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60 to 65% by visual estimate and biplane Simpson.",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "visual estimate and biplane Simpson"
+   },
+   {
+    "quote": "Peak LVEF greater than 70%.",
+    "value_as_written": "greater than 70%",
+    "value_pct_low": 70,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure at rest or with exercise.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Shari Conway for exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Exercise was terminated for leg fatigue and mild shortness of breath",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Exercise was terminated for leg fatigue and mild shortness of breath",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "including pulmonary function testing, hemoglobin and thyroid assessment, and deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure at rest or with exercise.",
+  "notes": "Negative stress echo with normal resting and peak function; HF only appears as the referral question and is then negated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1869,
+  "output_tokens": 827,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

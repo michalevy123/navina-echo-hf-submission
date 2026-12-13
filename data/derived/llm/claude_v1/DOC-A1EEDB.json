@@ -1,0 +1,117 @@
+{
+ "doc_id": "DOC-A1EEDB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Robert Curry",
+   "dob": "November 22, 1983 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT99787"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 55 to 70%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual LVEF estimate 25 to 35%, with biplane Simpson 30%.",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Estimated RVEF mildly reduced by visual assessment.",
+    "value_as_written": "mildly reduced",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "RV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Acute on chronic systolic heart failure, inpatient admission.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with the clinical diagnosis of acute on chronic heart failure with reduced ejection fraction",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Dilated left ventricle with severely reduced global systolic function, LVEF 30% (range 25 to 35%)",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mildly reduced RV systolic function with mild RV dilation.",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive diastolic filling pattern with elevated filling pressures (average E/e' 21)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "Small left pleural effusion noted.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Dilated left ventricle with severely reduced global systolic function, LVEF 30% (range 25 to 35%), consistent with the clinical diagnosis of acute on chronic heart failure with reduced ejection fraction.",
+  "notes": "Restrictive filling pattern was mapped to grade III although the report does not state a numeric grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2109,
+  "output_tokens": 1064,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

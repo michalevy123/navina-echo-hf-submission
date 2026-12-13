@@ -1,0 +1,66 @@
+{
+ "doc_id": "DOC-68908F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "STEPHENS, CAROL",
+   "dob": "1938-05-09 (Age 87)",
+   "sex": "Female",
+   "mrn": "PT97278"
+  },
+  "ef_values": [
+   {
+    "quote": "EF (Teichholz) | 0.62 | 0.55-0.70",
+    "value_as_written": "0.62",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "Teichholz"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "for evaluation of exertional dyspnea and a systolic murmur noted on recent examination",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Evaluate non-cardiac contributors to exertional dyspnea, including pulmonary, anemia and deconditioning.",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function for age. Filling pressures not elevated.",
+  "notes": "Normal study; exertional dyspnea attributed to possible non-cardiac causes. No heart failure mentioned."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1690,
+  "output_tokens": 553,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

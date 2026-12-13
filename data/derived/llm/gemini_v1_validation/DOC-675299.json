@@ -1,0 +1,81 @@
+{
+ "doc_id": "DOC-675299",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "PATEL, ROBIN",
+   "dob": "January 30, 1975 (Age 50)",
+   "sex": "Female",
+   "mrn": "PT77060"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "50-year-old woman with known heart failure, on furosemide, recently admitted for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are consistent with the clinical picture of congestion in this patient with known heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "recently admitted for volume overload.",
+    "assertion": "historical",
+    "where": "history"
+   },
+   {
+    "item": "congestion",
+    "quote": "Dilated IVC with reduced respiratory collapse, suggesting elevated right atrial pressure and persistent congestion.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "on furosemide",
+    "drug_or_device": "furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the clinical picture of congestion in this patient with known heart failure.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2658,
+  "output_tokens": 631,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 41.5
+ }
+}

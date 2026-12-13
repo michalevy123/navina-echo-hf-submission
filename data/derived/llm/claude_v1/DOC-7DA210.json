@@ -1,0 +1,84 @@
+{
+ "doc_id": "DOC-7DA210",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Christian Valentine",
+   "dob": "12/06/1973 (Age 52)",
+   "sex": "Male",
+   "mrn": "PT82456"
+  },
+  "ef_values": [
+   {
+    "quote": "Ejection fraction is 60% by biplane Simpson method.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Study requested by Dr. Kayla Deleon to evaluate for chronic diastolic (congestive) heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Findings consistent with chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "seen for exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "seen for exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "a history of hypertension and obesity",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with chronic heart failure with preserved ejection fraction (chronic diastolic congestive heart failure): normal LVEF 60%, impaired relaxation, elevated filling pressures, moderate LA enlargement.",
+  "notes": "Report describes grade II diastolic pattern with elevated filling pressures but never uses the term 'diastolic dysfunction'. NT-proBNP only recommended, not measured."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1618,
+  "output_tokens": 750,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

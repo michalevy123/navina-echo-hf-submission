@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-41A7C9",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "ROSS, SHAWN",
+   "dob": "July 14, 1959 (Age 66)",
+   "sex": "Male",
+   "mrn": "PT56307"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "That study reported EF 45% by visual estimate, likely underestimated due to poor image quality.",
+    "value_as_written": "45%",
+    "value_pct_low": 45,
+    "value_pct_high": 45,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372%",
+    "value_as_written": "52\u201372%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": 45,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Daniel Chan for exertional dyspnea and evaluation of left ventricular function",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness and systolic function. LVEF 60% by biplane Simpson method.",
+  "notes": "Prior outside study EF 45% by visual estimate is explicitly superseded by the current quantified study. Dyspnea is suggested to have possible non-cardiac causes."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1708,
+  "output_tokens": 712,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

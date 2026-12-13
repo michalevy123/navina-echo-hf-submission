@@ -1,0 +1,1001 @@
+doc_id,R1,R2,R3,replay_label,table_label,n_ef_linked,r1_reasons,r1_first_raw,r1_first_context,has_true_lvef_below_50
+DOC-5CAC52,True,False,False,EF<50,EF<50,2,decimal_fraction,0.62,Ds | 3.1 cm | 2.5-4.0 |  IVSd | 1.0 cm | 0.6-1.0 |  LVPWd | 0.9 cm | 0.6-1.0 |  EF (Teichholz) | 0.62 | 0.52-0.72 |  LV mass index | 86 g/m² |,False
+DOC-EB4403,True,True,False,Multiple,Multiple,2,lvef_below_50,30%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 153 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 44 mL,True
+DOC-A1220C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9BBD24,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,cm | 2.4-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.8 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-F576C3,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-75D8D4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F6102F,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"r the presence of any condition that precludes administration. Patients with an LVEF below 30%, unstable cardiopulmonary status, or a recent acu",False
+DOC-8C6783,True,True,False,Multiple,Multiple,5,lvef_below_50|rvef,25%,V EDV (biplane) | 196 mL | 56-104 mL |  LV ESV (biplane) | 147 mL | 19-49 mL |  LVEF (biplane Simpson) | 25% | ≥55% |  LA volume index | 46 mL/m,True
+DOC-AAC8E9,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D57864,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-ECAD35,True,True,False,Multiple,Multiple,5,boilerplate_threshold,40%,"g structural heart disease, including heart failure, or with a left ventricular ejection fraction below 40%, unless assessed by a cardiologist. Obtain baseli",False
+DOC-BF3091,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | Biplane not obtained |  LA dia,False
+DOC-635F48,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-CA91B1,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-675299,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9B352A,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel readily available. Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or a histor",False
+DOC-AB39B4,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,30%, LVEDV (biplane) | 218 mL | 62–150 mL |  LVESV (biplane) | 152 mL | 21–61 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 44 mL,True
+DOC-0F0F45,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-079B12,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-1B5F8B,True,False,False,EF<50,EF<50,6,rvef,47%,4 cm | <4.1 cm |  TAPSE | 2.2 cm | ≥1.7 cm |  RV S' | 13 cm/s | ≥9.5 cm/s |  3D RVEF | 47% | 45% or higher |  3D RV end-diastolic volume | 78 mL,False
+DOC-D537E9,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,30%, 158 mL | Increased |  LV end-systolic volume (biplane) | 110 mL | Increased |  LVEF (biplane Simpson) | 30% | Severely reduced |  LA volume ind,True
+DOC-EDAF00,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-400C80,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C34E89,True,True,False,Multiple,Multiple,2,boilerplate_threshold|lvef_below_50,30%,cm | 2.4-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-8A44A1,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A55A16,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D19D64,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50|misparsed_number,2,"mildly limited in the lateral wall; ultrasound enhancing agent not required for LVEF quantification. Complete 2D, color, spectral and tissue Dop",True
+DOC-374699,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-3C314E,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-7E8BAD,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D793D4,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-368B7A,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-770D07,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|range_low_end,27%, 238 mL | Increased |  LV end-systolic volume (biplane) | 174 mL | Increased |  LVEF (biplane Simpson) | 27% | Severely reduced |  LA volume ind,True
+DOC-96F401,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-CEFD5E,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C92042,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-72237F,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50,30%,"lsartan, carvedilol, spironolactone, and furosemide. Last echocardiogram showed LVEF 30%. Indication: Reassessment of LV function and filling pr",True
+DOC-722E35,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,"zation, or NYHA Class IV heart failure. Use in patients with a left ventricular ejection fraction below 40% should be avoided unless benefit clearly outweigh",False
+DOC-B1B306,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-36DD89,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-831C1D,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,| 182 mL | 56-104 mL |  LV end-systolic volume (biplane) | 128 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 44 mL,True
+DOC-FFF20C,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,"m |  IVSd | 1.0 cm | 0.6-1.0 cm |  LV posterior wall d | 0.9 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | ≥52% (male) |  Left atrium, AP",False
+DOC-1B4E03,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|range_low_end,30%,0 |  LV EDV (biplane) | 218 mL | 62–150 |  LV ESV (biplane) | 152 mL | 21–61 |  LVEF (biplane Simpson) | 30% | 52–72 |  LA volume index | 41 mL/,True
+DOC-D71E10,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,itiate therapy in patients with symptomatic heart failure or a left ventricular ejection fraction below 40%. Assess cardiac function before starting treatmen,False
+DOC-35ED35,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-72576E,True,False,False,EF<50,EF<50,3,boilerplate_threshold|lvef_below_50|range_low_end,30%,V EDV (biplane) | 196 mL | 62-150 mL |  LV ESV (biplane) | 137 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 43 mL,True
+DOC-7AAA9B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-8E119E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9954EA,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D96093,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,V EDV (biplane) | 210 mL | 56-104 mL |  LV ESV (biplane) | 147 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  Global longitudinal strai,True
+DOC-AF01FB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-CDA965,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D51779,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D89593,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,ness (diastole) | 1.0 cm | |  Posterior wall thickness (diastole) | 0.9 cm | |  LVEF (visual estimate) | 45-55% | Visual estimate |  Left atrial,False
+DOC-EB4425,True,False,False,EF<50,EF<50,3,lvef_below_50,30%, (biplane) | 228 mL (108 mL/m²) | ≤ 74 mL/m² |  LVESV (biplane) | 160 mL | — |  LVEF (biplane Simpson) | 30% | ≥ 52% |  IVSd / PWd | 1.0 / 0.9 c,True
+DOC-A11DF0,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-05AC90,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-415BCE,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-67182B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F4F40A,False,True,True,Multiple,Multiple,3,,,,False
+DOC-BEFD9A,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-DC11E3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-03D419,True,False,False,EF<50,EF<50,3,lvef_below_50,28%,1.0 cm |  PWd | 0.8 cm | 0.6–1.0 cm |  LV EDV (biplane) | 218 mL | 62–150 mL |  LVEF (biplane Simpson) | 28% | 52–72% |  LA volume index | 46 mL,True
+DOC-8F35EB,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-C8FBC0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-42CC53,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-815B4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-C736D1,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D5C8E1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E7726D,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1B4127,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-4E77DB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6E53D7,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"hmias, as well as patients with severely reduced cardiac function (for example, LVEF below 30% or ejection fraction of 35% or less), should be c",False
+DOC-204E4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-517743,False,True,True,Multiple,Multiple,3,,,,False
+DOC-B209B7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C6C902,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-5A2C75,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,cm | 2.2–4.0 cm |  IVSd | 0.8 cm | 0.6–0.9 cm |  LVPWd | 0.8 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 30% | ≥55% |  LV end-diastolic volume |,True
+DOC-2A3EB2,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-C27D2B,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,30%,cm |  LVPWd | 0.8 cm | 0.6-0.9 cm |  LVEDV (biplane) | 218 mL | 56-104 mL |  LV ejection fraction (biplane Simpson) | 30% | 54-74% |  LA volume index | 46 mL,True
+DOC-52CD5F,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,m |  IVSd | 1.1 cm | 0.6-1.0 cm |  LV posterior wall d | 1.0 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | Biplane not obtained |  LA dia,False
+DOC-8BF5F5,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"formation reviewed WARNINGS AND PRECAUTIONS: Patients with heart failure and an ejection fraction below 40% should be monitored closely for volume depletion,",False
+DOC-5B6367,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B4B049,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2CF386,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E00220,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"romes, worsening or clinically unstable chronic cardiac disease, and those with LVEF below 30% or a known right-to-left shunt, require closer mo",False
+DOC-95AF88,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,Reviewed WARNINGS AND PRECAUTIONS (excerpt): Patients with heart failure and an ejection fraction below 40% were excluded or underrepresented in some clinica,False
+DOC-412D6C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-0BB8A7,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-4B90C9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F110F6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-81B2CC,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B4CE87,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-D03114,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-9B4FE2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-45012A,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|range_low_end,27%,mL | 62 to 150 mL |  LV end-systolic volume (biplane) | 139 mL | 21 to 61 mL |  LVEF (biplane Simpson) | 27% | 52 to 72% |  Left atrial volume i,True
+DOC-28AF6E,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,lane) | 196 mL | 56-104 |  LV end-systolic volume (biplane) | 137 mL | 19-49 |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 46 mL,True
+DOC-B7894D,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-FF3EC7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-D1DC1A,True,False,False,EF<50,EF<50,5,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 152 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  Global longitudinal str,True
+DOC-D4BC22,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F93FC0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-371D55,False,True,True,Multiple,Multiple,3,,,,False
+DOC-3A5C0F,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"tolic blood pressure, or those on diuretics. Patients with heart failure and an ejection fraction below 40% were not well represented in some trials; use cau",False
+DOC-54F6E4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-658647,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-787D02,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,1,,,,False
+DOC-E1E77A,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50|prior_study,30%,"ension, type 2 diabetes mellitus, and CKD stage 3. Prior echo reportedly showed LVEF 30%. Study performed to reassess LV function and filling pr",True
+DOC-8AF824,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A86EA4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E687E6,True,False,False,EF<50,EF<50,5,lvef_below_50|prior_study|range_low_end,30%,lane) | 218 mL | 62–150 |  LV end-systolic volume (biplane) | 152 mL | 21–61 |  LVEF (biplane Simpson) | 30% | 52–72 |  LA volume index | 44 mL/,True
+DOC-27BACC,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F13ACA,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-70572C,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,nd symptoms. Use in patients with heart failure: experience in patients with an ejection fraction below 40% and NYHA class IV heart failure is limited. Genit,False
+DOC-CB984A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-DD26D7,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|prior_study,30%," (biplane) | 188 mL | 56 to 104 mL |  LVESV (biplane) | 132 mL | 19 to 49 mL |  LVEF, biplane Simpson | 30% | 54 to 74% |  LA volume index | 41 ",True
+DOC-03B8F9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-AA375A,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,mL | 62 to 150 mL |  LV end-systolic volume (biplane) | 137 mL | 21 to 61 mL |  LVEF (biplane Simpson) | 30% | 52 to 72% |  LA volume index | 44,True
+DOC-2F8B16,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-7ADF53,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,-20.4% | more negative than -18% |  LA volume index | 28 mL/m² | 16–34 mL/m² |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume (3D) ,False
+DOC-0C8D13,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,n before initiation; use is not recommended in patients with a left ventricular ejection fraction below 40% or with significant structural heart disease. Imp,False
+DOC-35CBC7,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,3 cm | 2.4-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  PWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-5E53CE,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,cm | 2.5-4.0 cm |  IVSd | 0.9 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson) | 30% | ≥ 52% |  LV end-diastolic volume ,True
+DOC-921D02,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,"cm | 2.4-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson, limited) | 30% | ≥55% |  LA volume index ",True
+DOC-2E6878,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-BA683A,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-EE6C67,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%,"re initiating therapy; use is not recommended in patients with left ventricular ejection fraction below 40%. Impression Normal left ventricular size, wall th",False
+DOC-FA110D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1697F2,True,False,False,EF<50,EF<50,5,boilerplate_threshold,35%,"sonnel readily available. Patients with unstable cardiopulmonary conditions, an ejection fraction of 35% or less, or LVEF below 30% on prior imaging require ",False
+DOC-2C4CFB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-4A71A2,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|range_low_end,30%,| 218 mL | 62-150 mL |  LV end-systolic volume (biplane) | 152 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 44 mL,True
+DOC-E745EC,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-85297C,False,True,True,Multiple,Multiple,2,,,,False
+DOC-378BBB,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6712CE,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2A4166,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,-0.9 cm |  PWd | 0.9 cm | 0.6-0.9 cm |  LVEDV (biplane) | 168 mL | 46-106 mL |  LVEF (biplane Simpson) | 30% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-3AC8B7,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,VIDs | 5.5 cm | 2.5–4.0 |  IVSd | 1.0 cm | 0.6–1.0 |  PWd | 0.9 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 30% | ≥52–72 |  LV end-diastolic volume,True
+DOC-7BCE9E,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-CAB1E2,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%, initiate in patients with symptomatic heart failure or with a left ventricular ejection fraction below 40%. Obtain baseline echocardiogram before starting t,False
+DOC-DCE0B9,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6C75D2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-824F03,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,30%,| 168 mL | 56–104 mL |  LV end-systolic volume (biplane) | 118 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  Left atrial volume index,True
+DOC-28C271,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-732972,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-F8ACD4,False,True,True,Multiple,Multiple,2,,,,False
+DOC-AFBFD0,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,28%,DV (biplane) | 178 mL | 56 - 104 mL |  LVESV (biplane) | 128 mL | 19 - 49 mL |  LVEF (biplane Simpson) | 28% | ≥ 55% |  LV global longitudinal s,True
+DOC-E534D5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0D8EFE,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-148C4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2B95C3,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,VPWd | 0.9 cm | 0.6-1.0 cm |  LVEDV index (biplane) | 98 mL/m² | 34-74 mL/m² |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 46 mL,True
+DOC-3F6A9B,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"ure. Safety and efficacy have been studied most extensively in patients with an ejection fraction below 40%, and volume status should be assessed before init",False
+DOC-6A5C1F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-ABDE66,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 196 mL | 56-104 mL |  LVESV (biplane) | 137 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 42 mL/m,True
+DOC-09F9E6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0DD20D,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-564902,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,VPWd | 0.8 cm | 0.6-0.9 cm |  LVEDV index (biplane) | 98 mL/m2 | 35-75 mL/m2 |  LVEF (biplane Simpson) | 30% | ≥55% |  LA volume index | 46 mL/m,True
+DOC-7FB9CA,True,False,False,EF<50,EF<50,4,lvef_below_50,30%,| 196 mL | 62-150 mL |  LV end-systolic volume (biplane) | 137 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  Left atrial volume inde,True
+DOC-745A3A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1C49E8,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-3E3530,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-3F2F1F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A57E2B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-80C6C9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-87A9A8,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-FF07C4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-05C679,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6BA79D,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4D31F3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,1,,,,False
+DOC-6A7348,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5AB38C,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-EEEC7F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5C6458,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-685E26,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-8114B4,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-F35C94,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1558A5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-18132A,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,"cm | 0.6-0.9 cm |  Posterior wall thickness (diastole) | 0.9 cm | 0.6-0.9 cm |  LVEF (visual estimate) | 45-55% | ≥52-54% |  Left atrium, AP dim",False
+DOC-4CFA38,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-56177A,True,True,False,Multiple,Multiple,4,lvef_below_50,25%,cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson) | 25% | ≥52% (male) |  LA volume index | ,True
+DOC-831B5E,False,True,False,Text: heart failure,Text: heart failure,4,,,,False
+DOC-C725CF,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30 %,0.9 |  LVEDV (biplane) | 196 mL | 56-104 |  LVESV (biplane) | 137 mL | 19-49 |  LVEF (biplane Simpson) | 30 % | 54-74 |  LA volume index | 46 mL,True
+DOC-006EDE,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-C9C4AB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-6328B2,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-C49766,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-71DE58,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-1168C3,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-33AC05,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-3AB7D2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-4D0569,True,False,False,EF<50,EF<50,4,lvef_below_50,30%,ane) | 192 mL (107 mL/m²) | 46–106 mL |  LVESV (biplane) | 134 mL | 14–42 mL |  LVEF (biplane Simpson) | 30% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-5E961C,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-7D7BA4,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,0.9 cm |  PWd | 0.9 cm | 0.6-0.9 cm |  LV EDV (biplane) | 158 mL | 46-106 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 46 mL,True
+DOC-7F4725,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-CFF504,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson) | 30% (range 25-35%) | 52-72% |  LV end-d,True
+DOC-0849E1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D3F3A9,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"agent or to polyethylene glycol, should not receive the agent. Patients with an LVEF below 30%, or an ejection fraction of 35% or less with rece",False
+DOC-387160,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-789277,True,True,False,Multiple,Multiple,2,lvef_below_50,34%, LVEDV (biplane) | 182 mL | 46–106 mL |  LVESV (biplane) | 120 mL | 14–42 mL |  LVEF (biplane Simpson) | 34% | ≥ 54% |  Left atrial volume index,True
+DOC-03937E,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,| 210 mL | 62-150 mL |  LV end-systolic volume (biplane) | 146 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% (range 25-35%) | 52-72% |  LA volum,True
+DOC-7829E2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-B23CCC,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D78214,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"nnel were available. Patients with unstable cardiopulmonary conditions, or with LVEF below 30% or an ejection fraction of 35% or less, require a",False
+DOC-F5AE9B,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-66C1D2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-21A930,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-3A83F2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6ADD47,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F3D99B,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-338954,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-770E5C,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-80F051,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-F05F86,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F9218F,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50,40%,o not use in patients with heart failure of any severity or in patients with an ejection fraction below 40%. Evaluate left ventricular function before initia,True
+DOC-1BB28D,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-33456B,True,True,False,Multiple,Multiple,1,lvef_below_50,33%, LVEDV (biplane) | 196 mL | 56–104 mL |  LVESV (biplane) | 131 mL | 19–49 mL |  LVEF (biplane Simpson) | 33% | 54–74% |  LA volume index | 44 mL,True
+DOC-B8FA95,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F4F4E7,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,30%,| 182 mL | 56-104 mL |  LV end-systolic volume (biplane) | 127 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  Left atrial volume inde,True
+DOC-27EC40,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,cm | 2.4-3.5 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 30% | ≥55% |  LV end-diastolic volume i,True
+DOC-37A7B8,True,False,False,EF<50,EF<50,2,decimal_fraction,0.61,cm | 2.2-4.0 cm |  IVSd | 0.8 cm | 0.6-0.9 cm |  LVPWd | 0.8 cm | 0.6-0.9 cm |  EF (Teichholz) | 0.61 | 0.55-0.70 |  Fractional shortening | 3,False
+DOC-5EC997,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9A9A35,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-C2D497,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-91F3A4,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,.8 cm | 0.6–0.9 cm |  LV end-diastolic volume index | 98 mL/m² | 35–75 mL/m² |  LVEF (biplane Simpson) | 30% | ≥ 54% |  LA volume index | 44 mL/,True
+DOC-D16DBB,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-6C7B31,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"od, blood products, or albumin should be identified prior to use. Patients with LVEF below 30%, unstable cardiopulmonary conditions, or pulmonar",False
+DOC-8FB464,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-5AC489,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,"ular rate 82 bpm, BP 118/72 mmHg. Measurements Parameter | Value | Reference |  LVEF (biplane Simpson) | 30% | 52-72% |  LVIDd | 6.4 cm | 4.2-5.",True
+DOC-451FF4,True,False,False,EF<50,EF<50,4,lvef_below_50|prior_study,30%,DV (biplane) | 238 mL | 62 - 150 mL |  LVESV (biplane) | 166 mL | 21 - 61 mL |  LVEF (biplane Simpson) | 30% | 52 - 72% |  LA volume index | 44 ,True
+DOC-9914FD,False,True,True,Multiple,Multiple,3,,,,False
+DOC-F2219C,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-95A636,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-03A291,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-3E7C65,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A1EEDB,True,True,False,Multiple,Multiple,3,boilerplate_threshold|lvef_below_50,30%,to 4.0 cm |  IVSd | 0.9 cm | 0.6 to 1.0 cm |  LVPWd | 0.8 cm | 0.6 to 1.0 cm |  LVEF (biplane Simpson) | 30% | 55 to 70% |  LV end-diastolic vol,True
+DOC-608909,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-50220B,True,True,False,Multiple,Multiple,3,lvef_below_50,30%,| 210 mL | 56–104 mL |  LV end-systolic volume (biplane) | 147 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  Left atrial volume index,True
+DOC-8E1A2B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A85AF4,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-CC3166,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0369A5,True,False,False,EF<50,EF<50,4,prior_study,45%,"mparison Prior outside transthoracic study reviewed by report only. It reported EF 45% by visual estimate, likely underestimated due to poor i",False
+DOC-A8C69F,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"n equipment and trained personnel should be readily available. Patients with an LVEF below 30%, those with an ejection fraction of 35% or less a",False
+DOC-41A7C9,True,False,False,EF<50,EF<50,4,lvef_below_50,45%,"or outside transthoracic study was reviewed for comparison. That study reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-9B15E5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9BD6B3,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-F2D05F,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1261E1,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,urosepsis have been reported. Heart failure: Patients with heart failure and an ejection fraction below 40% were included in outcome trials; use in patients ,False
+DOC-139665,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-2AFD30,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,"to 4.0 cm |  IVSd | 0.9 cm | 0.6 to 0.9 cm |  LVPWd | 0.8 cm | 0.6 to 0.9 cm |  LVEF, biplane Simpson's | 28% | 54 to 74% |  LV end-diastolic vo",True
+DOC-7A1489,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E0171B,False,True,True,Multiple,Multiple,3,,,,False
+DOC-091ADA,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-388FE9,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9C6962,True,False,False,EF<50,EF<50,4,lvef_below_50,45%,"ages not available for side-by-side review. The report from that study reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-7C6284,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-FD286C,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D658D7,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,Ds | 5.5 cm | 2.5–4.0 |  IVSd | 1.0 cm | 0.6–1.0 |  LVPWd | 0.9 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 28% | ≥52–72% |  LV end-diastolic volum,True
+DOC-8E8D35,False,True,True,Multiple,Multiple,1,,,,False
+DOC-B8384C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-007B1B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0C1F36,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4768A0,True,False,False,EF<50,EF<50,2,range_low_end,45-55%, ≤2.1 |  Findings Left Ventricle Normal cavity size with normal wall thickness. LVEF 45-55% (visual estimate). No definite regional wall motion ,False
+DOC-646704,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,1.0 cm |  PWd | 0.9 cm | 0.6-1.0 cm |  LV EDV (biplane) | 188 mL | 62-150 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 46 mL,True
+DOC-94BFAC,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-189D2A,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-28FA74,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,28%,to 4.0 cm |  IVSd | 1.0 cm | 0.6 to 1.0 cm |  LVPWd | 0.9 cm | 0.6 to 1.0 cm |  LVEF (biplane Simpson) | 28% | 52 to 72% |  LV end-diastolic vol,True
+DOC-4A31FC,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"e readily available. Patients with unstable cardiopulmonary conditions, such as LVEF below 30%, acute myocardial infarction, or recent worsening",False
+DOC-99F2DD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A893F3,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,.8 cm | 0.6-0.9 cm |  LV end-diastolic volume (biplane) | 182 mL | 56-104 mL |  LVEF (biplane Simpson) | 30% | ≥55% |  Left atrial volume index ,True
+DOC-5B55CD,True,False,False,EF<50,EF<50,3,lvef_below_50,35%,L (108 mL/m²) | <74 mL/m² |  LVESV (biplane) | 140 mL (70 mL/m²) | <31 mL/m² |  LVEF (biplane Simpson) | 35% | 52-72% |  LA volume index | 48 mL,True
+DOC-AAAD96,True,True,False,Multiple,Multiple,4,lvef_below_50|prior_study,25%,| 210 mL | 56–104 mL |  LV end-systolic volume (biplane) | 158 mL | 19–49 mL |  LVEF (biplane Simpson) | 25% | ≥ 55% |  LA volume index | 48 mL/,True
+DOC-AC0DB1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-ACFC46,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-70349E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-59F646,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"s with a history of pulmonary hypertension, unstable cardiopulmonary status, or LVEF below 30% (ejection fraction of 35% or less in some institu",False
+DOC-096351,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-25A300,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-3A6B82,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-BB1AAD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E56818,False,True,True,Multiple,Multiple,3,,,,False
+DOC-2EE0C9,True,False,False,EF<50,EF<50,4,decimal_fraction,0.62,cm | 2.5-4.0 cm |  IVSd | 1.1 cm | 0.6-1.0 cm |  LVPWd | 1.0 cm | 0.6-1.0 cm |  EF (Teichholz) | 0.62 | 0.52-0.72 |  EF (biplane Simpson) | 0.,False
+DOC-3B8D6B,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,lane) | 210 mL | 62–150 |  LV end-systolic volume (biplane) | 158 mL | 21–61 |  LVEF (biplane Simpson) | 25% | 52–72 |  LA volume index | 46 mL/,True
+DOC-5E104B,False,True,False,Text: heart failure,Text: heart failure,5,,,,False
+DOC-0F8BB6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-20305F,True,False,False,EF<50,EF<50,3,decimal_fraction,0.62,cm | 2.0-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.8 cm | 0.6-0.9 cm |  EF (Teichholz) | 0.62 | 0.55-0.70 |  LV mass index | 78 g/m² |,False
+DOC-94137D,True,False,False,EF<50,EF<50,3,lvef_below_50,35%, LVEDV (biplane) | 168 mL | 46–106 mL |  LVESV (biplane) | 109 mL | 14–42 mL |  LVEF (biplane Simpson) | 35% | ≥ 54% |  Global longitudinal stra,True
+DOC-3E57D3,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,33%,lane) | 210 mL | 62-150 |  LV end-systolic volume (biplane) | 140 mL | 21-61 |  LVEF (biplane Simpson) | 33% | 52-72 |  LA volume index | 46 mL/,True
+DOC-59DD76,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-20B665,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,18 mL | 62-150 mL |  LV end-systolic volume (biplane) | 152 mL | 21-61 mL |  LV ejection fraction (biplane) | 30% | 52-72% |  Left atrial volume index | 46 m,True
+DOC-7B145E,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,25,"5 cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  PWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson, estimated range) | 25-35% | ≥52% (male) |",True
+DOC-EF5B9A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-4C0C9C,True,True,False,Multiple,Multiple,3,boilerplate_threshold|lvef_below_50,26%,V EDV (biplane) | 246 mL | 62-150 mL |  LV ESV (biplane) | 182 mL | 21-61 mL |  LVEF (biplane) | 26% | 52-72% |  LA volume index | 44 mL/m² | <3,True
+DOC-C8E5E7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0807AA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-53B22A,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-191D0C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9B6720,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9D99C5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-48ECFF,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,30%,LVEDV (biplane) | 192 mL | Increased |  LVESV (biplane) | 134 mL | Increased |  LVEF (biplane Simpson) | 30% | Reduced |  LA volume index | 46 m,True
+DOC-688EAB,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-AEDDFC,True,True,False,Multiple,Multiple,4,lvef_below_50|range_low_end,28%,cm | 2.4-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 28% | ≥54% |  LV end-diastolic volume |,True
+DOC-991278,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-6BCE16,False,True,True,Multiple,Multiple,3,,,,False
+DOC-BB299F,True,False,False,EF<50,EF<50,4,lvef_below_50,45%,"side study (report only, images not available for side-by-side review) reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-7C7B7A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E48A45,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2B65D5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-835E95,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-A9DD34,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,32%," LVEDV (biplane) | 228 mL | 62-150 mL |  LVESV (biplane) | 148 mL | 21-61 mL |  LVEF (biplane Simpson) | 32% | 52-72% |  Left atrium, volume ind",True
+DOC-ADAA55,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,itors in patients with heart failure should be individualized. Patients with an ejection fraction below 40% were studied in dedicated trials; experience in o,False
+DOC-473BAB,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,0.9 / 0.9 cm | 0.6-0.9 cm |  LVEDV index (biplane) | 112 mL/m² | 35-75 mL/m² |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LA volume index | 46 mL/,True
+DOC-A23BEC,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%, initiating therapy; use is not recommended in patients with a left ventricular ejection fraction below 40% or in those with new or worsening heart failure s,False
+DOC-413436,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-5A30CC,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-772282,True,False,False,EF<50,EF<50,3,boilerplate_threshold,35%,"n equipment and trained personnel should be readily available. Patients with an ejection fraction of 35% or less, unstable cardiopulmonary conditions, or rec",False
+DOC-231340,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-59BC4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6F0F18,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A302E4,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-FDF632,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0E8B95,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"ble. Patients with unstable cardiopulmonary conditions, including those with an LVEF below 30% or an ejection fraction of 35% or less accompanie",False
+DOC-80A622,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A74549,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,27%, (biplane) | 218 mL | 62 to 150 mL |  LVESV (biplane) | 158 mL | 21 to 61 mL |  LVEF (biplane Simpson) | 27% | 52 to 72% |  LA volume index | 46,True
+DOC-BDC49E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1428A4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-23AC50,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3, |  TAPSE | 2.2 cm | ≥1.7 cm |  RV S' (tissue Doppler) | 13 cm/s | ≥9.5 cm/s |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume (3D) ,False
+DOC-C13DB5,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-E628EA,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-44E263,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,scending aorta | 3.1 cm | <3.7 cm |  RV basal diameter | 3.5 cm | 2.5–4.1 cm |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume (3D) ,False
+DOC-734707,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C8A607,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-355AB8,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,cm | 2.5–4.0 cm |  IVSd | 0.9 cm | 0.6–0.9 cm |  LVPWd | 0.8 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-CB9CF5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-E7C5E1,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-587A1F,True,False,False,EF<50,EF<50,3,lvef_below_50,35%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 142 mL | 21-61 mL |  LVEF (biplane Simpson) | 35% | 52-72% |  LA volume index | 46 mL,True
+DOC-F417DA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-84DEC7,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,mL | 62 to 150 mL |  LV end-systolic volume (biplane) | 133 mL | 21 to 61 mL |  LVEF (biplane Simpson) | 30% | 52 to 72% |  Left atrial volume i,True
+DOC-A86690,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A846D2,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,1.0 |  LVEDV (biplane) | 218 mL | 62–150 |  LVESV (biplane) | 153 mL | 21–61 |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 44 mL,True
+DOC-B33C45,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B8136F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-869204,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D8341A,False,True,True,Multiple,Multiple,2,,,,False
+DOC-322CD7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-37E9F1,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%, cm |  LVIDs | 5.3 cm | 2.4-4.0 cm |  IVSd / PWd | 0.9 / 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 28% | ≥55% |  LA volume index | 44 mL/m,True
+DOC-D438E5,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-FFF8A6,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-2791D8,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-653058,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6AF3F2,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-89000D,True,True,False,Multiple,Multiple,4,lvef_below_50,29%,0 |  LV EDV (biplane) | 218 mL | 62-150 |  LV ESV (biplane) | 154 mL | 21-61 |  LVEF (biplane) | 29% | 52-72 |  LA volume index | 46 mL/m² | 16-,True
+DOC-26F71D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5E376E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A96F80,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1AD59E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-23B5ED,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,to 4.2 cm |  IVSd | 0.8 cm | 0.6 to 0.9 cm |  LVPWd | 0.8 cm | 0.6 to 0.9 cm |  LVEF (biplane Simpson) | 25% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-2BA86C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-808A1B,False,True,True,Multiple,Multiple,3,,,,False
+DOC-D1F817,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-0C4DA4,True,True,False,Multiple,Multiple,3,lvef_below_50,30%, LVEDV (biplane) | 168 mL | 46-106 mL |  LVESV (biplane) | 118 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 46 mL,True
+DOC-2595FF,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-3FDB91,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-39A11A,True,True,False,Multiple,Multiple,6,lvef_below_50|prior_study,30%,"rtension, type 2 diabetes mellitus, hyperlipidemia. Prior echocardiogram showed LVEF 30%. Current medications include sacubitril/valsartan, carv",True
+DOC-3A9344,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25 %, Heart rate 78 bpm. BP 118/72 mmHg. Measurements Parameter | Value | Comment |  LVEF (biplane Simpson) | 25 % | Severely reduced |  LVIDd | 6.4 ,True
+DOC-85EB12,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-1C61A2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-947EBD,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"status and renal function before initiating. In patients with heart failure and ejection fraction below 40%, monitor for worsening symptoms and adjust diuret",False
+DOC-B1A6BA,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-1B1C01,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"tation equipment and trained personnel must be readily available. Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an eject",False
+DOC-368AE2,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%,Use of this drug may worsen cardiac function. Patients with heart failure or an ejection fraction below 40% should not receive this drug unless the potential,False
+DOC-81163D,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,33 %,1.0 |  LVEDV (biplane) | 212 mL | 62–150 |  LVESV (biplane) | 142 mL | 21–61 |  LVEF (biplane Simpson) | 33 % | 52–72 |  LA volume index | 46 mL,True
+DOC-8CA98E,False,True,True,Multiple,Multiple,3,,,,False
+DOC-DB8966,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-2334B9,True,True,False,Multiple,Multiple,3,lvef_below_50,25%,m |  IVSd | 0.9 cm | 0.6–0.9 cm |  LV posterior wall d | 0.9 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 25% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-5733A6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-FF1AD6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0BD0C3,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-087D6C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-68C418,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,| 215 mL | 62–150 mL |  LV end-systolic volume (biplane) | 150 mL | 21–61 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  Left atrial volume inde,True
+DOC-C8426C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-6909CC,False,True,True,Multiple,Multiple,3,,,,False
+DOC-CBCDCB,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D87CE4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F7629C,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,eptal e' | 6 cm/s | — |  Lateral e' | 9 cm/s | — |  Average E/e' | 9.9 | <14 |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume (3D) ,False
+DOC-A8EBA2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-542698,True,False,False,EF<50,EF<50,3,lvef_below_50,30%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 153 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LV mass index | 128 g/m,True
+DOC-7526A4,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-DC3F3E,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,atrial fibrillation. Use is not recommended in patients with a left ventricular ejection fraction below 40% unless in a monitored setting. Obtain baseline ca,False
+DOC-A525E0,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,lane) | 218 mL | 62-150 |  LV end-systolic volume (biplane) | 152 mL | 21-61 |  LVEF (biplane Simpson) | 30% | 52-72 |  LA volume index | 46 mL/,True
+DOC-359830,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-4B2540,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B60129,True,True,False,Multiple,Multiple,1,lvef_below_50,30%,| 168 mL | 46-106 mL |  LV end-systolic volume (biplane) | 118 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 44 mL,True
+DOC-5458E4,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-59BCBB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-822DC0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C23EC0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-BD9778,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-CD4387,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-CDF9FD,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,|  LVPWd | 0.8 cm | 0.6 to 0.9 cm |  LVEDV (biplane) | 182 mL | 56 to 104 mL |  LVEF (biplane Simpson) | 30% | 54 to 74% |  LA volume index | 46,True
+DOC-D3D216,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EE49CA,True,False,False,EF<50,EF<50,3,range_low_end,45–55%,6 cm | 2.5–4.0 cm |  IVSd | 1.0 cm | 0.6–1.0 cm |  PWd | 0.9 cm | 0.6–1.0 cm |  LVEF | 45–55% (visual estimate) | ≥52% (male) |  LA diameter (PL,False
+DOC-55CBBC,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-68908F,True,False,False,EF<50,EF<50,2,decimal_fraction,0.62,cm | 2.2-3.5 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  EF (Teichholz) | 0.62 | 0.55-0.70 |  LA diameter | 3.7 cm | 2.,False
+DOC-EB50BB,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-689480,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-49E35E,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-4A8E11,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,nital mycotic infections have been reported. Patients with heart failure and an ejection fraction below 40% were under-represented in some clinical trials. A,False
+DOC-75E046,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-ABC646,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-512949,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D964FD,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1BA1BD,False,True,True,Multiple,Multiple,3,,,,False
+DOC-639B2D,True,True,False,Multiple,Multiple,4,lvef_below_50,25%,5 cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  PWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson) | 25% | 52-72% |  LV end-diastolic volume,True
+DOC-AC421B,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|range_low_end,27%,0 |  LV EDV (biplane) | 218 mL | 62-150 |  LV ESV (biplane) | 158 mL | 21-61 |  LVEF (biplane Simpson) | 27% | 52-72 |  LA volume index | 46 mL/,True
+DOC-CF9880,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"with heart failure, monitor for signs of worsening. Experience in patients with ejection fraction below 40% is limited to selected populations; use should be",False
+DOC-254C21,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 218 mL | 62 to 150 |  LVESV (biplane) | 152 mL | 21 to 61 |  LVEF (biplane Simpson) | 30% | 52 to 72% |  Left atrial volume i,True
+DOC-34FECA,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,ions and urosepsis may occur. Heart failure: Patients with heart failure and an ejection fraction below 40% were studied in dedicated outcome trials. Experie,False
+DOC-69D545,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-0F3A23,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%," Resuscitation equipment and trained personnel were available. Patients with an LVEF below 30%, or an ejection fraction of 35% or less with unst",False
+DOC-4E5F11,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-AC4A9F,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,V EDV (biplane) | 196 mL | 46-106 mL |  LV ESV (biplane) | 147 mL | 14-42 mL |  LVEF (biplane Simpson) | 25% | ≥ 55% |  LA volume index | 44 mL/,True
+DOC-E61F2D,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|range_low_end,30%, LVEDV (biplane) | 196 mL | 62-150 mL |  LVESV (biplane) | 137 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 41 mL,True
+DOC-EBC26D,False,True,True,Multiple,Multiple,1,,,,False
+DOC-2439D8,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-7D13CF,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-828D34,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-959F1B,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,| |  LVIDs | 3.5 cm | |  IVSd | 1.1 cm | |  LV posterior wall (d) | 1.0 cm | |  LVEF (visual estimate) | 45-55% | No biplane measurement |  Left,False
+DOC-B8ED00,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E8CB76,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-00670A,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-38E997,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-B0DE6F,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B15545,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-2499A6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-AFE625,True,False,False,EF<50,EF<50,4,decimal_fraction,0.62,Ds | 3.0 cm | 2.0-4.0 |  IVSd | 0.9 cm | 0.6-0.9 |  LVPWd | 0.8 cm | 0.6-0.9 |  EF (Teichholz) | 0.62 | 0.55-0.70 |  EF (biplane Simpson) | 0.,False
+DOC-47CC2B,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,itiation. Heart failure: Use with caution in patients with heart failure and an ejection fraction below 40%; monitor for worsening symptoms. Ketoacidosis: As,False
+DOC-5800CB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-D9068F,False,True,True,Multiple,Multiple,3,,,,False
+DOC-2AF3D8,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,| 1.0 cm | 0.6 - 1.0 cm |  Posterior wall (diastole) | 0.9 cm | 0.6 - 1.0 cm |  LVEF (biplane Simpson) | 25% | 52 - 72% |  LV end-diastolic volu,True
+DOC-BCAF90,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-608685,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9F1276,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B550F1,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50,40%,"s not recommended in patients with heart failure or a baseline left ventricular ejection fraction below 40%, as these patients were excluded from pivotal tri",True
+DOC-129828,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"eadily available. Patients with unstable cardiopulmonary conditions, such as an LVEF below 30%, recent acute coronary syndrome, or worsening or ",False
+DOC-344DD5,False,True,True,Multiple,Multiple,3,,,,False
+DOC-84CDAF,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5182D0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-7C14A2,False,True,True,Multiple,Multiple,2,,,,False
+DOC-C7E7F2,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-46E380,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,26%,| 218 mL | 62-150 mL |  LV end-systolic volume (biplane) | 161 mL | 21-61 mL |  LVEF (biplane Simpson) | 26% | 52-72% |  Global longitudinal str,True
+DOC-2B4BE0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-373E62,False,True,True,Multiple,Multiple,3,,,,False
+DOC-F3BAED,True,False,False,EF<50,EF<50,4,lvef_below_50|misparsed_number|range_low_end,32%,| 158 mL | 46-106 mL |  LV end-systolic volume (biplane) | 108 mL | 14-42 mL |  LVEF (biplane Simpson) | 32% | 54-74% |  LA volume index | 44 mL,True
+DOC-0CDD02,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-1ECB97,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-F560AF,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-F6AB58,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,| 196 mL | 56-104 mL |  LV end-systolic volume (biplane) | 147 mL | 19-49 mL |  LVEF (biplane Simpson) | 25% | ≥ 55% |  LA volume index | 46 mL/,True
+DOC-123803,True,False,False,EF<50,EF<50,3,lvef_below_50,34%, LVEDV (biplane) | 182 mL | 56–104 mL |  LVESV (biplane) | 120 mL | 19–49 mL |  LVEF (biplane Simpson) | 34% | 54–74% |  LA volume index | 47 mL,True
+DOC-1FC0FA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-4BA502,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-AAF35E,False,True,True,Multiple,Multiple,2,,,,False
+DOC-D5856D,True,True,False,Multiple,Multiple,2,boilerplate_threshold|lvef_below_50,28%,VIDs | 5.8 cm | 2.5–4.0 |  IVSd | 0.8 cm | 0.6–1.0 |  PWd | 0.8 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 28% | 52–72% |  LV end-diastolic volume,True
+DOC-6606D4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B725AF,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,28%,Wd | 0.9 cm | 0.6-1.0 |  LV end-diastolic volume (biplane) | 218 mL | 62-150 |  LVEF (biplane Simpson) | 28% | 52-72 |  LA volume index | 46 mL/,True
+DOC-8C0B96,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel readily available. Patients with an LVEF below 30%, unstable cardiopulmonary status, or an ejection ",False
+DOC-9F3B53,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B14885,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,28%,0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LV EDV (biplane) | 218 mL | 62-150 mL |  LVEF (biplane Simpson) | 28% | 52-72% |  Left atrium volume inde,True
+DOC-9F904A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D98644,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-9C4468,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 210 mL | 62–150 mL |  LVESV (biplane) | 147 mL | 21–61 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 44 mL,True
+DOC-E740B7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-FB48A9,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-0F4C8C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4C9074,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-4CEDD5,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,d additional cardiac evaluation are advised in patients with a left ventricular ejection fraction below 40% or with significant structural heart disease. Imp,False
+DOC-C40078,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,iastolic volume (3D) | 118 mL | - |  RV end-systolic volume (3D) | 63 mL | - |  RVEF (3D) | 47 % | 45 % or higher |  Aortic root / ascending aor,False
+DOC-299AFA,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,cm | 2.2–3.5 cm |  IVSd | 0.9 cm | 0.6–0.9 cm |  LVPWd | 0.9 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 28% | ≥ 55% |  LV EDV index | 96 mL/m² ,True
+DOC-A44980,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-002FCC,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-8C8D09,True,True,False,Multiple,Multiple,3,boilerplate_threshold|lvef_below_50,30%,9 cm |  LVPWd | 0.8 cm | 0.6–0.9 cm |  LV EDV (biplane) | 168 mL | 46–106 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  Left atrial volume index ,True
+DOC-3881AE,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-84EB5C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-308422,True,False,False,EF<50,EF<50,4,lvef_below_50|range_low_end,30%,| 208 mL | 56–104 mL |  LV end-systolic volume (biplane) | 146 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LA volume index | 44 mL/,True
+DOC-6ADF77,True,False,False,EF<50,EF<50,3,lvef_below_50,33%,lane) | 186 mL | 46-106 |  LV end-systolic volume (biplane) | 124 mL | 14-42 |  LVEF (biplane Simpson) | 33% | 54-74 |  LA volume index | 46 mL/,True
+DOC-AFE19B,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6118B0,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-733F41,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-8A16D7,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-CEE320,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-4BC0B4,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-FB40FA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-977363,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%," such as acute coronary syndrome, recent myocardial infarction, or a documented LVEF below 30%, warrant additional monitoring. Do not administer",False
+DOC-E62F2F,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel readily available. Patients with an LVEF below 30%, an ejection fraction of 35% or less on prior ima",False
+DOC-65D647,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.1 cm | 0.6-1.0 cm |  LVPWd | 1.0 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | ≥52% (male) |  LA diameter (PL,False
+DOC-A3ADC6,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"ts, or in patients on loop diuretics. Use in patients with heart failure and an ejection fraction below 40% should be guided by clinical status; monitor for ",False
+DOC-AE2C85,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,ization or NYHA Class IV heart failure. Use in patients with a left ventricular ejection fraction below 40% has been associated with increased mortality. Ass,False
+DOC-5C96BD,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%," Resuscitation equipment and trained personnel must be available. Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an eject",False
+DOC-9F2C96,False,True,True,Multiple,Multiple,3,,,,False
+DOC-E6D94B,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"iac status, serious ventricular arrhythmias, respiratory failure, or those with LVEF below 30%, require extra monitoring, with ECG and vital sig",False
+DOC-0BFB9B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-549198,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"ients with unstable cardiopulmonary conditions, acute coronary syndromes, or an LVEF below 30% or an ejection fraction of 35% or less with clini",False
+DOC-D69BEE,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,cm | 2.5–4.0 cm |  IVSd | 1.0 cm | 0.6–1.0 cm |  LVPWd | 0.9 cm | 0.6–1.0 cm |  LVEF (biplane Simpson) | 30% | ≥52% |  LV end-diastolic volume |,True
+DOC-414DDE,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B25722,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-02717E,True,False,False,EF<50,EF<50,4,lvef_below_50|range_low_end,32%,| 158 mL | 46-106 mL |  LV end-systolic volume (biplane) | 108 mL | 14-42 mL |  LVEF (biplane Simpson) | 32% | ≥ 54% |  LA volume index | 42 mL/,True
+DOC-12E4BE,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,col) should be evaluated before use. Patients with pulmonary hypertension or an LVEF below 30% (or ejection fraction of 35% or less) may be at h,False
+DOC-447B5E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EF9B80,True,False,False,EF<50,EF<50,4,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 168 mL | 56-104 mL |  LVESV (biplane) | 118 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LA volume index | 41 mL/,True
+DOC-0E0FF5,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1BDF15,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6C7182,False,True,True,Multiple,Multiple,3,,,,False
+DOC-6D5AEA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-85DF8C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-95FCAE,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2548EA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6740AF,True,False,False,EF<50,EF<50,3,lvef_below_50,28%,Wd | 0.9 cm | 0.6–1.0 |  LV end-diastolic volume (biplane) | 228 mL | 62–150 |  LVEF (biplane Simpson) | 28% | 52–72 |  LA volume index | 46 mL/,True
+DOC-DA5E56,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-24CC6C,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,| 248 mL | 62–150 mL |  LV end-systolic volume (biplane) | 174 mL | 21–61 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  Left atrial volume inde,True
+DOC-6AA681,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,V EDV (biplane) | 182 mL | 56-104 mL |  LV ESV (biplane) | 127 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 46 mL/m,True
+DOC-BFA727,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EE41B3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-31F2E2,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A68B73,True,False,False,EF<50,EF<50,3,decimal_fraction,0.62,Ds | 2.9 cm | 2.0–4.0 |  IVSd | 0.9 cm | 0.6–0.9 |  LVPWd | 0.8 cm | 0.6–0.9 |  EF (Teichholz) | 0.62 | 0.55–0.70 |  Left atrial diameter | 3.,False
+DOC-B466AD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-D52F82,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-EF3EA2,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,34%,| 228 mL | 62–150 mL |  LV end-systolic volume (biplane) | 151 mL | 21–61 mL |  LVEF (biplane Simpson) | 34% | 52–72% |  LA volume index | 46 mL,True
+DOC-589EB0,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-DD10D3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-E34E95,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-633725,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-85835D,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-919406,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,onitor for signs and symptoms. Experience in patients with heart failure and an ejection fraction below 40% is limited; use clinical judgment and monitor clo,False
+DOC-A94BDA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1FA88D,False,True,True,Multiple,Multiple,2,,,,False
+DOC-11A2C8,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,28%,VIDs | 5.8 cm | 2.5–4.0 |  IVSd | 0.9 cm | 0.6–1.0 |  PWd | 0.8 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 28% | ≥52% (male) |  LV end-diastolic v,True
+DOC-03E31A,True,False,False,EF<50,EF<50,4,lvef_below_50,45%,"acic study (images not available for side-by-side review, report only) reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-167EB1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-208D00,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"tation equipment and trained personnel must be readily available. Patients with LVEF below 30%, unstable angina, acute myocardial infarction, or",False
+DOC-5FDFAA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-50F77C,True,False,False,EF<50,EF<50,5,prior_study,45%," for volumetric analysis. Comparison Prior outside transthoracic study reported EF 45% by visual estimate, likely underestimated due to poor i",False
+DOC-DF1D1D,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,27%,V EDV (biplane) | 196 mL | 56–104 mL |  LV ESV (biplane) | 143 mL | 19–49 mL |  LVEF (biplane Simpson) | 27% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-F13CCF,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.0-4.0 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (visual estimate) | 45-55% | Biplane not performed |  LA di,False
+DOC-3CE71D,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,ease. It should not be started in patients with symptomatic heart failure or an ejection fraction below 40%. Assess ventricular function by echocardiography ,False
+DOC-A106CC,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50,40%, It should be used with particular caution in patients with heart failure or an ejection fraction below 40%. Assess left ventricular function before initiati,True
+DOC-CC70CF,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%,ization. Use of this drug should be avoided in patients with a left ventricular ejection fraction below 40% unless benefit clearly outweighs risk. Assess car,False
+DOC-0AA8BB,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,"ospitalization, and should not be initiated in patients with a left ventricular ejection fraction below 40%. Obtain an echocardiogram before initiation where",False
+DOC-F54DA4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0082EC,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-5180C3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-DA1EFE,True,False,False,EF<50,EF<50,5,prior_study,45%,"hythm during acquisition. Comparison Prior outside transthoracic study reported EF 45% by visual estimate, likely underestimated due to poor i",False
+DOC-047FCE,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1E0152,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,1,,,,False
+DOC-66BFFC,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,nd-diastolic volume (3D) | 142 mL | |  RV end-systolic volume (3D) | 75 mL | |  RVEF (3D) | 47% | 45% or higher |  TR peak velocity | 2.2 m/s | ,False
+DOC-709E49,True,True,False,Multiple,Multiple,4,lvef_below_50,25%,| 218 mL | 62–150 mL |  LV end-systolic volume (biplane) | 164 mL | 21–61 mL |  LVEF (biplane Simpson) | 25% | 52–72% |  LA volume index | 44 mL,True
+DOC-ACBEE5,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"enital mycotic infections. Patients with heart failure, particularly those with ejection fraction below 40%, should be monitored for fluid status and renal f",False
+DOC-4E8553,False,True,True,Multiple,Multiple,2,,,,False
+DOC-C890B3,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-A63D80,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-23D8DD,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,nding aorta | 3.4 cm |  LV mass index | 94 g/m² | RV basal diameter | 3.5 cm |  LVEF (visual estimate) | 45-55% | TAPSE | 2.1 cm |  Mitral E vel,False
+DOC-814DF3,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"ilable. Patients with unstable cardiopulmonary conditions, including those with LVEF below 30% or an ejection fraction of 35% or less, recent ac",False
+DOC-A9F28C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-98C3D9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D02953,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"l readily available. Patients with unstable cardiopulmonary conditions, or with LVEF below 30% or an ejection fraction of 35% or less, should be",False
+DOC-FFAC50,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,32%,1.0 |  LVEDV (biplane) | 210 mL | 62–150 |  LVESV (biplane) | 143 mL | 21–61 |  LVEF (biplane Simpson) | 32% | 52–72% |  LA volume index | 46 mL,True
+DOC-A655CA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-576CFE,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,"cm | 2.5-4.0 cm |  IVSd | 1.0 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | ≥52% (male) |  Left atrium, AP",False
+DOC-8C13E5,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%," resuscitation equipment and trained personnel readily available. Patients with LVEF below 30%, unstable cardiopulmonary conditions, or recent a",False
+DOC-9A6042,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-25F3C6,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-836B97,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-BF4A89,True,True,False,Multiple,Multiple,4,lvef_below_50|misparsed_number|prior_study,25%, LVEDV (biplane) | 196 mL | 46-106 mL |  LVESV (biplane) | 147 mL | 14-42 mL |  LVEF (biplane Simpson) | 25% | 54-74% |  LA volume index | 46 mL,True
+DOC-DE9FE1,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-15394C,True,False,False,EF<50,EF<50,3,lvef_below_50,33%,| 210 mL | 62–150 mL |  LV end-systolic volume (biplane) | 141 mL | 21–61 mL |  LVEF (biplane Simpson) | 33% | 52–72% |  LA volume index | 44 mL,True
+DOC-8CA85E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B882F7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-BE3EDB,True,False,False,EF<50,EF<50,3,lvef_below_50,30 %,r wall d | 0.9 cm | 0.6 to 0.9 cm |  LVEDV (biplane) | 182 mL | 46 to 106 mL |  LVEF (biplane Simpson) | 30 % | ≥54 % |  LA volume index | 46 mL,True
+DOC-576CD0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-BE2F94,True,False,False,EF<50,EF<50,3,lvef_below_50,33%, LVEDV (biplane) | 192 mL | 56–104 mL |  LVESV (biplane) | 128 mL | 19–49 mL |  LVEF (biplane Simpson) | 33% | ≥54% |  IVSd / PWd | 0.8 / 0.8 cm,True
+DOC-479DBC,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,| 0.6 to 0.9 cm |  LV end-diastolic volume (biplane) | 182 mL | 46 to 106 mL |  LVEF (biplane Simpson) | 30% | 54 to 74% |  Left atrial volume i,True
+DOC-3EB07F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5E298D,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,YHA Class IV heart failure. Not recommended in patients with a left ventricular ejection fraction below 40% or in those with new or worsening heart failure s,False
+DOC-A1A143,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-0ECD6A,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,.9 cm | 0.6–1.0 cm |  LV end-diastolic volume index | 92 mL/m² | 34–74 mL/m² |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 46 mL,True
+DOC-415300,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,th heart failure should be monitored for volume status; use in patients with an ejection fraction below 40% requires clinical judgment and close monitoring f,False
+DOC-1BE205,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,V (biplane) | 218 mL | 62 - 150 mL |  LV ESV (biplane) | 152 mL | 21 - 61 mL |  LVEF (biplane Simpson) | 30% | 52 - 72% |  LA volume index | 46 ,True
+DOC-1D33A4,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6D09EB,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-C2B90E,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,| -20% | more negative than -18% |  LA volume index | 29 mL/m² | 16-34 mL/m² |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume (3D) ,False
+DOC-708766,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-D9EA39,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-85CD11,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-D7D0A5,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-DF14C6,False,True,False,Text: heart failure,Text: heart failure,4,,,,False
+DOC-56BE38,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-8AB421,False,True,False,Text: heart failure,Text: heart failure,4,,,,False
+DOC-D81531,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F95C3E,True,False,False,EF<50,EF<50,4,decimal_fraction,0.62,0 cm |  LVPWd | 0.9 cm | 0.6–1.0 cm |  LV mass index | 84 g/m² | 49–115 g/m² |  EF (Teichholz) | 0.62 | 0.52–0.72 |  EF (biplane Simpson) | 0.,False
+DOC-47C653,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-4E77E7,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,ed. Heart failure: Clinical trial experience in patients with heart failure and ejection fraction below 40% is based on the studied populations; evaluate car,False
+DOC-E1F103,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2BE1E2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-8F9764,True,False,False,EF<50,EF<50,2,range_low_end,45-55%,"l motion abnormality identified, though the lateral wall is partially obscured. LVEF 45-55% (visual estimate). Left Atrium Upper normal size. No",False
+DOC-06723D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-23C911,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D3D0A7,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-980108,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,30%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 152 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | ≥ 52% |  Left atrial volume index,True
+DOC-EBC0F5,False,True,True,Multiple,Multiple,3,,,,False
+DOC-0EA130,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,"ole | 1.1 cm | Upper normal |  Posterior wall thickness, diastole | 1.0 cm | |  LVEF | 45-55% | Visual estimate |  Left atrial volume index | 32",False
+DOC-8E7224,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,ents with heart failure enrolled patients with NYHA class II-IV symptoms and an ejection fraction below 40%. Assess volume status and renal function before i,False
+DOC-7E2851,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-71DE7C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-FAC924,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-657FD6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-24C840,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-EC3B55,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-17B483,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-847640,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-88BD02,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C651BB,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"ypersensitivity to perflutren or to polyethylene glycol (PEG). Patients with an LVEF below 30%, ejection fraction of 35% or less on prior imagin",False
+DOC-B936FF,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"lutren or polyethylene glycol (PEG) should not receive the agent. Patients with LVEF below 30%, recent acute coronary syndrome, or severe pulmon",False
+DOC-36E294,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-758B7A,True,True,False,Multiple,Multiple,1,lvef_below_50,33%,0 |  LV EDV (biplane) | 190 mL | 62–150 |  LV ESV (biplane) | 127 mL | 21–61 |  LVEF (biplane Simpson) | 33% | 52–72% |  Left atrium volume inde,True
+DOC-EF92D1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2816ED,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,| 205 mL | 56–104 mL |  LV end-systolic volume (biplane) | 144 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  Left atrial volume index ,True
+DOC-37B32D,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-75ED4A,False,True,True,Multiple,Multiple,2,,,,False
+DOC-1F310D,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-869BBB,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-D53250,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-E90217,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,to 4.0 cm |  IVSd | 0.9 cm | 0.6 to 1.0 cm |  LVPWd | 0.9 cm | 0.6 to 1.0 cm |  LVEF (biplane Simpson) | 28% | 52 to 72% |  LV end-diastolic vol,True
+DOC-91F3EA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-CCAE7E,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-D535E0,True,True,False,Multiple,Multiple,4,lvef_below_50|prior_study|range_low_end,26%,1.0 |  LVEDV (biplane) | 252 mL | 62–150 |  LVESV (biplane) | 186 mL | 21–61 |  LVEF (biplane Simpson) | 26% | 52–72 |  LA volume index | 46 mL/,True
+DOC-F4DCE7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-660180,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-EE695E,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,"m |  IVSd | 1.0 cm | 0.6-0.9 cm |  LV posterior wall d | 0.9 cm | 0.6-0.9 cm |  LVEF | 45-55% (visual estimate) | ≥52-54% |  Left atrium, AP | 3",False
+DOC-4E398A,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-887F08,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel must be available. Patients with an LVEF below 30%, or an ejection fraction of 35% or less with unst",False
+DOC-5DF73C,True,True,False,Multiple,Multiple,4,lvef_below_50|range_low_end,27%,cm | 2.4-4.0 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 27% | ≥ 54% |  LV end-diastolic volume ,True
+DOC-6878A1,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"nhibitor), selected excerpts: Heart failure: In patients with heart failure and ejection fraction below 40%, monitor for worsening symptoms. Volume depletion",False
+DOC-6A858A,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-6B5B77,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,35 %,1.0 |  LVEDV (biplane) | 214 mL | 62–150 |  LVESV (biplane) | 139 mL | 21–61 |  LVEF (biplane Simpson) | 35 % | 52–72 |  LA volume index | 46 mL,True
+DOC-73B3D9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-EC3D5F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-43559C,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-4A9797,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-1F003E,True,True,False,Multiple,Multiple,2,lvef_below_50,30%, LVEDV (biplane) | 228 mL | 62-150 mL |  LVESV (biplane) | 160 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 46 mL,True
+DOC-789150,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|misparsed_number,28%,| 196 mL | 56-104 mL |  LV end-systolic volume (biplane) | 142 mL | 19-49 mL |  LVEF (biplane Simpson) | 28% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-8CD489,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-963698,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-241BB0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9E52E2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-2552CC,True,True,False,Multiple,Text: heart failure,2,misparsed_number,6,". No regional wall motion abnormality. Global systolic function is normal, with ejection fraction visually and quantitatively normal at 62%. Normal diastolic",False
+DOC-59909C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-9ECBC5,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-E3050A,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%, patients with symptomatic heart failure or in patients with a left ventricular ejection fraction below 40%. Obtain baseline echocardiographic assessment of ,False
+DOC-182B01,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-3F72FD,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,8 cm | 2.5-4.0 cm |  LV end-diastolic volume index | 118 mL/m² | 34-74 mL/m² |  LVEF (biplane Simpson) | 30% | 52-72% |  IVSd / PWd | 0.9 / 0.9 ,True
+DOC-612702,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"ilable. Patients with unstable cardiopulmonary conditions, including those with LVEF below 30%, recent myocardial infarction, unstable angina, s",False
+DOC-F77491,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"onitored closely for signs of fluid status change. Use caution in patients with ejection fraction below 40% when adjusting concomitant therapy. Ketoacidosis,",False
+DOC-374213,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D1B5EA,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-3D2C54,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-BD7746,False,True,True,Multiple,Multiple,3,,,,False
+DOC-474326,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-53A8CA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-73E1A7,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-4D9BAF,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-58E305,True,True,False,Multiple,Multiple,3,lvef_below_50,25%,Ds | 5.5 cm | 2.4-4.0 |  IVSd | 1.0 cm | 0.6-1.0 |  LVPWd | 0.9 cm | 0.6-1.0 |  LVEF (biplane) | 25% | ≥ 52-54 |  LV EDV index | 112 mL/m² | 34-,True
+DOC-C5E57A,True,True,False,Multiple,Multiple,6,lvef_below_50|prior_study,35%,"rction, hypertension, and type 2 diabetes. Last echocardiogram on record showed LVEF 35%. Technical Quality Complete study with 2D, M-mode, colo",True
+DOC-6596F6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-8468AD,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-85DA5E,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|range_low_end,30%, LVEDV (biplane) | 182 mL | 46–106 mL |  LVESV (biplane) | 127 mL | 14–42 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 44 mL/m,True
+DOC-735ABD,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%," cm | 0.6-1.0 cm |  Posterior wall thickness, diastole | 0.9 cm | 0.6-0.9 cm |  LVEF, biplane Simpson | 28% | ≥55% |  LV end-diastolic volume in",True
+DOC-BB9193,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-67D5A2,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-AA7B4D,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,4 cm | 2.4–4.0 cm |  IVSd | 0.9 cm | 0.6–0.9 cm |  PWd | 0.9 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 30% | ≥55% |  LV end-diastolic volume |,True
+DOC-4A968C,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%," Resuscitation equipment and trained personnel must be available. Patients with LVEF below 30% or an ejection fraction of 35% or less, unstable ",False
+DOC-81D360,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E430C2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-156DCC,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,VESD | 5.6 cm | 2.4–4.0 cm |  LVEDV index (biplane) | 98 mL/m² | 35–75 mL/m² |  LVEF (biplane Simpson) | 30% | ≥ 55% |  IVSd / PWd | 0.9 / 0.8 c,True
+DOC-898F4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-9E47BF,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C7534C,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,V end-diastolic volume | 118 mL | — |  3D RV end-systolic volume | 62 mL | — |  RVEF (3D) | 47 % | ≥ 45 % |  TAPSE | 2.2 cm | ≥ 1.7 cm |  RV S' ,False
+DOC-D220C7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-460544,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4411D7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-622C01,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-3649AA,False,True,True,Multiple,Multiple,3,,,,False
+DOC-73762C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-78F1B2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-B34750,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E9C4F0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-34473D,True,True,False,Multiple,Multiple,4,lvef_below_50,27%,lane) | 245 mL | 62–150 |  LV end-systolic volume (biplane) | 178 mL | 21–61 |  LVEF (biplane Simpson) | 27% | 52–72% |  LA volume index | 46 mL,True
+DOC-75A515,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.0-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.8 cm | 0.6-0.9 cm |  LVEF (visual estimate) | 45-55% | Biplane not obtained |  Left a,False
+DOC-EC2AB3,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-1FED27,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%, fluid status and renal function. Experience in patients with heart failure and ejection fraction below 40% in the setting of eGFR under 25 mL/min/1.73 m² is,False
+DOC-6F3E9C,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,30%,| 168 mL | 46–106 mL |  LV end-systolic volume (biplane) | 118 mL | 14–42 mL |  LVEF (biplane Simpson) | 30% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-848BC4,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-B12C8A,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%, before initiating therapy; do not initiate in patients with a left ventricular ejection fraction below 40% unless benefit clearly outweighs risk. Monitor fo,False
+DOC-E2BB53,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-285C4A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-3814CB,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-EC64C2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-F42339,True,False,False,EF<50,EF<50,3,boilerplate_threshold|lvef_below_50|range_low_end,32%,0.9 |  LVEDV (biplane) | 182 mL | 56-104 |  LVESV (biplane) | 124 mL | 19-49 |  LVEF (biplane Simpson) | 32% | ≥54 |  LA volume index | 42 mL/m²,True
+DOC-380E42,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5057E5,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D1C4EF,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-134FF9,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-16FB49,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-4E5ACF,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50|range_low_end,30%,5 cm | 2.5–4.0 cm |  IVSd | 1.0 cm | 0.6–1.0 cm |  PWd | 0.9 cm | 0.6–1.0 cm |  LVEF (biplane Simpson) | 30% | ≥ 52% |  LV end-diastolic volume ,True
+DOC-7C34FC,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,overload. Clinical experience in patients with symptomatic heart failure and an ejection fraction below 40% is limited; use in this population should be indi,False
+DOC-7CAE71,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-179B7D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-705BE1,False,True,True,Multiple,Multiple,3,,,,False
+DOC-DB55EA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-2F0C28,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.0-4.0 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (visual estimate) | 45-55% | ≥55% |  LA diameter (PLAX) | 3,False
+DOC-399098,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-7C5774,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LV EDV (biplane) | 152 mL | 46-106 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 46 mL/m,True
+DOC-C5BA90,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-64D1F5,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,|  LVEDV (biplane) | 218 mL | 62 - 150 |  LVESV (biplane) | 152 mL | 21 - 61 |  LVEF (biplane Simpson) | 30% | 52 - 72 |  LA volume index | 46 m,True
+DOC-EAA4CE,True,False,False,EF<50,EF<50,3,lvef_below_50,33%, LVEDV (biplane) | 268 mL | 62–150 mL |  LVESV (biplane) | 180 mL | 21–61 mL |  LVEF (biplane Simpson) | 33% | 52–72% |  IVSd / PWd | 0.9 / 0.9 ,True
+DOC-F72834,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-011045,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-25D07C,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-4EC091,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-08AEE2,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%, have been reported. Use is contraindicated in patients with a left ventricular ejection fraction below 40%. Assess cardiac status prior to initiating therap,False
+DOC-89A900,True,False,False,EF<50,EF<50,3,lvef_below_50,30%, PWd | 0.9 cm | 0.6-0.9 cm |  LVEDV index (biplane) | 92 mL/m² | 34-74 mL/m² |  LVEF (biplane Simpson) | 30% | ≥ 54% |  LV mass index | 118 g/m²,True
+DOC-0B2A5F,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,mL | 62 to 150 mL |  LV end-systolic volume (biplane) | 137 mL | 21 to 61 mL |  LVEF (biplane Simpson) | 30% (range 25 to 35%) | 52 to 72% |  Le,True
+DOC-18832E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4839D7,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,", serious ventricular arrhythmias, or respiratory failure, and patients with an LVEF below 30%, warrant extra monitoring. Monitor vital signs, E",False
+DOC-5CB95F,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-FDCB50,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-8B17DA,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-A749AC,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-CD3D18,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-39C547,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-D89618,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-774A9E,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-8B7F36,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E99FE1,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.2 cm | 0.6-1.0 cm |  LVPWd | 1.1 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | - |  Left atrial volume index ,False
+DOC-5DC3BF,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"ted across ranges of ejection fraction; however, experience in patients with an ejection fraction below 40% and NYHA class IV symptoms is limited. Volume dep",False
+DOC-8E0E89,True,False,False,EF<50,EF<50,3,lvef_below_50,31%,VPWd | 0.8 cm | 0.6-0.9 cm |  LVEDV index (biplane) | 96 mL/m² | 35-75 mL/m² |  LVEF (biplane Simpson) | 31% | ≥ 55% |  LA volume index | 49 mL/,True
+DOC-97BD72,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-F418CF,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-5E8ABA,True,True,False,Multiple,Multiple,2,boilerplate_threshold|lvef_below_50,30%,cm | 2.5–4.0 cm |  IVSd | 1.0 cm | 0.6–1.0 cm |  LVPWd | 0.9 cm | 0.6–1.0 cm |  LVEF (biplane Simpson) | 30% | 52–72% |  LV end-diastolic volume,True
+DOC-84B047,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-8E4F7F,False,True,True,Multiple,Multiple,3,,,,False
+DOC-B3CBA0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B62C1C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C7D613,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-E73C52,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A3184E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C25BBA,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-049C45,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-4B7BE7,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,V EDV (biplane) | 196 mL | 56–104 mL |  LV ESV (biplane) | 138 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  LA volume index | 46 mL/,True
+DOC-12CD1A,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-AD81D4,False,True,True,Multiple,Multiple,3,,,,False
+DOC-BDB4D2,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%,5 cm | 2.5–4.0 cm |  IVSd | 0.9 cm | 0.6–1.0 cm |  PWd | 0.9 cm | 0.6–1.0 cm |  LVEF (biplane Simpson) | 25% | ≥ 52–54% |  LV end-diastolic volu,True
+DOC-CF071A,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,32%, LVEDV (biplane) | 198 mL | 56–104 mL |  LVESV (biplane) | 135 mL | 19–49 mL |  LVEF (biplane Simpson) | 32% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-BC8A6B,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-DB001B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0F4C62,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,35%," LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 142 mL | 21-61 mL |  LVEF (biplane Simpson) | 35% | 52-72% |  Left atrium, AP diamete",True
+DOC-1403AA,True,False,False,EF<50,EF<50,5,lvef_below_50|prior_study,45%,"ide transthoracic study (images not available for side-by-side review) reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-4FB37C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-45446E,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-012DC0,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-2BC28B,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel readily available. Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or an eject",False
+DOC-5BAEDB,True,False,False,EF<50,EF<50,4,boilerplate_threshold|lvef_below_50,30%,1.0 |  LVEDV (biplane) | 218 mL | 62-150 |  LVESV (biplane) | 153 mL | 21-61 |  LVEF (biplane Simpson) | 30% | 52-72 |  LV mass index | 128 g/m²,True
+DOC-5EC2A3,True,False,False,EF<50,EF<50,7,lvef_below_50|rvef,47%,PSE | 2.1 cm | ≥1.7 cm |  RV S' (tissue Doppler) | 12 cm/s | ≥9.5 cm/s |  3D RV ejection fraction | RVEF 47% | 45% or higher |  3D RV end-diastolic volume | ,True
+DOC-C1A29C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C7DE48,True,False,False,EF<50,EF<50,5,boilerplate_threshold,35%,"e been reported uncommonly during or following administration. Patients with an ejection fraction of 35% or less, or LVEF below 30%, unstable cardiopulmonary",False
+DOC-F07CD7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-FAE2D3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5041A9,True,False,False,EF<50,EF<50,5,lvef_below_50|prior_study,45%,"r outside transthoracic echocardiogram was reviewed by report only. It reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-A947BA,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-263598,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-7D2C77,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-52D5B6,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-59539B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-28D350,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%, LVEDV (biplane) | 248 mL | 62 to 150 |  LVESV (biplane) | 186 mL | 21 to 61 |  LVEF (biplane Simpson) | 25% | 52 to 72 |  LA volume index | 46 ,True
+DOC-39A49A,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-6C053E,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-A2038D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-C525CD,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6421CC,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,"onitor volume status in patients with heart failure, particularly those with an ejection fraction below 40%, when initiating therapy and adjusting diuretics.",False
+DOC-6BC410,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,34%, LVEDV (biplane) | 182 mL | 56-104 mL |  LVESV (biplane) | 120 mL | 19-49 mL |  LVEF (biplane Simpson) | 34% | 54-74% |  LA volume index | 46 mL,True
+DOC-AC80D3,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-3D0E3F,True,False,False,EF<50,EF<50,3,lvef_below_50,32%,0 |  LV EDV (biplane) | 212 mL | 62–150 |  LV ESV (biplane) | 145 mL | 21–61 |  LVEF (biplane) | 32% | 52–72 |  LA volume index | 46 mL/m² | 16–,True
+DOC-12806F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-9EE50E,True,True,False,Multiple,Multiple,2,boilerplate_threshold|lvef_below_50,33%,V (biplane) | 218 mL | 62 – 150 mL |  LV ESV (biplane) | 147 mL | 21 – 61 mL |  LVEF (biplane Simpson) | 33% | 52 – 72% |  LA volume index | 46 ,True
+DOC-DAFD99,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-2966CC,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-6ABAAE,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-72FFD5,True,False,False,EF<50,EF<50,3,lvef_below_50,35%,4 mL | 46 – 106 mL |  LV end-systolic volume (biplane) | 120 mL | 14 – 42 mL |  LVEF (biplane Simpson) | 35% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-8416D0,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-F61787,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6B2CC0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EFC961,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-072B38,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-2F3BD5,True,True,False,Multiple,Multiple,3,lvef_below_50,25%,| 168 mL | 46-106 mL |  LV end-systolic volume (biplane) | 126 mL | 14-42 mL |  LVEF (biplane Simpson) | 25% | ≥ 54% |  LA volume index | 46 mL/,True
+DOC-3C04B2,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-494249,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-7611E8,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-8D64A4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C16683,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-4F4308,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,.9 cm | 0.6-0.9 cm |  LV end-diastolic volume (biplane) | 182 mL | 56-104 mL |  LVEF (biplane Simpson) | 28% | ≥ 55% |  LA volume index | 44 mL/,True
+DOC-7F1E2E,False,True,True,Multiple,Multiple,2,,,,False
+DOC-A2D651,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-A1B83D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E8FCB3,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-0B8E7C,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50|prior_study,30%,"nsion, type 2 diabetes mellitus and hyperlipidemia. Prior study for comparison: LVEF 30% on outside echocardiogram. BP 128/76 mmHg, HR 72 bpm, r",True
+DOC-1EE6CF,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%, medication is contraindicated in patients with symptomatic heart failure or an ejection fraction below 40%. Assess cardiac function prior to initiation. Dis,False
+DOC-8146AC,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-357646,True,False,False,EF<50,EF<50,3,lvef_below_50,30%, LVEDV (biplane) | 168 mL | 46-106 mL |  LVESV (biplane) | 118 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 46 mL/m,True
+DOC-72D396,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,27%,| 242 mL | 62–150 mL |  LV end-systolic volume (biplane) | 178 mL | 21–61 mL |  LVEF (biplane Simpson) | 27% | 52–72% |  Left atrial volume inde,True
+DOC-806FC5,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,32%," LVEDV (biplane) | 218 mL | 62–150 mL |  LVESV (biplane) | 147 mL | 21–61 mL |  LVEF (biplane Simpson) | 32% | 52–72% |  Left atrium, AP diamete",True
+DOC-AC1349,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,um have been reported. Heart failure: Use in patients with heart failure and an ejection fraction below 40% has been studied in dedicated trials; individuali,False
+DOC-12CEA2,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-B52369,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,32%,LVEDV (biplane) | 212 mL | Increased |  LVESV (biplane) | 144 mL | Increased |  LVEF (biplane Simpson) | 32% | Severely reduced |  LA volume ind,True
+DOC-16CAE1,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-5956C9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-BF0A73,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,V EDV (biplane) | 218 mL | 62–150 mL |  LV ESV (biplane) | 152 mL | 21–61 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 46 mL,True
+DOC-1A3B5A,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-BB4C26,True,True,False,Multiple,Multiple,2,lvef_below_50,30%, LVEDV (biplane) | 190 mL | 56–104 mL |  LVESV (biplane) | 133 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  LA volume index | 44 mL,True
+DOC-B36B50,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,8 mL (120 mL/m²) | ≤ 74 mL/m² |  LV end-systolic volume (biplane) | 153 mL | |  LVEF (biplane Simpson) | 30% | ≥ 54% |  IVSd / PWd | 0.9 / 0.9 c,True
+DOC-0990BF,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,| 248 mL | 62-150 mL |  LV end-systolic volume (biplane) | 173 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 46 mL,True
+DOC-2B26B3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-31C8FF,True,False,False,EF<50,EF<50,6,rvef,47%, |  Septal e' / lateral e' | 6 / 8 cm/s | |  Average E/e' | 10 | below 14 |  3D RVEF | 47% | 45% or higher |  3D RV end-diastolic volume | 92 mL,False
+DOC-10ACE4,True,False,False,EF<50,EF<50,3,lvef_below_50,31%,EDV (biplane) | 232 mL (118 mL/m²) | <74 mL/m² |  LVESV (biplane) | 160 mL | |  LVEF (biplane Simpson) | 31% | 52-72% |  Global longitudinal str,True
+DOC-D5384A,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"ble. Patients with unstable cardiopulmonary conditions, including those with an LVEF below 30%, a recent myocardial infarction, or an ejection f",False
+DOC-28E88F,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E380F9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-1BEBED,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-638B3B,False,True,True,Multiple,Multiple,2,,,,False
+DOC-6ACA20,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6DEF75,True,False,False,EF<50,EF<50,4,decimal_fraction,0.62,cm | 2.2-3.5 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  EF (Teichholz) | 0.62 | 0.55-0.70 |  EF (biplane Simpson) | 0.,False
+DOC-57E53D,True,False,False,EF<50,EF<50,3,boilerplate_threshold|lvef_below_50,30%,V EDV (biplane) | 168 mL | 46-106 mL |  LV ESV (biplane) | 118 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  Global longitudinal strai,True
+DOC-581553,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B5C38C,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,Ds | 5.5 cm | 2.5-4.0 |  IVSd | 1.0 cm | 0.6-1.0 |  LVPWd | 0.9 cm | 0.6-1.0 |  LVEF (biplane Simpson) | 30% | ≥52 |  LA volume index | 44 mL/m²,True
+DOC-7AA206,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"atients with unstable cardiopulmonary conditions, pulmonary hypertension, or an LVEF below 30% warrant additional monitoring, including extended",False
+DOC-483176,True,True,False,Multiple,Multiple,5,boilerplate_threshold|lvef_below_50|prior_study,30%,"prior anterior MI, hypertension and type 2 diabetes. Last echocardiogram showed LVEF 30%. BP 118/74 mmHg, HR 78 bpm, regular, at the time of stu",True
+DOC-1D2D31,True,True,False,Multiple,Multiple,2,lvef_below_50,34 %, LVEDV (biplane) | 238 mL | 62-150 mL |  LVESV (biplane) | 156 mL | 21-61 mL |  LVEF (biplane) | 34 % | 52-72 % |  LA volume index | 46 mL/m² | ,True
+DOC-1DF285,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-FBC1F4,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-49D9F3,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%,V (biplane) | 228 mL | 62 - 150 mL |  LV ESV (biplane) | 160 mL | 21 - 61 mL |  LVEF (biplane Simpson) | 30% | 52 - 72% |  LA volume index | 44 ,True
+DOC-06F196,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-66EE49,True,False,False,EF<50,EF<50,3,decimal_fraction,0.62,cm | 0.6–1.0 |  LVPWd | 0.9 cm | 0.6–1.0 |  LV mass index | 84 g/m² | 49–115 |  EF (Teichholz) | 0.62 | ≥ 0.55 |  EF (biplane Simpson) | 0.60 ,False
+DOC-D7E386,True,False,False,EF<50,EF<50,2,range_low_end,45–55%,cm | 2.0–4.0 cm |  IVSd | 1.1 cm | 0.6–0.9 cm |  LVPWd | 1.0 cm | 0.6–0.9 cm |  LVEF (visual estimate) | 45–55% | ≥ 52–54% |  Left atrial diamet,False
+DOC-9AA091,True,True,False,Multiple,Multiple,3,boilerplate_threshold|lvef_below_50,25%, LVEDV (biplane) | 210 mL | 62–150 mL |  LVESV (biplane) | 158 mL | 21–61 mL |  LVEF (biplane) | 25% | ≥52% |  LA volume index | 44 mL/m² | ≤34 ,True
+DOC-AC7626,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,m |  IVSd | 1.0 cm | 0.6-1.0 cm |  LV posterior wall d | 0.9 cm | 0.6-1.0 cm |  LVEF | 45-55% (visual estimate) | ≥52% (male) |  Left atrial vol,False
+DOC-C2902A,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.1 cm | 0.6-1.0 cm |  LVPWd | 1.0 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | ≥ 52% (male) |  Biplane Simpso,False
+DOC-DE267E,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,d) | 0.9 cm | 0.6-0.9 |  LV end-diastolic volume (biplane) | 158 mL | 56-104 |  LVEF (biplane Simpson) | 30% | 54-74 |  Left atrial volume index,True
+DOC-0AF348,False,True,True,Multiple,Multiple,2,,,,False
+DOC-13E566,False,True,True,Multiple,Multiple,3,,,,False
+DOC-2D2EE1,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-2E70C2,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-1401A4,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-591847,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,1,,,,False
+DOC-59E103,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-9B3CCD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-C0F846,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-1EA51C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4B5092,True,True,False,Multiple,Multiple,3,range_low_end,25-35%,cm | 2.0-4.0 cm |  IVSd | 0.9 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 25-35% (approx. 30%) | ≥55% |  LA volum,False
+DOC-EF9E96,True,False,False,EF<50,EF<50,3,lvef_below_50,28%,.9 / 0.9 cm | 0.6–1.0 |  LV end-diastolic volume (biplane) | 228 mL | 62–150 |  LVEF (biplane Simpson) | 28% | ≥52% |  LA volume index | 47 mL/m,True
+DOC-F5710C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-0356F7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-AC13F1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6461E0,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.1 cm | 0.6-1.0 cm |  LVPWd | 1.0 cm | 0.6-1.0 cm |  LVEF (visual estimate) | 45-55% | Biplane not obtained |  LA vol,False
+DOC-9659B7,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"available. Patients with unstable cardiopulmonary conditions, and those with an LVEF below 30% or an ejection fraction of 35% or less documented",False
+DOC-9B3FEF,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,rior to initiation. Do not initiate therapy in patients with a left ventricular ejection fraction below 40%. Discontinue if signs or symptoms of new or worse,False
+DOC-B22F0E,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EADB4C,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,8 cm | 0.6-0.9 cm |  LV end-diastolic volume index | 108 mL/m2 | 34-74 mL/m2 |  LVEF (biplane Simpson) | 30% | ≥55% |  LA volume index | 47 mL/m,True
+DOC-1E7F60,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-27B075,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-FBC8B6,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-EE5B92,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-7BFC23,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-ACEDBB,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,32%,V EDV (biplane) | 168 mL | 46-106 mL |  LV ESV (biplane) | 114 mL | 14-42 mL |  LVEF (biplane Simpson) | 32% | 54-74% |  LA volume index | 46 mL,True
+DOC-174B51,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-691760,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,cm | 2.5-4.0 cm |  IVSd | 1.2 cm | 0.6-1.0 cm |  LVPWd | 1.1 cm | 0.6-1.0 cm |  LVEF | 45-55% (visual estimate) | ≥52% (male) |  LA volume index,False
+DOC-7F7B21,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-E91FB0,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%,n before initiation; use is not recommended in patients with a left ventricular ejection fraction below 40% or in those who develop signs of new or worsening,False
+DOC-EBC68C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-29CA08,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-FD4730,True,False,False,EF<50,EF<50,4,prior_study,45%,"arison A prior outside transthoracic study is available for review. It reported EF 45% by visual estimate, likely underestimated due to poor i",False
+DOC-B312E8,True,False,False,EF<50,EF<50,5,lvef_below_50|prior_study,45%,"rior outside echocardiogram is available for review by report only. It reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-116261,True,True,False,Multiple,Multiple,2,lvef_below_50,28%,ss | 0.9 cm | 0.6-1.0 |  LV end-diastolic volume (biplane) | 218 mL | 62-150 |  LVEF (biplane Simpson) | 28% | 52-72 |  LA volume index | 44 mL/,True
+DOC-65B99D,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,33%,| 210 mL | 56–104 mL |  LV end-systolic volume (biplane) | 140 mL | 19–49 mL |  LVEF (biplane Simpson) | 33% | 54–74% |  Global longitudinal str,True
+DOC-6F2F0B,True,True,False,Multiple,Multiple,3,lvef_below_50,30%,.6 cm | 2.5 - 4.0 |  IVSd | 0.9 cm | 0.6 - 1.0 |  LVPWd | 0.9 cm | 0.6 - 1.0 |  LVEF (biplane Simpson) | 30% | ≥ 52% |  LV end-diastolic volume ,True
+DOC-768B06,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%,dicated in patients with heart failure of any severity. Use in patients with an ejection fraction below 40% has been associated with increased mortality. Ass,False
+DOC-B0EF0B,True,False,False,EF<50,EF<50,5,lvef_below_50|prior_study,45%,"ransthoracic study (report available for review, images not available) reported EF 45% by visual estimate, likely underestimated due to poor i",True
+DOC-53E9B3,True,True,False,Multiple,Multiple,3,boilerplate_threshold,40%, failure. Do not initiate in patients with symptomatic heart failure or with an ejection fraction below 40%. Assess cardiac status before starting treatment.,False
+DOC-88DA65,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B9B5C0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-F81EC9,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-7A3C18,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|range_low_end,26%,V EDV (biplane) | 248 mL | 62-150 mL |  LV ESV (biplane) | 183 mL | 21-61 mL |  LVEF (biplane Simpson) | 26% | 52-72% |  LA volume index | 46 mL,True
+DOC-D3F27F,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-1B6B4F,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50|range_low_end,28%,0 |  LV EDV (biplane) | 218 mL | 62-150 |  LV ESV (biplane) | 158 mL | 21-61 |  LVEF (biplane) | 28% | 52-72 |  LA volume index | 46 mL/m² | <34,True
+DOC-AB2B64,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-C2C7C0,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-FFD6E7,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-34C4FB,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4EA1E7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-5A5D58,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-5BF8B6,True,True,False,Multiple,Multiple,4,lvef_below_50,30%,1.0 |  LVEDV (biplane) | 204 mL | 62-150 |  LVESV (biplane) | 143 mL | 21-61 |  LVEF (biplane Simpson) | 30% | 52-72 |  LA volume index | 46 mL/,True
+DOC-BAC5C1,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-9350BA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B6F62A,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,27%,0 |  LV EDV (biplane) | 218 mL | 62-150 |  LV ESV (biplane) | 158 mL | 21-61 |  LVEF (biplane Simpson) | 27% | 52-72 |  LA volume index | 46 mL/,True
+DOC-7DA210,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-351314,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,28%,PWd | 0.9 cm | 0.6-1.0 cm |  LVEDV index (biplane) | 118 mL/m2 | 34-74 mL/m2 |  LVEF (biplane Simpson) | 28% | 52-72% |  LA volume index | 46 mL,True
+DOC-85A9F1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-B75820,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3,cm/s | 9.5 cm/s or higher |  RV fractional area change | 42% | 35% or higher |  RVEF (3D) | 47% | 45% or higher |  RV end-diastolic volume index,False
+DOC-CFD4F5,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,.9 cm | 0.6–0.9 cm |  LV end-diastolic volume index | 98 mL/m² | 34–74 mL/m² |  LVEF (biplane Simpson) | 30% | ≥55% |  LA volume index | 46 mL/m,True
+DOC-8C89CB,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-28A5DB,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,30%, LVEDV (biplane) | 182 mL | 46-106 mL |  LVESV (biplane) | 128 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 46 mL,True
+DOC-9BFF3A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-814098,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E5C8BA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-1272AD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-4CD3B4,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-62ACC7,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-C8B456,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-DE0897,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-15A36F,False,True,True,Multiple,Multiple,3,,,,False
+DOC-B8BB0F,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,ients for signs of ketoacidosis. Heart failure: patients with heart failure and ejection fraction below 40% were studied in dedicated trials; in patients wit,False
+DOC-D196B3,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-D237BB,True,True,False,Multiple,Multiple,2,lvef_below_50,30%, Simpson method used for volumes. Measurements Parameter | Value | Reference |  LVEF (biplane Simpson) | 30% | 52-72% |  LVIDd | 6.7 cm | 4.2-5.,True
+DOC-4498D5,True,True,False,Multiple,Multiple,4,lvef_below_50|range_low_end,30%,V EDV (biplane) | 182 mL | 46-106 mL |  LV ESV (biplane) | 128 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  Left atrium volume inde,True
+DOC-AF800C,True,False,False,EF<50,EF<50,3,lvef_below_50,30%, LVEDV (biplane) | 198 mL | 56-104 mL |  LVESV (biplane) | 139 mL | 19-49 mL |  LVEF (biplane Simpson) | 30% | 54-74% |  LA volume index | 48 mL,True
+DOC-2452B6,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,l heart disease. Patients with a history of heart failure or a left ventricular ejection fraction below 40% have an increased risk of mortality and should no,False
+DOC-E4BEE7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-29A5CA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-3869A6,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-38E69A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-CB0F7A,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-EFD1E1,True,False,False,EF<50,EF<50,3,lvef_below_50,35%, LVEDV (biplane) | 218 mL | 62–150 mL |  LVESV (biplane) | 142 mL | 21–61 mL |  LVEF (biplane Simpson) | 35% | 52–72% |  IVSd / PWd | 1.1 / 1.0 ,True
+DOC-040E89,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-094C2B,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-656577,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-69EBD0,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-6ECBD3,False,True,True,Multiple,Multiple,2,,,,False
+DOC-77057A,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,28%,cm | 2.4-4.0 cm |  IVSd | 1.0 cm | 0.6-0.9 cm |  LVPWd | 0.9 cm | 0.6-0.9 cm |  LVEF (biplane Simpson) | 28% | ≥ 55% |  LV end-diastolic volume ,True
+DOC-031CC1,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-0D0750,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-109A56,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-14D441,True,False,False,EF<50,EF<50,6,rvef,47%,| < 87 mL/m² |  3D RV end-systolic volume | 49 mL (28 mL/m²) | < 44 mL/m² |  3D RVEF | 47% | 45% or higher |  Mitral E / A | 0.80 / 0.60 m/s (E/,False
+DOC-2D2008,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-666D68,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-98C1BA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-E3639C,False,True,False,Text: heart failure,Text: heart failure,1,,,,False
+DOC-1BEED0,True,True,False,Multiple,Multiple,3,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 218 mL | 62-150 mL |  LVESV (biplane) | 152 mL | 21-61 mL |  LVEF (biplane Simpson) | 30% | 52-72% |  LA volume index | 46 mL,True
+DOC-486D3B,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-6C0388,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-CB7A7A,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,28%,VIDs | 5.8 cm | 2.5-4.0 |  IVSd | 0.9 cm | 0.6-1.0 |  PWd | 0.9 cm | 0.6-1.0 |  LVEF (biplane Simpson) | 28% | 52-72% |  LV end-diastolic volume,True
+DOC-3581F6,True,False,False,EF<50,EF<50,3,lvef_below_50,28 %, | 0.6 - 1.0 cm |  LV end-diastolic volume index | 118 mL/m2 | 34 - 74 mL/m2 |  LVEF (biplane) | 28 % | 52 - 72 % |  Left atrial volume index | ,True
+DOC-CC56A0,True,False,False,EF<50,EF<50,3,lvef_below_50,30%,PWd | 0.9 cm | 0.6-1.0 cm |  LVEDV index (biplane) | 102 mL/m² | 34-74 mL/m² |  LVEF (biplane Simpson) | 30% | ≥52% (male) |  LA volume index | ,True
+DOC-F86CFE,False,True,True,Multiple,Multiple,3,,,,False
+DOC-47429C,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-055A14,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-14CF97,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-931BBC,True,False,False,EF<50,EF<50,4,lvef_below_50,30%, LVEDV (biplane) | 168 mL | 46-106 mL |  LVESV (biplane) | 118 mL | 14-42 mL |  LVEF (biplane Simpson) | 30% | ≥54% |  LA volume index | 44 mL/m,True
+DOC-3CE3D7,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-CF823A,True,True,False,Multiple,Multiple,3,lvef_below_50,28%,VIDs | 5.5 cm | 2.5–4.0 |  IVSd | 0.9 cm | 0.6–1.0 |  PWd | 0.8 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 28% | ≥ 52–54% |  LV end-diastolic volu,True
+DOC-D12EDD,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-39D47B,False,True,True,Multiple,Multiple,2,,,,False
+DOC-7F14CF,True,True,False,Multiple,Multiple,2,lvef_below_50,30%,cm | 2.5-4.0 cm |  IVSd | 0.9 cm | 0.6-1.0 cm |  LVPWd | 0.9 cm | 0.6-1.0 cm |  LVEF (biplane Simpson) | 30% | 52-72% |  LV end-diastolic volume,True
+DOC-8101E5,True,False,False,EF<50,EF<50,5,boilerplate_threshold,30%,"suscitation equipment and trained personnel readily available. Patients with an LVEF below 30%, an ejection fraction of 35% or less, pulmonary h",False
+DOC-811A41,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-AA8A44,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-B482EB,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-B6C334,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-CB2A7B,True,False,False,EF<50,EF<50,4,lvef_below_50|range_low_end,30%, LVEDV (biplane) | 196 mL | 56–104 mL |  LVESV (biplane) | 137 mL | 19–49 mL |  LVEF (biplane Simpson) | 30% | ≥ 55% |  Left atrial volume index,True
+DOC-68C27C,True,True,False,Multiple,Multiple,2,lvef_below_50|range_low_end,30%,.9 cm | 0.6–1.0 cm |  LV end-diastolic volume (biplane) | 218 mL | 62–150 mL |  LVEF (biplane Simpson) | 30% | 52–72% |  Left atrial volume inde,True
+DOC-6B4680,True,False,False,EF<50,EF<50,3,lvef_below_50,33%,lane) | 218 mL | 62-150 |  LV end-systolic volume (biplane) | 146 mL | 21-61 |  LVEF (biplane) | 33% | 52-72 |  LA volume index | 46 mL/m² | 16-,True
+DOC-98D4E7,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-ACEEBA,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-F1CA63,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-49678B,False,True,False,Text: heart failure,Text: heart failure,0,,,,False
+DOC-2DA4EA,True,True,False,Multiple,Multiple,3,lvef_below_50,25%,cm | 2.2–3.5 cm |  IVSd | 1.0 cm | 0.6–0.9 cm |  LVPWd | 0.9 cm | 0.6–0.9 cm |  LVEF (biplane Simpson) | 25% | ≥55% |  LV end-diastolic volume |,True
+DOC-51B487,True,False,False,EF<50,EF<50,5,boilerplate_threshold,35%,"d trained personnel must be readily available. Patients with a left ventricular ejection fraction of 35% or less, or LVEF below 30% on prior imaging, unstabl",False
+DOC-561153,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-807216,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,ular function before initiation; do not start in patients with left ventricular ejection fraction below 40% or in those with new or worsening heart failure s,False
+DOC-B9A361,True,False,False,EF<50,EF<50,4,boilerplate_threshold,30%,"n equipment and trained personnel should be readily available. Patients with an LVEF below 30%, unstable cardiopulmonary conditions, or known hy",False
+DOC-BDFC54,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-FECF44,True,True,False,Multiple,Multiple,3,lvef_below_50,27%,1.0 |  LVEDV (biplane) | 248 mL | 62–150 |  LVESV (biplane) | 181 mL | 21–61 |  LVEF (biplane Simpson) | 27% | 52–72% |  LA volume index | 46 mL,True
+DOC-59A078,False,True,False,Text: heart failure,Text: heart failure,4,,,,False
+DOC-7C5ECF,True,False,False,EF<50,EF<50,6,misparsed_number|rvef,3, 135 mL (female) |  3D RV end-systolic volume | 63 mL | up to 70 mL (female) |  RVEF (3D) | 47% | 45% or higher |  Mitral E velocity | 82 cm/s |,False
+DOC-364A0A,True,False,False,EF<50,EF<50,3,lvef_below_50|range_low_end,30%,.8 cm | 0.6-0.9 cm |  LV end-diastolic volume (biplane) | 182 mL | 56-104 mL |  LVEF (biplane Simpson) | 30% | ≥ 54% |  Left atrium volume index,True
+DOC-C7ED7D,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-C99759,True,False,False,EF<50,EF<50,3,range_low_end,45-55%,m |  IVSd | 1.0 cm | 0.6-0.9 cm |  LV posterior wall d | 0.9 cm | 0.6-0.9 cm |  LVEF (visual estimate) | 45-55% | ≥52-54% |  LA volume index | 2,False
+DOC-8C9B47,True,True,False,Multiple,Multiple,4,boilerplate_threshold|lvef_below_50,25%, LVEDV (biplane) | 228 mL | 62-150 mL |  LVESV (biplane) | 171 mL | 21-61 mL |  LVEF (biplane Simpson) | 25% | 52-72% |  LA volume index | 46 mL,True
+DOC-8EFF8F,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-9188A4,True,True,True,Multiple,Multiple,1,boilerplate_threshold,40%,f cardiovascular death and hospitalization; limited experience in patients with ejection fraction below 40% and eGFR under 25 mL/min/1.73 m². Monitor for ket,False
+DOC-01F1C6,True,True,False,Multiple,Multiple,3,lvef_below_50,30%,Ds | 5.9 cm | 2.5–4.0 |  IVSd | 0.9 cm | 0.6–1.0 |  LVPWd | 0.9 cm | 0.6–1.0 |  LVEF (biplane Simpson) | 30% (range 25–35%) | ≥ 52–54% |  LA vol,True
+DOC-BF93FB,False,True,False,Text: heart failure,Text: heart failure,2,,,,False
+DOC-35EDAF,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,2,,,,False
+DOC-03AB98,True,True,False,Multiple,Multiple,4,boilerplate_threshold,40%,ss IV heart failure. Use is not recommended in patients with a left ventricular ejection fraction below 40% or in those with permanent atrial fibrillation wh,False
+DOC-B90F22,False,False,True,Text: diastolic/systolic dysfunction,Text: diastolic/systolic dysfunction,3,,,,False
+DOC-BA9DE8,False,True,False,Text: heart failure,Text: heart failure,3,,,,False
+DOC-EA3A18,False,True,False,Text: heart failure,Text: heart failure,0,,,,False

@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-D3D0A7",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": null,
+  "diastolic_grade": "Indeterminate",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Uncertain",
+  "acuity": "NA",
+  "rationale": "Technically limited echo showing mild LA enlargement and concentric wall thickening in a patient with dyspnea and edema, where heart failure cannot be excluded."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1856,
+  "output_tokens": 103,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

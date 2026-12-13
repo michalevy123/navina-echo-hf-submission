@@ -1,0 +1,105 @@
+{
+ "doc_id": "DOC-542698",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Robinson, Derek",
+   "dob": "05/07/1965 (Age 60)",
+   "sex": "Male",
+   "mrn": "PT71366"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52-72%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visual estimate 25-35%",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF | 52-72%",
+    "value_as_written": "52-72%",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "60-year-old man with ischemic cardiomyopathy and chronic HFrEF, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Ischemic cardiomyopathy with chronic HFrEF, NYHA class II: moderately dilated LV with severely reduced LVEF of 30% (range 25-35%).",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea after two flights of stairs, no orthopnea.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "reassessment of LV size and function on guideline-directed medical therapy",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Ischemic cardiomyopathy with chronic HFrEF, NYHA class II: moderately dilated LV with severely reduced LVEF of 30% (range 25-35%).",
+  "notes": "Reader describes grade II 'impaired relaxation pattern' with elevated filling pressures. ICD evaluation recommended if LVEF stays 35% or lower."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1996,
+  "output_tokens": 961,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

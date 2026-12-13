@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-2F0C28",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 50,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Left",
+  "acuity": "NA",
+  "rationale": "Fair-quality limited study, visual LVEF 45-55% with mild concentric remodeling in a symptomatic patient; not decisive."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

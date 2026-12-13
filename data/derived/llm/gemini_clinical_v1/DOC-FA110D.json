@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-FA110D",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 62,
+  "diastolic_grade": "I",
+  "hf_named": "No",
+  "symptoms_signs": "No",
+  "stage": "B",
+  "insight_level": "2",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "Asymptomatic patient with Grade I diastolic dysfunction and mild LV concentric remodeling representing Stage B pre-heart failure."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1947,
+  "output_tokens": 94,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

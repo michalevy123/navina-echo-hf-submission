@@ -1,0 +1,68 @@
+{
+ "doc_id": "DOC-7E8BAD",
+ "extraction": {
+  "doc_type": "home_health_form",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Andrew Chavez",
+   "dob": "October 21, 1960 (Age 64)",
+   "sex": "Male",
+   "mrn": "PT44018"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure | \u2610 | \u2611",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "mild right ankle edema 1+",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "shortness of breath",
+    "quote": "calf pain or swelling, chest pain or shortness of breath",
+    "assertion": "present",
+    "where": "other"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Former smoker, quit 2011",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure | \u2610 | \u2611",
+  "notes": "Home health intake after knee arthroplasty, not an echo report. The shortness of breath line is a call-back instruction, not a documented symptom, and the unilateral ankle edema is postoperative."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1636,
+  "output_tokens": 504,
+  "cache_read": 0,
+  "stop_reason": "end_turn",
+  "attempts": 1,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 4.0
+ }
+}

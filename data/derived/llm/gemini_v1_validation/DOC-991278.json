@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-991278",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "DOUGLAS, NATHAN",
+   "dob": "1982-04-11",
+   "sex": "Male",
+   "mrn": "PT15140"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram summary: LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60.0,
+    "value_pct_high": 60.0,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60.0,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure is unlikely given the normal JVP",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "swelling of both ankles and lower legs",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "paroxysmal nocturnal dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea at usual activity",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 38 pg/mL",
+    "value": 38.0,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Obesity, BMI 33",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely given the normal JVP, clear lungs, absence of S3 or hepatomegaly",
+  "notes": "Cardiology consult note evaluating bilateral lower extremity edema. Prior echo noted normal LVEF of 60%."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2647,
+  "output_tokens": 717,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 26.8
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-0369A5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RAMIREZ, SHELBY",
+   "dob": "1956-04-23 (Age 69)",
+   "sex": "Female",
+   "mrn": "PT67195"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 54\u201374 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",
+    "value_as_written": "45%",
+    "value_pct_low": 45,
+    "value_pct_high": 45,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": "visual estimate"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": 45,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "referred by Dr. Joshua Flores for evaluation of exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "The previously reported reduced EF on the outside study is not confirmed.",
+  "notes": "Prior outside study EF 45% was superseded by current biplane quantification showing normal LVEF 60%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1713,
+  "output_tokens": 588,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

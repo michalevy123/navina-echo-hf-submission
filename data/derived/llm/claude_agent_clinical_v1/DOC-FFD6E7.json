@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-FFD6E7",
+ "labels": {
+  "echo_report": "No",
+  "same_patient": "Yes",
+  "lvef_pct": 62,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "Not assessable",
+  "insight_level": "0",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "Exercise stress echo, not a resting echo report; resting LV function and filling pressures normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

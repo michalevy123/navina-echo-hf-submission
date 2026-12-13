@@ -1,0 +1,108 @@
+{
+ "doc_id": "DOC-B6F62A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HUNTER, MARK",
+   "dob": "September 29, 1957 (Age 68)",
+   "sex": "Male",
+   "mrn": "PT10862"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 27% | 52-72",
+    "value_as_written": "27%",
+    "value_pct_low": 27,
+    "value_pct_high": 27,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 27,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic systolic heart failure (HFrEF), ischemic etiology",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 27% by biplane Simpson.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global systolic function, LVEF approximately 27%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive filling pattern (grade III) with elevated filling pressures, E/e' 17, and a dilated left atrium.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral lower extremity edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings consistent with volume overload; recommend diuretic adjustment",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on guideline-directed medical therapy; evaluating response and candidacy for device therapy.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced LV systolic function, LVEF 27% by biplane Simpson.",
+  "notes": "Ischemic cardiomyopathy with LVEF 27% despite therapy; ICD evaluation recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1847,
+  "output_tokens": 1001,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

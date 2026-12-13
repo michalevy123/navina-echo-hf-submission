@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-6ADF77",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 33,
+  "diastolic_grade": "III",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HF with reduced EF",
+  "side": "Biventricular",
+  "acuity": "Chronic",
+  "rationale": "LVEF 33% with restrictive filling, RV dysfunction and congestion in a patient already on furosemide and spironolactone."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-AA375A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Glenn Hill",
+   "dob": "February 11, 1948 (Age 77)",
+   "sex": "Male",
+   "mrn": "PT66331"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | 52 to 72%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF estimated in the range of 25 to 35% (biplane 30%)",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate with biplane 30%"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Acute on chronic systolic heart failure, inpatient admission.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with decompensated heart failure",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "continue guideline-directed therapy for HFrEF as tolerated",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Overall reduced systolic function is severe",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive filling pattern with E/A 1.9, shortened deceleration time, and average E/e' 21",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Restrictive filling pattern with elevated left-sided filling pressures, in keeping with decompensated heart failure.",
+  "notes": "Restrictive filling is mapped to grade III, though no grade is printed. No symptoms, therapies or natriuretic peptide values are listed beyond the indication and recommendations."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2075,
+  "output_tokens": 866,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

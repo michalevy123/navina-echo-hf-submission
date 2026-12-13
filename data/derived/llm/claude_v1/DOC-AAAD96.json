@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-AAAD96",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "FOSTER, STEPHANIE",
+   "dob": "November 2, 1952 (Age 72)",
+   "sex": "Female",
+   "mrn": "PT51723"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | \u2265 55%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with chronic ischemic HFrEF / chronic systolic heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced left ventricular systolic function, LVEF approximately 25%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "increasing dyspnea and lower extremity edema over the past month",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "increasing dyspnea and lower extremity edema over the past month",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely reduced left ventricular systolic function, LVEF approximately 25%, with LV dilation and regional wall motion abnormalities in the LAD territory, consistent with chronic ischemic HFrEF / chronic systolic heart failure.",
+  "notes": "Diastolic grade not explicitly numbered; restrictive filling pattern recorded as grade III."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1981,
+  "output_tokens": 792,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

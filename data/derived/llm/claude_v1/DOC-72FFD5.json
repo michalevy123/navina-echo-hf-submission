@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-72FFD5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Hammond, Kelly",
+   "dob": "10/20/1938 (Age 87)",
+   "sex": "Female",
+   "mrn": "PT97934"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 35% | \u2265 54%",
+    "value_as_written": "35%",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with a biplane LVEF of 35% (visual estimate 30\u201335%)",
+    "value_as_written": "30\u201335%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 35,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "LV systolic function is moderately to severely reduced, with a biplane LVEF of 35%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "RV is mildly dilated with mildly reduced longitudinal function (TAPSE 1.4 cm).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea and bilateral leg swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports exertional dyspnea and bilateral leg swelling.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on furosemide and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic) and spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with moderately to severely reduced LV systolic function, LVEF approximately 35%; global hypokinesis, worse anteroseptal and apical.",
+  "notes": "Report never uses the term heart failure; diastolic grade is not stated explicitly (restrictive filling pattern recorded as III). Small pericardial effusion is described as insignificant."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2006,
+  "output_tokens": 944,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

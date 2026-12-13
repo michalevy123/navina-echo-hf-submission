@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-4C9074",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TORRES, STEVEN",
+   "dob": "September 27, 1968 (Age 57)",
+   "sex": "Male",
+   "mrn": "PT81161"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52 to 72",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Mr. Torres has known heart failure, maintained on furosemide, with a recent admission for volume overload.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are in keeping with the clinical history of heart failure with recent volume overload.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with elevated filling pressures: average E/e' 16, left atrial volume index 44 mL/m\u00b2",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "with a recent admission for volume overload",
+    "assertion": "historical",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "dilated IVC with elevated estimated RA pressure, consistent with volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "maintained on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are in keeping with the clinical history of heart failure with recent volume overload.",
+  "notes": "Preserved LVEF (60%) with elevated filling pressures and LVH, consistent with HFpEF physiology; diastolic grade not explicitly stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1687,
+  "output_tokens": 783,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

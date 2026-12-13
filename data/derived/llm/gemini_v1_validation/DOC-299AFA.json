@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-299AFA",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michelle Graham",
+   "dob": "August 12, 1955 (Age 70)",
+   "sex": "Female",
+   "mrn": "PT26558"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 28%",
+    "value_as_written": "28%",
+    "value_pct_low": 28.0,
+    "value_pct_high": 28.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Estimated LVEF is 25\u201335% by biplane Simpson and visual assessment",
+    "value_as_written": "25\u201335%",
+    "value_pct_low": 25.0,
+    "value_pct_high": 35.0,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 28% (range 25\u201335%)",
+    "value_as_written": "28%",
+    "value_pct_low": 28.0,
+    "value_pct_high": 28.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 28.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: Acute on chronic systolic heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Findings are compatible with acute on chronic heart failure with reduced ejection fraction.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "consistent with severely reduced systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [
+   {
+    "quote": "Continue guideline-directed medical therapy and diuresis per the primary team.",
+    "drug_or_device": "diuretic"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are compatible with acute on chronic heart failure with reduced ejection fraction.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2735,
+  "output_tokens": 828,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 35.0
+ }
+}

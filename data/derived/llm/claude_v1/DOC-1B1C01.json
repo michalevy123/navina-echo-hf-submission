@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-1B1C01",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MOORE, KATHRYN",
+   "dob": "1970-05-27 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT29055"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF approximately 62% by biplane Simpson method using contrast",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Patients with LVEF below 30%, unstable cardiopulmonary conditions, or an ejection fraction of 35% or less warrant particular caution",
+    "value_as_written": "below 30%; 35% or less",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "LVEF (biplane Simpson, contrast) | 62 % | 54 to 74 %",
+    "value_as_written": "54 to 74 %",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": "biplane Simpson, contrast"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Kimberly Wilson for evaluation of exertional dyspnea and palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with preserved mitral inflow pattern and average E/e' of 8.",
+  "notes": "The ultrasound enhancing agent safety text mentions EF thresholds (30%, 35%), but this is drug-label boilerplate and not this patient's EF. The study is normal, and no structural cause was found for the symptoms."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1837,
+  "output_tokens": 768,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

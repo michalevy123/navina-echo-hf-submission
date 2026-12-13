@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-3CE71D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Michael Huber",
+   "dob": "March 24, 1967 (Age 59)",
+   "sex": "Male",
+   "mrn": "PT92924"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, with LVEF 62% by biplane Simpson",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "a visual estimate of 60\u201365%",
+    "value_as_written": "60\u201365%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 52\u201372",
+    "value_as_written": "52\u201372",
+    "value_pct_low": 52,
+    "value_pct_high": 72,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "No history of heart failure, cardiomyopathy, or myocardial infarction.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "It should not be started in patients with symptomatic heart failure or an ejection fraction below 40%.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No structural heart disease and no echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "No dyspnea, orthopnea, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "No dyspnea, orthopnea, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No dyspnea, orthopnea, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No structural heart disease and no echocardiographic evidence of heart failure.",
+  "notes": "Drug prescribing-information warning text about heart failure and EF <40% is reproduced from the order and does not apply to this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1575,
+  "output_tokens": 942,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

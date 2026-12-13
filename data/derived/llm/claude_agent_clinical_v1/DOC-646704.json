@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-646704",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 30,
+  "diastolic_grade": "III",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HF with reduced EF",
+  "side": "Biventricular",
+  "acuity": "Acute on chronic",
+  "rationale": "LVEF 30% with restrictive filling, RV dysfunction and volume overload, progressive symptoms on diuretics."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

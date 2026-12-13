@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-6B4680",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "CRUZ, PETER",
+   "dob": "1977-01-03 (Age 49)",
+   "sex": "Male",
+   "mrn": "PT42492"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 33% | 52-72",
+    "value_as_written": "33%",
+    "value_pct_low": 33,
+    "value_pct_high": 33,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 33,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global LV systolic function is moderately to severely reduced, with estimated LVEF 33% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of progressive exertional dyspnea, orthopnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide, carvedilol, lisinopril and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic), carvedilol (beta-blocker), lisinopril (ACE inhibitor), spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with moderately to severely reduced LV systolic function, LVEF 33%, global hypokinesis worse in the anteroseptal and apical walls.",
+  "notes": "Report never uses the words heart failure, but findings (LVEF 33%, restrictive filling, elevated filling pressures) with symptoms and HF medications are strongly consistent. Diastolic grade III inferred from restrictive pattern; not explicitly graded."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1849,
+  "output_tokens": 931,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

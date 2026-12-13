@@ -1,0 +1,117 @@
+{
+ "doc_id": "DOC-415300",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": true,
+  "extra_parts": "Appended prescribing information excerpt (SGLT2 inhibitor warnings and precautions) after the plan.",
+  "patient_in_document": {
+   "name": "Williams, Tricia",
+   "dob": "02/03/1969 (Age 57)",
+   "sex": "Female",
+   "mrn": "PT69952"
+  },
+  "ef_values": [
+   {
+    "quote": "use in patients with an ejection fraction below 40% requires clinical judgment",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure should be monitored for volume status",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "close monitoring for worsening heart failure symptoms",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "She reports mild fatigue and occasional ankle swelling in the evenings.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "occasional ankle swelling in the evenings",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "She denies dyspnea, orthopnea, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies dyspnea, orthopnea, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pedal edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Obesity, BMI 34",
+    "type": "obesity"
+   },
+   {
+    "quote": "CKD stage G3b/A3, most consistent with diabetic kidney disease",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction given edema and long-standing diabetes and hypertension.",
+  "notes": "This is a nephrology consult, not an echo report; no echo result or LVEF exists. HF and EF text comes from an appended drug label excerpt."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1883,
+  "output_tokens": 1004,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

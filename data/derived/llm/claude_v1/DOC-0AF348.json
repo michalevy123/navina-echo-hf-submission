@@ -1,0 +1,99 @@
+{
+ "doc_id": "DOC-0AF348",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GARCIA, ANDRE",
+   "dob": "January 6, 1961 (Age 65)",
+   "sex": "Male",
+   "mrn": "PT13387"
+  },
+  "ef_values": [
+   {
+    "quote": "with LVEF estimated at approximately 50 to 55% by biplane Simpson",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 52.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "The clinical picture could represent possible early heart failure with preserved or low-normal ejection",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the likelihood of heart failure.",
+    "assertion": "indication_or_question"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings may represent possible mild diastolic dysfunction (grade I versus indeterminate)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction with borderline LA enlargement and borderline filling pressure indices; indeterminate grade.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Kevin Dixon for exertional dyspnea and reduced exercise tolerance over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "versus deconditioning or other noncardiac causes of exertional dyspnea",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Overall, findings are nonspecific.",
+  "notes": "Reader is equivocal: possible early HFpEF versus deconditioning; recommends BNP/NT-proBNP. LVEF is a range, midpoint used; wall thickness only borderline increased."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1711,
+  "output_tokens": 906,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

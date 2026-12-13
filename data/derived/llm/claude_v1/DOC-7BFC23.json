@@ -1,0 +1,116 @@
+{
+ "doc_id": "DOC-7BFC23",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Meza, Kayla",
+   "dob": "01/22/1949 (Age 77)",
+   "sex": "Female",
+   "mrn": "PT86616"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane) | 62% | 70% | 55-70%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "LVEF (biplane) | 62% | 70% | 55-70%",
+    "value_as_written": "70%",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane, peak exercise"
+   },
+   {
+    "quote": "Resting LVEF 60-65%.",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   },
+   {
+    "quote": "LVEF (biplane) | 62% | 70% | 55-70%",
+    "value_as_written": "55-70%",
+    "value_pct_low": 55,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Exertional dyspnea at peak without objective findings to suggest heart failure or ischemia as the cause.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Indication: dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Reason for termination: fatigue and dyspnea at target heart rate.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "fatigue",
+    "quote": "Reason for termination: fatigue and dyspnea at target heart rate.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Consider noncardiac contributors to dyspnea (pulmonary function testing, hemoglobin, deconditioning).",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Exertional dyspnea at peak without objective findings to suggest heart failure or ischemia as the cause.",
+  "notes": "Normal stress echo with preserved LVEF and normal diastolic indices; dyspnea attributed to possible noncardiac causes."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1793,
+  "output_tokens": 1030,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

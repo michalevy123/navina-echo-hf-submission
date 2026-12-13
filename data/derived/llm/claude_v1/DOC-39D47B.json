@@ -1,0 +1,104 @@
+{
+ "doc_id": "DOC-39D47B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HILL, JUDY",
+   "dob": "1952-04-01 (Age 74)",
+   "sex": "Female",
+   "mrn": "PT38995"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson, estimated) | 52% | 55\u201370%",
+    "value_as_written": "52%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, estimated"
+   },
+   {
+    "quote": "visually estimated LVEF in the range of 50 to 55%",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Clinical picture could reflect possible early heart failure (preserved or mildly reduced range) versus deconditioning",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the likelihood of heart failure.",
+    "assertion": "indication_or_question"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Possible mild diastolic dysfunction, indeterminate by current criteria",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "possible early heart failure (preserved or mildly reduced range) versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Clinical picture could reflect possible early heart failure (preserved or mildly reduced range) versus deconditioning; echocardiographic findings alone do not allow differentiation.",
+  "notes": "Reader leaves HF as a possibility only; findings are borderline and indeterminate, with limited endocardial definition. BNP/NT-proBNP is recommended but not yet available."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1555,
+  "output_tokens": 946,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-811A41",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Karen Robertson",
+   "dob": "10/22/1950 (Age 75)",
+   "sex": "Female",
+   "mrn": "PT21487"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 55\u201365 %",
+    "value_as_written": "55\u201365 %",
+    "value_pct_low": 55,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "atrial fibrillation (rate-controlled) and chronic diastolic (congestive) heart failure",
+    "assertion": "historical"
+   },
+   {
+    "quote": "Findings are consistent with the known clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings are consistent with volume overload in the setting of chronic diastolic (congestive) heart failure",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings are consistent with volume overload",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the known clinical diagnosis of chronic heart failure with preserved ejection fraction.",
+  "notes": "Diastolic grade is not explicitly stated, though impaired relaxation with elevated filling pressures is described. LVEF is preserved at 60%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1801,
+  "output_tokens": 858,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

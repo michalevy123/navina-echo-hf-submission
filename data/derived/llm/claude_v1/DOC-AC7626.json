@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-AC7626",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Cook, David",
+   "dob": "09/19/1986 (Age 39)",
+   "sex": "Male",
+   "mrn": "PT87991"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 45-55% by visual estimate.",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF | \u226552% (male)",
+    "value_as_written": "\u226552%",
+    "value_pct_low": 52,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "for evaluation of exertional dyspnea and intermittent palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Mitral inflow E/A 1.26 with average E/e' 8.2.",
+  "notes": "LVEF reported as a range 45-55% (visual estimate) that straddles the lower limit of normal; the other findings are normal, with no heart failure statement and no diastolic grade reported. The conclusion is coded abnormal_no_hf_statement because the impression gives no explicit normal or abnormal overall statement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1571,
+  "output_tokens": 625,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "doc_id": "DOC-4B90C9",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "SNYDER, ALEXANDRIA",
+   "dob": "1956-03-26",
+   "sex": "Female",
+   "mrn": "PT56160"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 61% | 55-70",
+    "value_as_written": "61%",
+    "value_pct_low": 61,
+    "value_pct_high": 61,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Family history notable for a sibling with systolic dysfunction due to cardiomyopathy.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "other"
+   },
+   {
+    "quote": "No evidence of systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "No diastolic dysfunction.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Ms. Snyder is asymptomatic, with no exertional dyspnea, chest pain, palpitations, syncope, or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Ms. Snyder is asymptomatic, with no exertional dyspnea, chest pain, palpitations, syncope, or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness and systolic function. LVEF 61%.",
+  "notes": "Screening echo for family history of cardiomyopathy in a sibling; normal study with no heart failure mention."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1642,
+  "output_tokens": 762,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

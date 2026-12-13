@@ -1,0 +1,88 @@
+{
+ "doc_id": "DOC-512949",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Leslie Gates",
+   "dob": "11/15/1940 (Age 85)",
+   "sex": "Female",
+   "mrn": "PT56944"
+  },
+  "ef_values": [
+   {
+    "quote": "Left ventricular ejection fraction is grossly normal on limited views and is not reported numerically.",
+    "value_as_written": "grossly normal",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual, limited views"
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Overall: Heart failure cannot be excluded on this study.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Dyspnea on exertion and bilateral lower extremity edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Hypertension, COPD, obesity, atrial fibrillation (rate controlled).",
+    "type": "copd_or_lung_disease"
+   },
+   {
+    "quote": "Hypertension, COPD, obesity, atrial fibrillation (rate controlled).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Overall: Heart failure cannot be excluded on this study.",
+  "notes": "Technically limited study; LVEF not quantified and filling pressures indeterminate. Elevated RA pressure suggested by dilated IVC; contrast repeat echo and natriuretic peptide recommended."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1761,
+  "output_tokens": 751,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

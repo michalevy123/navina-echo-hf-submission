@@ -1,0 +1,1001 @@
+doc_id,title,name_in_doc,name_match,n_pages_marker,dec_ef,min_pct,neg_hf,hx,action,rule,reason
+DOC-5CAC52,Transthoracic Echocardiogram Report,"ROBBINS, JOSEPH",True,0,True,,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-EB4403,Transthoracic Echocardiogram Report,"Sanchez, Thomas",True,0,False,30.0,False,False,No action,Multiple,
+DOC-A1220C,Transthoracic Echocardiogram Report,"Goodwin, Holly",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-9BBD24,Transthoracic Echocardiogram Report,"SMITH, VICTORIA",True,0,False,25.0,False,False,No action,Multiple,
+DOC-F576C3,Transthoracic Echocardiogram Report,"Hoffman, William",True,0,False,41.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-75D8D4,Transthoracic Echocardiogram Report,"PAYNE, JENNA",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F6102F,Transthoracic Echocardiogram Report,Matthew Smith,True,0,False,1.8,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-8C6783,Transthoracic Echocardiogram Report,"Gonzalez, Stephanie",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-AAC8E9,Transthoracic Echocardiogram Report,Tina Rogers,True,0,False,18.0,True,True,Accepted,Text: heart failure,
+DOC-D57864,Transthoracic Echocardiogram Report,Destiny Smith,True,0,False,60.0,True,True,Accepted,Text: heart failure,
+DOC-ECAD35,Transthoracic Echocardiogram Report,"WELLS, RENEE",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-BF3091,Transthoracic Echocardiogram Report,"Cantrell, Joseph",True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-635F48,Transthoracic Echocardiogram Report,"RAYMOND, ADAM",True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-CA91B1,Transthoracic Echocardiogram Report,Patricia Fuller,True,0,False,2.9,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-675299,Transthoracic Echocardiogram Report,"PATEL, ROBIN",False,0,False,60.0,True,False,Accepted,Text: heart failure,
+DOC-9B352A,Transthoracic Echocardiogram Report,Amanda Dixon,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-AB39B4,Transthoracic Echocardiogram Report,Kevin Simmons,True,0,False,2.3,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-0F0F45,Transthoracic Echocardiogram Report,"MOODY, LINDSEY",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-079B12,Transthoracic Echocardiogram Report,George Cunningham,True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-1B5F8B,Transthoracic Echocardiogram Report,"BRIGGS, JOANNA",True,0,False,2.2,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-D537E9,Transthoracic Echocardiogram Report,"Hernandez, Kelly",True,0,False,30.0,False,False,No action,EF<50,
+DOC-EDAF00,Transthoracic Echocardiogram Report,"Diaz, Erin",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-400C80,Transthoracic Echocardiogram Report,"WELLS, ERIN",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C34E89,Transthoracic Echocardiogram Report,Madeline Cooper,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-8A44A1,Transthoracic Echocardiogram Report,"Smith, Ethan",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-A55A16,Transthoracic Echocardiogram Report,"MCDANIEL, MICHAEL",True,0,False,46.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-D19D64,Transthoracic Echocardiogram Report,Natalie Wright,True,0,False,2.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-374699,Transthoracic Echocardiogram Report,"GONZALES, JOHN",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-3C314E,Transthoracic Echocardiogram Report,Angela Esparza,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-7E8BAD,Home Health Intake Assessment,Andrew Chavez,True,0,False,3.0,False,False,No action,Text: heart failure,
+DOC-D793D4,Transthoracic Echocardiogram Report,Michael Olson,True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-368B7A,Transthoracic Echocardiogram Report,"Sims, Stacey",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-770D07,Transthoracic Echocardiogram Report,Michael Marquez,True,0,False,3.5,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-96F401,Transthoracic Echocardiogram Report,"NGUYEN, SARA",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-CEFD5E,Transthoracic Echocardiogram Report,Ian Rojas,True,0,False,5.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-C92042,Transthoracic Echocardiogram Report,Christopher Gomez,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-72237F,Transthoracic Echocardiogram Report,"MCLEAN, MARY",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-722E35,Transthoracic Echocardiogram Report,"MARSH, TINA",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-B1B306,Transthoracic Echocardiogram Report,"Mann, Chelsey",True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-36DD89,Transthoracic Echocardiogram Report,"Griffith, Hannah",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-831C1D,Transthoracic Echocardiogram Report,Rebecca Bond,True,0,False,18.0,True,False,No action,Multiple,
+DOC-FFF20C,Transthoracic Echocardiogram Report,Jesus Bishop,True,0,False,3.7,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-1B4E03,Transthoracic Echocardiogram Report,Joshua Black,True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-D71E10,Transthoracic Echocardiogram Report,Kelly Mercer,True,0,False,1.6,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-35ED35,Transthoracic Echocardiogram Report,"MARTIN, JOHN",True,0,False,2.9,False,False,No action,Text: heart failure,
+DOC-72576E,Transthoracic Echocardiogram Report,"TUCKER, DENNIS",True,0,False,25.0,False,False,No action,EF<50,
+DOC-7AAA9B,Transthoracic Echocardiogram Report,Cassandra Jackson,True,0,False,3.1,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-8E119E,Transthoracic Echocardiogram Report,Carrie Harris,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-9954EA,Home Health Intake Assessment,"Wilkerson, John",True,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-D96093,Transthoracic Echocardiogram Report,"Bartlett, Kayla",True,0,True,30.0,False,False,No action,EF<50,
+DOC-AF01FB,Transthoracic Echocardiogram Report,"Parker, Christina",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-CDA965,Transthoracic Echocardiogram Report,"Walker, Larry",True,0,False,17.0,True,False,Accepted,Text: heart failure,
+DOC-D51779,Transthoracic Echocardiogram Report,"Frye, Sandra",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-D89593,Transthoracic Echocardiogram Report,William Walter,True,0,False,27.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-EB4425,Transthoracic Echocardiogram Report,Brandon Lopez,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-A11DF0,Cardiology Consultation Note,Jennifer Marquez,True,0,False,6.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-05AC90,Transthoracic Echocardiogram Report,"Taylor, Alexandra",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-415BCE,Transthoracic Echocardiogram Report,"TUCKER, HECTOR",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-67182B,Transthoracic Echocardiogram Report,"SHORT, NANCY",True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-F4F40A,Transthoracic Echocardiogram Report,Kristi Russell,True,0,False,3.2,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-BEFD9A,Cardiology Consultation Note,"THORNTON, BENJAMIN",True,0,False,9.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-DC11E3,Transthoracic Echocardiogram Report,"JOHNSON, KELLY",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-03D419,Transthoracic Echocardiogram Report,John Marshall,True,0,False,28.0,False,False,No action,EF<50,
+DOC-8F35EB,Transthoracic Echocardiogram Report,Travis Vasquez,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C8FBC0,Transthoracic Echocardiogram Report,"Hamilton, Kelly",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-42CC53,Transthoracic Echocardiogram Report,Bob Schwartz,True,0,False,34.0,False,True,Rejected,Text: heart failure,More specific diagnosis available
+DOC-815B4A,Transthoracic Echocardiogram Report,Christine Reynolds,True,0,False,26.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-C736D1,Transthoracic Echocardiogram Report,"Moore, Ryan",True,0,False,62.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-D5C8E1,Transthoracic Echocardiogram Report,"CONLEY, CAROL",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-E7726D,Transthoracic Echocardiogram Report,"Patterson, James",True,0,False,2.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1B4127,Insurance Medical History Questionnaire,"Woodard, Katie",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-4E77DB,Transthoracic Echocardiogram Report,"MIRANDA, SUSAN",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6E53D7,Transthoracic Echocardiogram Report,Michelle Kelly,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-204E4A,Transthoracic Echocardiogram Report,"ANDERSON, ERIK",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-517743,Transthoracic Echocardiogram Report,John Taylor,True,0,False,60.0,True,False,No action,Multiple,
+DOC-B209B7,Transthoracic Echocardiogram Report,"LEE, CHRISTOPHER",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-C6C902,Transthoracic Echocardiogram Report,"Curry, Beth",True,0,False,3.2,True,True,Accepted,Text: heart failure,
+DOC-5A2C75,Transthoracic Echocardiogram Report,"Clark, Linda",True,0,True,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-2A3EB2,Transthoracic Echocardiogram Report,Michael West,True,0,False,4.3,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-C27D2B,Transthoracic Echocardiogram Report,"FISHER, MICHELE",True,0,False,25.0,False,False,Accepted,EF<50,
+DOC-52CD5F,Transthoracic Echocardiogram Report,"Wilkinson, Travis",True,0,False,1.7,False,False,No action,EF<50,
+DOC-8BF5F5,Nephrology Consultation Note,"MACIAS, JENNIFER",True,0,False,40.0,False,False,No action,Multiple,
+DOC-5B6367,Transthoracic Echocardiogram Report,Lindsay Hawkins,True,0,False,6.0,True,True,Accepted,Text: heart failure,
+DOC-B4B049,Transthoracic Echocardiogram Report,John Burgess,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-2CF386,Transthoracic Echocardiogram Report,"Vincent, Nathaniel",True,0,False,2.8,True,False,Accepted,Text: heart failure,
+DOC-E00220,Transthoracic Echocardiogram Report,Carlos Perez,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-95AF88,Nephrology Consultation Note,"KELLY, THOMAS",True,0,False,2.0,False,False,No action,Multiple,
+DOC-412D6C,Transthoracic Echocardiogram Report,"Carr, Vanessa",True,0,False,60.0,True,False,Accepted,Text: heart failure,
+DOC-0BB8A7,Cardiology Consultation Note,Brett Potter,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-4B90C9,Transthoracic Echocardiogram Report,"SNYDER, ALEXANDRIA",True,0,False,61.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-F110F6,Transthoracic Echocardiogram Report,"QUINN, DOUGLAS",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-81B2CC,Transthoracic Echocardiogram Report,Jared Conway,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-B4CE87,Transthoracic Echocardiogram Report,"STEWART, CHRISTOPHER",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-D03114,Insurance Medical History Questionnaire,"MILLER, TAYLOR",True,0,False,,False,False,No action,Text: heart failure,
+DOC-9B4FE2,Transthoracic Echocardiogram Report,Cody Navarro,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-45012A,Transthoracic Echocardiogram Report,"White, Brett",True,0,False,25.0,False,False,No action,Multiple,
+DOC-28AF6E,Transthoracic Echocardiogram Report,"JACKSON, TINA",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-B7894D,Transthoracic Echocardiogram Report,"WHITE, JESSICA",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-FF3EC7,Transthoracic Echocardiogram Report,"Arias, Ashley",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-D1DC1A,Transthoracic Echocardiogram Report,Karl Wilcox,True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-D4BC22,Transthoracic Echocardiogram Report,"Santiago, Samuel",True,0,False,55.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-F93FC0,Transthoracic Echocardiogram Report,"Reyes, Madison",True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-371D55,Transthoracic Echocardiogram Report,"LARSEN, KIMBERLY",True,0,False,62.0,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-3A5C0F,Nephrology Consultation Note,"JOHNSON, SAVANNAH",True,0,False,40.0,False,False,No action,Multiple,
+DOC-54F6E4,Transthoracic Echocardiogram Report,"PROCTOR, DANIEL",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-658647,Transthoracic Echocardiogram Report,Sharon Phillips,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-787D02,Pre-operative Cardiac Risk Assessment,Daniel Scots,False,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-E1E77A,Transthoracic Echocardiogram Report,"CRUZ, CHRISTOPHER",True,0,False,25.0,True,False,No action,Multiple,
+DOC-8AF824,Transthoracic Echocardiogram Report,"BANKS, KEVIN",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-A86EA4,Transthoracic Echocardiogram Report,Michael Turner,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-E687E6,Transthoracic Echocardiogram Report,"Cruz, Michael",True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-27BACC,Transthoracic Echocardiogram Report,"PORTER, SHELLY",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F13ACA,Transthoracic Echocardiogram Report,Elaine King,True,0,False,3.9,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-70572C,Nephrology Consultation Note,Sandra Smith,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-CB984A,Transthoracic Echocardiogram Report,Alyssa Choi,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-DD26D7,Transthoracic Echocardiogram Report,"MARKS, DIANE",True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-03B8F9,Transthoracic Echocardiogram Report,"Fernandez, Melanie",True,0,False,55.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-AA375A,Transthoracic Echocardiogram Report,Glenn Hill,True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-2F8B16,Transthoracic Echocardiogram Report,"Andersen, Daniel",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-7ADF53,Transthoracic Echocardiogram Report,Scott Costa,True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-0C8D13,Transthoracic Echocardiogram Report,"SIMPSON, HARRY",True,0,False,40.0,True,True,Rejected,Multiple,Incorrect diagnosis
+DOC-35CBC7,Transthoracic Echocardiogram Report,"Wood, Morgan",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-5E53CE,Transthoracic Echocardiogram Report,Jose Conner,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-921D02,Transthoracic Echocardiogram Report,"Hunt, Marissa",True,0,True,18.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-2E6878,Transthoracic Echocardiogram Report,"Sanders, Monica",True,0,False,30.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-BA683A,Cardiology Consultation Note,"Jackson, Emily",True,0,False,1.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-EE6C67,Transthoracic Echocardiogram Report,Bethany Reynolds,True,0,False,40.0,True,True,No action,Multiple,
+DOC-FA110D,Transthoracic Echocardiogram Report,"KELLY, JOSEPH",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-1697F2,Transthoracic Echocardiogram Report,"MCBRIDE, SCOTT",True,0,False,27.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-2C4CFB,Transthoracic Echocardiogram Report,"PALMER, TYRONE",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-4A71A2,Transthoracic Echocardiogram Report,Jeffery Howard,True,0,False,25.0,False,False,No action,EF<50,
+DOC-E745EC,Transthoracic Echocardiogram Report,"JOHNSON, DONALD",True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-85297C,Transthoracic Echocardiogram Report,"Moore, Cindy",True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-378BBB,Transthoracic Echocardiogram Report,"Ramirez, Peggy",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-6712CE,Transthoracic Echocardiogram Report,Jake Hernandez,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-2A4166,Transthoracic Echocardiogram Report,"Williams, Jill",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-3AC8B7,Transthoracic Echocardiogram Report,"Holland, Benjamin",True,0,False,3.4,False,False,Accepted,Multiple,
+DOC-7BCE9E,Transthoracic Echocardiogram Report,Edward Edwards,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-CAB1E2,Transthoracic Echocardiogram Report,"Gray, Angel",True,0,False,1.7,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-DCE0B9,Transthoracic Echocardiogram Report,Bonnie Price,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-6C75D2,Transthoracic Echocardiogram Report,Alicia Wiley,True,0,False,55.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-824F03,Transthoracic Echocardiogram Report,Jacqueline Morgan,True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-28C271,Transthoracic Echocardiogram Report,"CONTRERAS, AUSTIN",True,0,False,16.0,True,False,No action,Text: heart failure,
+DOC-732972,Transthoracic Echocardiogram Report,"LOWE, DANIEL",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-F8ACD4,Transthoracic Echocardiogram Report,"WELLS, FELICIA",True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-AFBFD0,Transthoracic Echocardiogram Report,"COLE, JENNIFER",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-E534D5,Transthoracic Echocardiogram Report,"Lucas, Brandon",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0D8EFE,Transthoracic Echocardiogram Report,"ROBERTS, LUIS",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-148C4A,Transthoracic Echocardiogram Report,"Morris, Rachel",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2B95C3,Transthoracic Echocardiogram Report,"JACKSON, EDWARD",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-3F6A9B,Nephrology Consultation Note,"WRIGHT, ERIC",True,0,False,2.0,False,True,No action,Multiple,
+DOC-6A5C1F,Transthoracic Echocardiogram Report,"MEJIA, VICTOR",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-ABDE66,Transthoracic Echocardiogram Report,"Smith, Samantha",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-09F9E6,Transthoracic Echocardiogram Report,"KING, ADAM",True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-0DD20D,Transthoracic Echocardiogram Report,Brittney Adams,True,0,False,,True,False,No action,Text: heart failure,
+DOC-564902,Transthoracic Echocardiogram Report,"Sullivan, Cindy",True,0,True,21.0,False,False,Accepted,EF<50,
+DOC-7FB9CA,Transthoracic Echocardiogram Report,"GREEN, STEVEN",True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-745A3A,Transthoracic Echocardiogram Report,Michael Castillo,True,0,False,46.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-1C49E8,Transthoracic Echocardiogram Report,"Davis, Stephen",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-3E3530,Transthoracic Echocardiogram Report,"Ho, Shannon",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-3F2F1F,Transthoracic Echocardiogram Report,"Sanford, Angelica",True,0,False,3.2,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-A57E2B,Transthoracic Echocardiogram Report,"DENNIS, SUZANNE",True,0,False,1.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-80C6C9,Transthoracic Echocardiogram Report,Lisa Ramsey,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-87A9A8,Transthoracic Echocardiogram Report,Brandon Sweeney,True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-FF07C4,Transthoracic Echocardiogram Report,Lisa Rodriguez,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-05C679,Transthoracic Echocardiogram Report,"Navarro, Mia",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-6BA79D,Transthoracic Echocardiogram Report,David Wood,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4D31F3,Pre-operative Cardiac Risk Assessment,"Gibson, Michael",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6A7348,Transthoracic Echocardiogram Report,"Nichols, Anna",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-5AB38C,Transthoracic Echocardiogram Report,"CORDOVA, BREANNA",True,0,False,3.8,True,False,No action,Text: heart failure,
+DOC-EEEC7F,Transthoracic Echocardiogram Report,Ruth Davis,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-5C6458,Transthoracic Echocardiogram Report,"Moreno, Joseph",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-685E26,Transthoracic Echocardiogram Report,"Wheeler, John",True,0,False,16.0,True,False,Accepted,Text: heart failure,
+DOC-8114B4,Transthoracic Echocardiogram Report,"WILSON, MELISSA",True,0,False,2.9,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-F35C94,Transthoracic Echocardiogram Report,"Edwards, Alexander",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1558A5,Transthoracic Echocardiogram Report,Frederick Smith,True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-18132A,Transthoracic Echocardiogram Report,"LEWIS, SHERRY",True,0,False,3.8,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-4CFA38,Transthoracic Echocardiogram Report,Lisa Singh,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-56177A,Transthoracic Echocardiogram Report,Michael Miller,True,0,False,3.4,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-831B5E,Exercise Stress Echocardiogram Report,"CORDOVA, GINA",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C725CF,Transthoracic Echocardiogram Report,Brittany Bowman,True,0,True,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-006EDE,Transthoracic Echocardiogram Report,"Johnson, Madison",True,0,False,4.1,True,False,No action,Text: heart failure,
+DOC-C9C4AB,Transthoracic Echocardiogram Report,"HENRY, GREGORY",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-6328B2,Home Health Intake Assessment,"Garcia, Lori",True,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-C49766,Transthoracic Echocardiogram Report,"Martinez, Brian",True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-71DE58,Home Health Intake Assessment,Rachael Walton,True,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-1168C3,Transthoracic Echocardiogram Report,"MORGAN, EVAN",True,0,False,60.0,True,True,No action,Text: heart failure,
+DOC-33AC05,Transthoracic Echocardiogram Report,"MARQUEZ, NATHANIEL",False,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-3AB7D2,Transthoracic Echocardiogram Report,Paige Juarez,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-4D0569,Transthoracic Echocardiogram Report,Kimberly Christensen,True,0,True,30.0,False,False,No action,EF<50,
+DOC-5E961C,Transthoracic Echocardiogram Report,"Walker, John",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-7D7BA4,Transthoracic Echocardiogram Report,"Ward, Rebecca",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-7F4725,Transthoracic Echocardiogram Report,"DUKE, LAWRENCE",True,0,False,4.3,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-CFF504,Transthoracic Echocardiogram Report,Kevin Bush,True,0,True,21.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-0849E1,Transthoracic Echocardiogram Report,"WASHINGTON, KYLE",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-D3F3A9,Transthoracic Echocardiogram Report,Craig Smith,True,0,False,30.0,False,False,No action,EF<50,
+DOC-387160,Transthoracic Echocardiogram Report,Ronald Hayes,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-789277,Transthoracic Echocardiogram Report,"HARRELL, TERESA",True,0,False,34.0,False,False,No action,Multiple,
+DOC-03937E,Transthoracic Echocardiogram Report,"Morris, Jonathan",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-7829E2,Transthoracic Echocardiogram Report,"JENSEN, HEATHER",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-B23CCC,Transthoracic Echocardiogram Report,"Chavez, Austin",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-D78214,Transthoracic Echocardiogram Report,"Robinson, Angela",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-F5AE9B,Transthoracic Echocardiogram Report,"MORGAN, STEPHEN",True,0,False,,True,False,No action,Text: heart failure,
+DOC-66C1D2,Transthoracic Echocardiogram Report,"FOWLER, MARY",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-21A930,Transthoracic Echocardiogram Report,"Lewis, Leon",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-3A83F2,Transthoracic Echocardiogram Report,"GREGORY, FRANCES",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6ADD47,Transthoracic Echocardiogram Report,"Stone, Brandon",True,0,False,2.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F3D99B,Transthoracic Echocardiogram Report,"Figueroa, Eric",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-338954,Transthoracic Echocardiogram Report,"Huang, Robert",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-770E5C,Cardiology Consultation Note,George Martinez,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-80F051,Transthoracic Echocardiogram Report,Heather Hammond,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-F05F86,Transthoracic Echocardiogram Report,"GARRISON, PAMELA",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F9218F,Transthoracic Echocardiogram Report,"Reed, Ashley",True,0,False,40.0,True,False,No action,Multiple,
+DOC-1BB28D,Home Health Intake Assessment,"Arellano, Amy",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-33456B,Transthoracic Echocardiogram Report,"Miller, Lauren",True,0,False,33.0,False,False,Accepted,Multiple,
+DOC-B8FA95,Transthoracic Echocardiogram Report,"HUFFMAN, TONYA",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F4F4E7,Transthoracic Echocardiogram Report,"Garrett, Amy",True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-27EC40,Transthoracic Echocardiogram Report,"White, Jean",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-37A7B8,Transthoracic Echocardiogram Report,"Copeland, Caitlin",True,0,True,3.2,False,False,No action,EF<50,
+DOC-5EC997,Transthoracic Echocardiogram Report,Alexander Hopkins,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-9A9A35,Transthoracic Echocardiogram Report,"DRAKE, CYNTHIA",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-C2D497,Transthoracic Echocardiogram Report,Matthew Alvarez,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-91F3A4,Transthoracic Echocardiogram Report,"Coleman, Jean",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-D16DBB,Home Health Intake Assessment,"Martinez, Matthew",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-6C7B31,Transthoracic Echocardiogram Report,"Morrow, Stephanie",True,0,False,30.0,False,False,No action,EF<50,
+DOC-8FB464,Transthoracic Echocardiogram Report,"HALL, ANGELA",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-5AC489,Transthoracic Echocardiogram Report,Joseph Franklin,True,0,False,3.5,False,False,Accepted,Multiple,
+DOC-451FF4,Transthoracic Echocardiogram Report,"Brown, Jeremy",True,0,False,30.0,False,False,No action,EF<50,
+DOC-9914FD,Transthoracic Echocardiogram Report,"Hamilton, Richard",True,0,False,60.0,True,False,No action,Multiple,
+DOC-F2219C,Cardiology Consultation Note,"STEELE, STEPHANIE",True,0,False,38.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-95A636,Transthoracic Echocardiogram Report,"LAMB, SAMANTHA",True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-03A291,Transthoracic Echocardiogram Report,Sandra Osborne,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-3E7C65,Transthoracic Echocardiogram Report,"Fowler, Scott",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-A1EEDB,Transthoracic Echocardiogram Report,Robert Curry,True,0,False,25.0,True,False,No action,Multiple,
+DOC-608909,Transthoracic Echocardiogram Report,"Anderson, Erica",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-50220B,Transthoracic Echocardiogram Report,"Russo, Kimberly",True,0,True,30.0,False,False,Accepted,Multiple,
+DOC-8E1A2B,Transthoracic Echocardiogram Report,Matthew Atkinson,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-A85AF4,Transthoracic Echocardiogram Report,Omar Jones,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-CC3166,Transthoracic Echocardiogram Report,"Chen, David",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-0369A5,Transthoracic Echocardiogram Report,"RAMIREZ, SHELBY",True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-A8C69F,Transthoracic Echocardiogram Report,"Manning, Sarah",False,0,False,1.8,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-41A7C9,Transthoracic Echocardiogram Report,"ROSS, SHAWN",True,0,False,29.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-9B15E5,Transthoracic Echocardiogram Report,"Garrett, Donna",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-9BD6B3,Transthoracic Echocardiogram Report,"ROCHA, DONALD",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-F2D05F,Transthoracic Echocardiogram Report,"HAYNES, DENISE",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-1261E1,Nephrology Consultation Note,"Bradley, Dylan",True,0,False,2.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-139665,Transthoracic Echocardiogram Report,"Rivera, Harold",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-2AFD30,Transthoracic Echocardiogram Report,"ROBINSON, SUSAN",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-7A1489,Transthoracic Echocardiogram Report,"Jones, Andrew",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-E0171B,Transthoracic Echocardiogram Report,Michael Coleman,True,0,False,1.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-091ADA,Transthoracic Echocardiogram Report,"Ball, Robert",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-388FE9,Transthoracic Echocardiogram Report,Joshua Williams,True,0,False,60.0,True,True,Accepted,Text: heart failure,
+DOC-9C6962,Transthoracic Echocardiogram Report,"Snyder, Edward",True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-7C6284,Transthoracic Echocardiogram Report,"Moore, Christine",True,0,False,3.9,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-FD286C,Transthoracic Echocardiogram Report,Kevin Johnson,True,0,False,,True,False,No action,Text: heart failure,
+DOC-D658D7,Transthoracic Echocardiogram Report,Jeffrey Wagner,True,0,True,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-8E8D35,Transthoracic Echocardiogram Report,Tracey Kirk,True,0,False,62.0,True,False,No action,Multiple,
+DOC-B8384C,Transthoracic Echocardiogram Report,Joseph Richards,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-007B1B,Transthoracic Echocardiogram Report,Susan Guerra,True,0,False,33.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-0C1F36,Transthoracic Echocardiogram Report,Michele Graves,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-4768A0,Transthoracic Echocardiogram Report,"Webster, Robert",True,0,False,30.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-646704,Transthoracic Echocardiogram Report,"LE, DOMINIC",True,0,True,21.0,False,False,Accepted,EF<50,
+DOC-94BFAC,Transthoracic Echocardiogram Report,"Martinez, Susan",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-189D2A,Cardiology Consultation Note,Gregory Nelson,True,0,False,1.0,False,False,No action,Text: heart failure,
+DOC-28FA74,Transthoracic Echocardiogram Report,"Johnson, Kyle",True,0,False,28.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-4A31FC,Transthoracic Echocardiogram Report,"Skinner, Jennifer",True,0,False,26.0,False,False,No action,EF<50,
+DOC-99F2DD,Transthoracic Echocardiogram Report,"Taylor, Richard",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-A893F3,Transthoracic Echocardiogram Report,Nicole Snow,True,0,True,30.0,False,False,No action,Multiple,
+DOC-5B55CD,Transthoracic Echocardiogram Report,"Conrad, Chase",True,0,False,35.0,False,False,No action,EF<50,
+DOC-AAAD96,Transthoracic Echocardiogram Report,"FOSTER, STEPHANIE",True,0,False,24.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-AC0DB1,Transthoracic Echocardiogram Report,Zachary Smith,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-ACFC46,Cardiology Consultation Note,Jaime Colon,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-70349E,Transthoracic Echocardiogram Report,"ROBINSON, CARL",True,0,False,2.3,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-59F646,Transthoracic Echocardiogram Report,David Hernandez,True,0,True,2.2,False,False,No action,EF<50,
+DOC-096351,Transthoracic Echocardiogram Report,"Brown, Dean",True,0,False,30.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-25A300,Transthoracic Echocardiogram Report,Sylvia Hernandez,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-3A6B82,Transthoracic Echocardiogram Report,Kayla Khan,True,0,False,2.3,False,False,No action,Text: heart failure,
+DOC-BB1AAD,Transthoracic Echocardiogram Report,"CARTER, RANDALL",True,0,False,15.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-E56818,Transthoracic Echocardiogram Report,Amanda Gardner,True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-2EE0C9,Transthoracic Echocardiogram Report,"Smith, Keith",True,0,True,,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-3B8D6B,Transthoracic Echocardiogram Report,Jason Bonilla,True,0,False,3.4,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-5E104B,Exercise Stress Echocardiogram Report,"MITCHELL, MICHAEL",True,0,False,28.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-0F8BB6,Transthoracic Echocardiogram Report,"JORDAN, ELIZABETH",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-20305F,Transthoracic Echocardiogram Report,"Robertson, Kathryn",True,0,True,1.7,False,False,No action,EF<50,
+DOC-94137D,Transthoracic Echocardiogram Report,Tracy Bryant,True,0,False,35.0,False,False,Accepted,EF<50,
+DOC-3E57D3,Transthoracic Echocardiogram Report,"Lee, Peter",True,0,False,3.4,False,False,Accepted,EF<50,
+DOC-59DD76,Transthoracic Echocardiogram Report,"Murphy, Ricardo",True,0,False,1.8,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-20B665,Transthoracic Echocardiogram Report,Adam Jackson,True,0,True,25.0,True,False,No action,Multiple,
+DOC-7B145E,Transthoracic Echocardiogram Report,Glen Green,True,0,True,19.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-EF5B9A,Transthoracic Echocardiogram Report,Cassidy Adams,True,0,False,5.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-4C0C9C,Transthoracic Echocardiogram Report,Jesus Mendoza,True,0,False,25.0,True,False,No action,Multiple,
+DOC-C8E5E7,Transthoracic Echocardiogram Report,"REYES, SUSAN",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0807AA,Transthoracic Echocardiogram Report,"Reyes, Tommy",True,0,False,3.4,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-53B22A,Cardiology Consultation Note,"Campbell, Caleb",True,0,False,1.0,False,False,No action,Text: heart failure,
+DOC-191D0C,Transthoracic Echocardiogram Report,"GALLOWAY, MADISON",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-9B6720,Exercise Stress Echocardiogram Report,"CALLAHAN, MARK",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-9D99C5,Transthoracic Echocardiogram Report,"Prince, Todd",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-48ECFF,Transthoracic Echocardiogram Report,Emily Nguyen,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-688EAB,Home Health Intake Assessment,"Kelly, Laura",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-AEDDFC,Transthoracic Echocardiogram Report,"WILSON, JASMINE",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-991278,Cardiology Consultation Note,"DOUGLAS, NATHAN",False,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-6BCE16,Transthoracic Echocardiogram Report,"Gould, Chelsea",True,0,False,3.0,False,False,No action,Multiple,
+DOC-BB299F,Transthoracic Echocardiogram Report,"Adams, Craig",True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-7C7B7A,Transthoracic Echocardiogram Report,"Jimenez, Mitchell",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-E48A45,Transthoracic Echocardiogram Report,"THOMPSON, JONATHAN",True,0,False,46.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-2B65D5,Transthoracic Echocardiogram Report,"BREWER, MATTHEW",True,0,False,1.7,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-835E95,Transthoracic Echocardiogram Report,"Moran, Alison",True,0,False,4.0,True,False,No action,Text: heart failure,
+DOC-A9DD34,Transthoracic Echocardiogram Report,"Rogers, Christopher",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-ADAA55,Nephrology Consultation Note,Kyle Saunders,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-473BAB,Transthoracic Echocardiogram Report,Margaret Price,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-A23BEC,Transthoracic Echocardiogram Report,Patrick Johnson,True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-413436,Transthoracic Echocardiogram Report,"BERGER, PAIGE",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-5A30CC,Transthoracic Echocardiogram Report,"Wilson, James",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-772282,Transthoracic Echocardiogram Report,"BURKE, SHELBY",True,0,False,35.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-231340,Transthoracic Echocardiogram Report,Margaret Warner,True,0,False,4.1,True,False,No action,Text: heart failure,
+DOC-59BC4A,Transthoracic Echocardiogram Report,"Perez, Nicole",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6F0F18,Transthoracic Echocardiogram Report,"HILL, JACOB",True,0,False,2.2,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-A302E4,Transthoracic Echocardiogram Report,"RUIZ, KEVIN",True,0,False,4.4,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-FDF632,Transthoracic Echocardiogram Report,Kevin Patel,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-0E8B95,Transthoracic Echocardiogram Report,"LIN, BRENDA",True,0,False,1.8,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-80A622,Transthoracic Echocardiogram Report,"Rodriguez, Patrick",True,0,False,1.7,False,False,No action,Text: heart failure,
+DOC-A74549,Transthoracic Echocardiogram Report,Christopher Wright,False,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-BDC49E,Transthoracic Echocardiogram Report,Steve Miller,True,0,True,2.9,True,True,No action,Text: heart failure,
+DOC-1428A4,Transthoracic Echocardiogram Report,"Ray, Gabriel",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-23AC50,Transthoracic Echocardiogram Report,"Pittman, Stephen",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-C13DB5,Transthoracic Echocardiogram Report,Angel Barr,True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-E628EA,Transthoracic Echocardiogram Report,"GARCIA, CHRISTOPHER",True,0,False,60.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-44E263,Transthoracic Echocardiogram Report,"Scott, Erika",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-734707,Transthoracic Echocardiogram Report,"WHITE, DANA",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-C8A607,Transthoracic Echocardiogram Report,"JONES, MARIA",False,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-355AB8,Transthoracic Echocardiogram Report,"BROWN, MARY",True,0,True,4.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-CB9CF5,Transthoracic Echocardiogram Report,"SOSA, KENNETH",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-E7C5E1,Transthoracic Echocardiogram Report,"Garcia, Ashley",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-587A1F,Transthoracic Echocardiogram Report,"WEBB, DANIEL",True,0,False,35.0,False,False,No action,EF<50,
+DOC-F417DA,Transthoracic Echocardiogram Report,"Hodges, Rhonda",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-84DEC7,Transthoracic Echocardiogram Report,Edwin Olson,True,0,False,17.0,False,False,Accepted,Multiple,
+DOC-A86690,Transthoracic Echocardiogram Report,"Raymond, Emily",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-A846D2,Transthoracic Echocardiogram Report,"FAULKNER, DANNY",True,0,False,25.0,True,False,No action,Multiple,
+DOC-B33C45,Transthoracic Echocardiogram Report,"Riley, Brandon",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-B8136F,Transthoracic Echocardiogram Report,Patrick Thompson,True,0,False,1.7,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-869204,Transthoracic Echocardiogram Report,James Hill,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-D8341A,Transthoracic Echocardiogram Report,"LEWIS, MARK",True,0,False,62.0,True,False,No action,Multiple,
+DOC-322CD7,Transthoracic Echocardiogram Report,Ronald Robinson,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-37E9F1,Transthoracic Echocardiogram Report,Christine Matthews,True,0,True,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-D438E5,Transthoracic Echocardiogram Report,"ROBINSON, JAMIE",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-FFF8A6,Transthoracic Echocardiogram Report,"Velasquez, Cheryl",True,0,False,3.9,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-2791D8,Transthoracic Echocardiogram Report,"CRUZ, AMBER",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-653058,Transthoracic Echocardiogram Report,Brandon Jennings,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6AF3F2,Transthoracic Echocardiogram Report,Kaylee Villa,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-89000D,Transthoracic Echocardiogram Report,Oscar Booth,True,0,False,29.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-26F71D,Transthoracic Echocardiogram Report,James Cordova,False,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-5E376E,Transthoracic Echocardiogram Report,"Hayes, Austin",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-A96F80,Transthoracic Echocardiogram Report,Timothy Woodward,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-1AD59E,Transthoracic Echocardiogram Report,Jessica Galvan,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-23B5ED,Transthoracic Echocardiogram Report,"BARNES, SARAH",True,0,False,25.0,False,False,No action,Multiple,
+DOC-2BA86C,Transthoracic Echocardiogram Report,"Mathis, Timothy",True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-808A1B,Transthoracic Echocardiogram Report,Brandon Maynard,True,0,False,1.6,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-D1F817,Transthoracic Echocardiogram Report,Stephanie Duran,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0C4DA4,Transthoracic Echocardiogram Report,"Pace, Christina",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-2595FF,Transthoracic Echocardiogram Report,"PRICE, NICHOLAS",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-3FDB91,Transthoracic Echocardiogram Report,"CALDWELL, KATHERINE",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-39A11A,Transthoracic Echocardiogram Report,"MILLS, DEBORAH",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-3A9344,Transthoracic Echocardiogram Report,David Brown,True,0,False,17.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-85EB12,Transthoracic Echocardiogram Report,"Riley, Nathan",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-1C61A2,Transthoracic Echocardiogram Report,"THOMPSON, GRACE",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-947EBD,Nephrology Consultation Note,Jeffrey Walter,True,0,False,2.0,False,True,Rejected,Multiple,Insufficient information to decide
+DOC-B1A6BA,Insurance Medical History Questionnaire,"TAYLOR, SAMANTHA",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-1B1C01,Transthoracic Echocardiogram Report,"MOORE, KATHRYN",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-368AE2,Transthoracic Echocardiogram Report,"NEWTON, JORGE",True,0,False,40.0,False,False,No action,Multiple,
+DOC-81163D,Transthoracic Echocardiogram Report,Tim Stewart,True,0,False,30.0,False,False,No action,EF<50,
+DOC-8CA98E,Transthoracic Echocardiogram Report,Kaitlyn Burnett,True,0,False,60.0,False,False,No action,Multiple,
+DOC-DB8966,Transthoracic Echocardiogram Report,"Henry, Connor",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-2334B9,Transthoracic Echocardiogram Report,"BAKER, KRISTEN",True,0,False,3.2,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-5733A6,Transthoracic Echocardiogram Report,Nicholas Aguirre,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-FF1AD6,Transthoracic Echocardiogram Report,Todd Parker,True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0BD0C3,Transthoracic Echocardiogram Report,"Cole, Rachel",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-087D6C,Transthoracic Echocardiogram Report,Jill Wilson,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-68C418,Transthoracic Echocardiogram Report,Steven Moreno,True,0,True,30.0,False,False,Accepted,Multiple,
+DOC-C8426C,Transthoracic Echocardiogram Report,Mark Bradley,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6909CC,Transthoracic Echocardiogram Report,"KING, JEFFREY",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-CBCDCB,Transthoracic Echocardiogram Report,Terry Bowen,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-D87CE4,Transthoracic Echocardiogram Report,"Spencer, Gavin",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F7629C,Transthoracic Echocardiogram Report,Timothy Bell,True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-A8EBA2,Transthoracic Echocardiogram Report,Michael Morris,True,0,False,2.0,True,False,Accepted,Text: heart failure,
+DOC-542698,Transthoracic Echocardiogram Report,"Robinson, Derek",True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-7526A4,Transthoracic Echocardiogram Report,"Love, Brooke",True,0,False,16.0,True,False,Accepted,Text: heart failure,
+DOC-DC3F3E,Transthoracic Echocardiogram Report,"GRANT, MIRANDA",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-A525E0,Transthoracic Echocardiogram Report,Caleb Mcdonald,True,0,False,3.2,False,False,Accepted,EF<50,
+DOC-359830,Transthoracic Echocardiogram Report,"White, Jennifer",True,0,False,,True,False,No action,Text: heart failure,
+DOC-4B2540,Transthoracic Echocardiogram Report,Julie Mason,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-B60129,Transthoracic Echocardiogram Report,"RICHARDSON, JESSICA",True,0,False,18.0,False,False,Accepted,Multiple,
+DOC-5458E4,Transthoracic Echocardiogram Report,"Floyd, Joseph",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-59BCBB,Transthoracic Echocardiogram Report,"Collier, Anne",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-822DC0,Transthoracic Echocardiogram Report,"VARGAS, PAUL",True,0,False,61.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-C23EC0,Transthoracic Echocardiogram Report,"Marshall, Madeline",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-BD9778,Transthoracic Echocardiogram Report,"Wilkinson, Keith",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-CD4387,Transthoracic Echocardiogram Report,"Callahan, Melissa",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-CDF9FD,Transthoracic Echocardiogram Report,Sabrina Schmitt,True,0,True,30.0,False,False,Accepted,EF<50,
+DOC-D3D216,Transthoracic Echocardiogram Report,"Hansen, Adam",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-EE49CA,Transthoracic Echocardiogram Report,"WILLIAMS, CLINTON",True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-55CBBC,Transthoracic Echocardiogram Report,Donna Davis,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-68908F,Transthoracic Echocardiogram Report,"STEPHENS, CAROL",True,0,True,,False,False,No action,EF<50,
+DOC-EB50BB,Transthoracic Echocardiogram Report,Jacob Santiago,True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-689480,Transthoracic Echocardiogram Report,"Davis, Jeffrey",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-49E35E,Transthoracic Echocardiogram Report,"GREER, JENNIFER",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-4A8E11,Nephrology Consultation Note,"Monroe, Cristian",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-75E046,Transthoracic Echocardiogram Report,"Velasquez, Mary",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-ABC646,Transthoracic Echocardiogram Report,Amy Wang,True,0,False,,True,False,No action,Text: heart failure,
+DOC-512949,Transthoracic Echocardiogram Report,Leslie Gates,True,0,False,4.3,True,False,No action,Text: heart failure,
+DOC-D964FD,Transthoracic Echocardiogram Report,"CALDWELL, JONATHAN",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-1BA1BD,Transthoracic Echocardiogram Report,"Bowen, Scott",True,0,False,60.0,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-639B2D,Transthoracic Echocardiogram Report,"Barnes, Christopher",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-AC421B,Transthoracic Echocardiogram Report,"Davis, Alan",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-CF9880,Nephrology Consultation Note,"COLLINS, WESLEY",True,0,False,2.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-254C21,Transthoracic Echocardiogram Report,"PITTMAN, ANDREW",True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-34FECA,Nephrology Consultation Note,Carolyn Jordan,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-69D545,Insurance Medical History Questionnaire,"MARTINEZ, REGINA",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-0F3A23,Transthoracic Echocardiogram Report,Patrick Wright,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-4E5F11,Transthoracic Echocardiogram Report,"HOLMES, CAITLIN",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-AC4A9F,Transthoracic Echocardiogram Report,"DUNCAN, HEATHER",True,0,False,3.2,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-E61F2D,Transthoracic Echocardiogram Report,"MOORE, ANDREW",True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-EBC26D,Transthoracic Echocardiogram Report,"SANDERS, ALEXA",True,0,False,62.0,False,False,No action,Multiple,
+DOC-2439D8,Transthoracic Echocardiogram Report,Craig Walker,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-7D13CF,Transthoracic Echocardiogram Report,"DAVIS, STEFANIE",True,0,False,58.0,True,False,No action,Text: heart failure,
+DOC-828D34,Transthoracic Echocardiogram Report,"WASHINGTON, DEBBIE",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-959F1B,Transthoracic Echocardiogram Report,"Moore, Brandon",True,0,False,3.9,False,False,No action,EF<50,
+DOC-B8ED00,Transthoracic Echocardiogram Report,"MILES, KATHERINE",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-E8CB76,Cardiology Consultation Note,"GRAVES, RICARDO",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-00670A,Transthoracic Echocardiogram Report,"Bradley, Jennifer",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-38E997,Cardiology Consultation Note,"Martinez, Tanya",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-B0DE6F,Transthoracic Echocardiogram Report,"Schmidt, Carrie",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-B15545,Transthoracic Echocardiogram Report,"CRAIG, KEVIN",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-2499A6,Transthoracic Echocardiogram Report,Jason Ruiz,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-AFE625,Transthoracic Echocardiogram Report,"SMITH, CHRISTINA",True,0,True,,False,False,No action,EF<50,
+DOC-47CC2B,Nephrology Consultation Note,"DIAZ, MARCUS",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-5800CB,Transthoracic Echocardiogram Report,"PARKER, ANTHONY",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-D9068F,Transthoracic Echocardiogram Report,Jonathan Patterson,True,0,False,1.8,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-2AF3D8,Transthoracic Echocardiogram Report,"Ortega, Brandon",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-BCAF90,Transthoracic Echocardiogram Report,"Baker, David",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-608685,Transthoracic Echocardiogram Report,"Lee, Kristy",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-9F1276,Transthoracic Echocardiogram Report,Christopher Rodriguez,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-B550F1,Transthoracic Echocardiogram Report,"BEAN, CHRISTINE",True,0,False,40.0,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-129828,Transthoracic Echocardiogram Report,"OWENS, IAN",True,0,False,30.0,False,False,No action,EF<50,
+DOC-344DD5,Transthoracic Echocardiogram Report,"Williams, Amanda",True,0,False,62.0,True,False,No action,Multiple,
+DOC-84CDAF,Transthoracic Echocardiogram Report,Laura Johnson,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-5182D0,Transthoracic Echocardiogram Report,"Peterson, Richard",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-7C14A2,Transthoracic Echocardiogram Report,"MOSS, JESSICA",True,0,False,50.0,False,False,No action,Multiple,
+DOC-C7E7F2,Transthoracic Echocardiogram Report,"Chase, Derek",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-46E380,Transthoracic Echocardiogram Report,Anthony Marshall,True,0,False,3.3,True,False,No action,Multiple,
+DOC-2B4BE0,Transthoracic Echocardiogram Report,Kelly Collins,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-373E62,Transthoracic Echocardiogram Report,"Conner, Joyce",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-F3BAED,Transthoracic Echocardiogram Report,"Arnold, Alexandra",True,0,False,3.0,False,False,No action,EF<50,
+DOC-0CDD02,Transthoracic Echocardiogram Report,"GARCIA, KAITLYN",True,0,False,3.9,True,False,No action,Text: heart failure,
+DOC-1ECB97,Insurance Medical History Questionnaire,"LUTZ, PATRICK",True,0,False,2022.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-F560AF,Transthoracic Echocardiogram Report,"Kaufman, Howard",True,0,False,4.0,True,False,No action,Text: heart failure,
+DOC-F6AB58,Transthoracic Echocardiogram Report,"HANCOCK, KATHLEEN",True,0,False,3.0,True,False,No action,Multiple,
+DOC-123803,Transthoracic Echocardiogram Report,"Lozano, Meghan",True,0,False,34.0,False,False,Accepted,EF<50,
+DOC-1FC0FA,Transthoracic Echocardiogram Report,Kaitlin Jackson,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-4BA502,Transthoracic Echocardiogram Report,"WATKINS, AMANDA",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-AAF35E,Transthoracic Echocardiogram Report,Kyle Willis,True,0,False,62.0,True,False,No action,Multiple,
+DOC-D5856D,Transthoracic Echocardiogram Report,"Heath, Gerald",True,0,False,28.0,False,False,No action,Multiple,
+DOC-6606D4,Transthoracic Echocardiogram Report,"Simpson, Sherry",True,0,False,1.6,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-B725AF,Transthoracic Echocardiogram Report,"ORTEGA, DUSTIN",True,0,False,25.0,False,False,Accepted,EF<50,
+DOC-8C0B96,Transthoracic Echocardiogram Report,Scott Martinez,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-9F3B53,Transthoracic Echocardiogram Report,"MCMILLAN, GREGORY",True,0,False,1.9,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-B14885,Transthoracic Echocardiogram Report,"Bauer, Terry",True,0,False,25.0,False,False,Accepted,Multiple,
+DOC-9F904A,Transthoracic Echocardiogram Report,"RAMOS, COLLEEN",True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-D98644,Transthoracic Echocardiogram Report,"BROWN, GARY",True,0,False,4.3,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-9C4468,Transthoracic Echocardiogram Report,"Mullen, Jordan",True,0,False,17.0,False,False,Accepted,Multiple,
+DOC-E740B7,Transthoracic Echocardiogram Report,"Garcia, Gina",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-FB48A9,Transthoracic Echocardiogram Report,Timothy Jackson,True,0,False,4.2,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-0F4C8C,Transthoracic Echocardiogram Report,"Robinson, Ashley",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4C9074,Transthoracic Echocardiogram Report,"TORRES, STEVEN",True,0,False,44.0,True,True,Accepted,Text: heart failure,
+DOC-4CEDD5,Transthoracic Echocardiogram Report,"Brown, Rebekah",True,0,False,40.0,True,True,Rejected,Multiple,Incorrect diagnosis
+DOC-C40078,Transthoracic Echocardiogram Report,"WILLIAMS, DEBORAH",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-299AFA,Transthoracic Echocardiogram Report,Michelle Graham,True,0,True,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-A44980,Transthoracic Echocardiogram Report,"Wilson, Derek",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-002FCC,Transthoracic Echocardiogram Report,Elizabeth Hanna,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-8C8D09,Transthoracic Echocardiogram Report,"WILLIAMSON, KAYLA",True,0,True,30.0,False,False,Accepted,Multiple,
+DOC-3881AE,Transthoracic Echocardiogram Report,"THOMPSON, CARLOS",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-84EB5C,Transthoracic Echocardiogram Report,"TORRES, DAVID",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-308422,Transthoracic Echocardiogram Report,"MOON, GLORIA",True,0,False,16.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-6ADF77,Transthoracic Echocardiogram Report,"Robinson, Melissa",True,0,False,33.0,False,False,Accepted,EF<50,
+DOC-AFE19B,Transthoracic Echocardiogram Report,"Rose, Rachel",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-6118B0,Cardiology Consultation Note,Denise Hayes,True,0,False,3.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-733F41,Transthoracic Echocardiogram Report,Alejandra Colon,True,0,False,26.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-8A16D7,Transthoracic Echocardiogram Report,Sandy Ferguson,True,0,False,4.2,True,False,No action,Text: heart failure,
+DOC-CEE320,Transthoracic Echocardiogram Report,"Marshall, Andrew",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-4BC0B4,Home Health Intake Assessment,"Lucas, Diana",True,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-FB40FA,Transthoracic Echocardiogram Report,John Wilson,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-977363,Transthoracic Echocardiogram Report,Aaron Patton,True,0,False,1.8,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-E62F2F,Transthoracic Echocardiogram Report,Carol Stevenson,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-65D647,Transthoracic Echocardiogram Report,"Nguyen, Bryan",True,0,False,45.0,False,False,No action,EF<50,
+DOC-A3ADC6,Nephrology Consultation Note,Jason Wood,True,0,False,40.0,False,False,No action,Multiple,
+DOC-AE2C85,Transthoracic Echocardiogram Report,"SWEENEY, CHRISTINA",True,0,False,1.8,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-5C96BD,Transthoracic Echocardiogram Report,Robert Carroll,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-9F2C96,Transthoracic Echocardiogram Report,Jonathan Williams,True,0,False,3.4,False,False,No action,Multiple,
+DOC-E6D94B,Transthoracic Echocardiogram Report,"Khan, Terry",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-0BFB9B,Transthoracic Echocardiogram Report,"Hardy, Samantha",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-549198,Transthoracic Echocardiogram Report,"Melton, Clifford",True,0,False,30.0,False,False,No action,EF<50,
+DOC-D69BEE,Transthoracic Echocardiogram Report,Luke Williams,True,0,True,25.0,False,False,Accepted,Multiple,
+DOC-414DDE,Transthoracic Echocardiogram Report,"Wilson, Ricky",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-B25722,Exercise Stress Echocardiogram Report,Jamie Church,True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-02717E,Transthoracic Echocardiogram Report,Margaret Bonilla,True,0,False,25.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-12E4BE,Transthoracic Echocardiogram Report,"DEAN, JEFF",True,0,False,30.0,False,False,No action,EF<50,
+DOC-447B5E,Transthoracic Echocardiogram Report,Anthony Weaver,True,0,False,60.0,False,True,Rejected,Text: heart failure,More specific diagnosis available
+DOC-EF9B80,Transthoracic Echocardiogram Report,Angela Leon,True,0,False,3.2,False,False,No action,EF<50,
+DOC-0E0FF5,Transthoracic Echocardiogram Report,"Lopez, William",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1BDF15,Transthoracic Echocardiogram Report,"Williams, Michael",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6C7182,Transthoracic Echocardiogram Report,"JACKSON, JAMES",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-6D5AEA,Transthoracic Echocardiogram Report,"Charles, Mary",False,0,False,3.1,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-85DF8C,Transthoracic Echocardiogram Report,"Mcconnell, Brandon",True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-95FCAE,Transthoracic Echocardiogram Report,Vanessa Bowman,True,0,False,1.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2548EA,Transthoracic Echocardiogram Report,"Garza, Kevin",True,0,False,24.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-6740AF,Transthoracic Echocardiogram Report,"White, James",True,0,False,28.0,False,False,No action,EF<50,
+DOC-DA5E56,Transthoracic Echocardiogram Report,Jennifer Wolf,True,0,False,2.9,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-24CC6C,Transthoracic Echocardiogram Report,"Richards, Jesus",False,0,True,30.0,False,False,No action,Multiple,
+DOC-6AA681,Transthoracic Echocardiogram Report,"BROWN, VANESSA",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-BFA727,Transthoracic Echocardiogram Report,Kaitlin Garcia,True,0,False,55.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-EE41B3,Transthoracic Echocardiogram Report,"Moore, Donald",True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-31F2E2,Transthoracic Echocardiogram Report,"Fleming, Jesse",True,0,False,2.0,False,False,No action,Text: heart failure,
+DOC-A68B73,Transthoracic Echocardiogram Report,"RAY, HEATHER",True,0,True,3.3,False,False,No action,EF<50,
+DOC-B466AD,Transthoracic Echocardiogram Report,"Walls, Brad",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-D52F82,Transthoracic Echocardiogram Report,"Casey, Erin",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-EF3EA2,Transthoracic Echocardiogram Report,James Taylor,True,0,False,3.0,False,False,Accepted,EF<50,
+DOC-589EB0,Transthoracic Echocardiogram Report,Victor Cisneros,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-DD10D3,Transthoracic Echocardiogram Report,Danielle Robles,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-E34E95,Cardiology Consultation Note,"Jimenez, Darren",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-633725,Home Health Intake Assessment,"JOHNSON, LANCE",True,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-85835D,Transthoracic Echocardiogram Report,"Noble, Veronica",True,0,False,1.6,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-919406,Nephrology Consultation Note,"Ellis, Randall",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-A94BDA,Transthoracic Echocardiogram Report,"JENNINGS, BARBARA",True,0,False,1.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-1FA88D,Transthoracic Echocardiogram Report,"Case, Michelle",True,0,False,62.0,False,False,No action,Multiple,
+DOC-11A2C8,Transthoracic Echocardiogram Report,"LONG, DONALD",True,0,True,25.0,False,False,Accepted,Multiple,
+DOC-03E31A,Transthoracic Echocardiogram Report,"LIU, TYLER",True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-167EB1,Transthoracic Echocardiogram Report,Katelyn Villanueva,True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-208D00,Transthoracic Echocardiogram Report,"Espinoza, Blake",True,0,False,29.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-5FDFAA,Transthoracic Echocardiogram Report,Randy Thomas,True,0,False,2.2,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-50F77C,Transthoracic Echocardiogram Report,"KELLEY, RUSSELL",True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-DF1D1D,Transthoracic Echocardiogram Report,"MEYERS, MONICA",True,0,False,27.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-F13CCF,Transthoracic Echocardiogram Report,"JONES, MICHELLE",True,0,False,45.0,False,False,No action,EF<50,
+DOC-3CE71D,Transthoracic Echocardiogram Report,Michael Huber,True,0,False,40.0,True,True,Rejected,Multiple,Incorrect diagnosis
+DOC-A106CC,Transthoracic Echocardiogram Report,Holly Carter,True,0,False,26.0,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-CC70CF,Transthoracic Echocardiogram Report,"Clarke, Thomas",True,0,False,40.0,True,False,Rejected,Multiple,Incorrect diagnosis
+DOC-0AA8BB,Transthoracic Echocardiogram Report,"Thornton, Jeremy",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-F54DA4,Transthoracic Echocardiogram Report,"Hanson, Taylor",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0082EC,Transthoracic Echocardiogram Report,"MURPHY, ROBIN",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-5180C3,Transthoracic Echocardiogram Report,"Brooks, Crystal",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-DA1EFE,Transthoracic Echocardiogram Report,"JOHNSON, NATHANIEL",True,0,False,45.0,False,False,No action,EF<50,
+DOC-047FCE,Transthoracic Echocardiogram Report,"WALKER, MARTHA",True,0,False,1.6,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1E0152,Pre-operative Cardiac Risk Assessment,"TAYLOR, TONY",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-66BFFC,Transthoracic Echocardiogram Report,"Khan, Roger",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-709E49,Transthoracic Echocardiogram Report,"Richards, Brian",True,0,False,3.3,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-ACBEE5,Nephrology Consultation Note,Steven Flores,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-4E8553,Transthoracic Echocardiogram Report,"HATFIELD, CARL",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-C890B3,Transthoracic Echocardiogram Report,Scott Garcia,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-A63D80,Transthoracic Echocardiogram Report,Chloe Rivera,True,0,False,4.3,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-23D8DD,Transthoracic Echocardiogram Report,"Johnson, Joseph",True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-814DF3,Transthoracic Echocardiogram Report,Brandy Brooks,True,0,False,30.0,False,False,No action,EF<50,
+DOC-A9F28C,Transthoracic Echocardiogram Report,Lindsay Harmon,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-98C3D9,Transthoracic Echocardiogram Report,"SMITH, TONY",False,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-D02953,Transthoracic Echocardiogram Report,"Hicks, Christopher",True,0,False,30.0,False,False,No action,EF<50,
+DOC-FFAC50,Transthoracic Echocardiogram Report,Shannon Jordan,True,0,True,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-A655CA,Transthoracic Echocardiogram Report,"HARRIS, JODI",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-576CFE,Transthoracic Echocardiogram Report,"WILLIAMS, KRISTOPHER",True,0,False,3.7,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-8C13E5,Transthoracic Echocardiogram Report,"FIGUEROA, ANTHONY",True,0,False,30.0,False,False,No action,EF<50,
+DOC-9A6042,Transthoracic Echocardiogram Report,Laura Ryan,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-25F3C6,Insurance Medical History Questionnaire,"PATRICK, LINDA",True,0,False,60.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-836B97,Transthoracic Echocardiogram Report,"Mcbride, Melanie",True,0,False,14.0,True,True,Accepted,Text: heart failure,
+DOC-BF4A89,Transthoracic Echocardiogram Report,"Brown, Kelly",True,0,False,3.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-DE9FE1,Transthoracic Echocardiogram Report,"Johnson, Ryan",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-15394C,Transthoracic Echocardiogram Report,Ian Johnson,True,0,False,3.3,False,False,No action,EF<50,
+DOC-8CA85E,Transthoracic Echocardiogram Report,Christian Leonard,False,0,False,58.0,True,True,Accepted,Text: heart failure,
+DOC-B882F7,Transthoracic Echocardiogram Report,Cynthia Anderson,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-BE3EDB,Transthoracic Echocardiogram Report,"Thompson, Rebecca",True,0,False,21.0,False,False,Accepted,EF<50,
+DOC-576CD0,Transthoracic Echocardiogram Report,Sharon Allison,True,0,True,58.0,True,False,No action,Text: heart failure,
+DOC-BE2F94,Transthoracic Echocardiogram Report,"Grant, Gina",True,0,True,33.0,False,False,Accepted,EF<50,
+DOC-479DBC,Transthoracic Echocardiogram Report,"Henson, Connie",True,0,False,30.0,False,False,No action,Multiple,
+DOC-3EB07F,Transthoracic Echocardiogram Report,"Robertson, Richard",True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-5E298D,Transthoracic Echocardiogram Report,"BUTLER, WENDY",True,0,False,40.0,False,False,No action,Multiple,
+DOC-A1A143,Transthoracic Echocardiogram Report,Dorothy Thompson,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-0ECD6A,Transthoracic Echocardiogram Report,"Barber, Andre",True,0,False,3.4,False,False,No action,EF<50,
+DOC-415300,Nephrology Consultation Note,"Williams, Tricia",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-1BE205,Transthoracic Echocardiogram Report,Richard Gomez,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-1D33A4,Transthoracic Echocardiogram Report,"Lopez, Mike",True,0,False,60.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-6D09EB,Transthoracic Echocardiogram Report,"JACKSON, TRACI",True,0,False,2.9,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-C2B90E,Transthoracic Echocardiogram Report,"Hampton, Joshua",True,0,False,2.3,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-708766,Transthoracic Echocardiogram Report,"Sullivan, Mary",True,0,False,60.0,True,True,Rejected,Text: heart failure,More specific diagnosis available
+DOC-D9EA39,Transthoracic Echocardiogram Report,"TAYLOR, MEGAN",True,0,True,15.0,True,False,Accepted,Text: heart failure,
+DOC-85CD11,Transthoracic Echocardiogram Report,Wayne Moore,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-D7D0A5,Transthoracic Echocardiogram Report,Andre Carr,True,0,False,2.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-DF14C6,Exercise Stress Echocardiogram Report,"Willis, Ashley",True,0,False,3.1,False,False,No action,Text: heart failure,
+DOC-56BE38,Transthoracic Echocardiogram Report,Michael Richards,True,0,False,55.0,False,False,No action,Text: heart failure,
+DOC-8AB421,Exercise Stress Echocardiogram Report,Penny Skinner,True,0,False,30.0,False,False,No action,Text: heart failure,
+DOC-D81531,Transthoracic Echocardiogram Report,Jeffery Carter,True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-F95C3E,Transthoracic Echocardiogram Report,Michael White,True,0,True,,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-47C653,Cardiology Consultation Note,"OWENS, MICHAEL",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4E77E7,Nephrology Consultation Note,Chelsea Cherry,True,0,False,40.0,False,False,No action,Multiple,
+DOC-E1F103,Transthoracic Echocardiogram Report,"MAYNARD, LAURA",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2BE1E2,Transthoracic Echocardiogram Report,"COOPER, JILLIAN",True,0,False,1.8,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-8F9764,Transthoracic Echocardiogram Report,"MILLER, NOAH",True,0,False,45.0,False,False,No action,EF<50,
+DOC-06723D,Transthoracic Echocardiogram Report,"BREWER, MONIQUE",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-23C911,Transthoracic Echocardiogram Report,"Trujillo, Mary",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-D3D0A7,Transthoracic Echocardiogram Report,"CHAVEZ, MATTHEW",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-980108,Transthoracic Echocardiogram Report,"STEIN, WILLIAM",True,0,False,3.3,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-EBC0F5,Transthoracic Echocardiogram Report,Courtney Soto,True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-0EA130,Transthoracic Echocardiogram Report,"Cooper, Kelly",True,0,False,29.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-8E7224,Nephrology Consultation Note,"GREEN, OMAR",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-7E2851,Transthoracic Echocardiogram Report,Joshua Rodriguez,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-71DE7C,Transthoracic Echocardiogram Report,"Phillips, Jeremy",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-FAC924,Transthoracic Echocardiogram Report,"Dalton, Emily",True,0,False,2.3,False,False,No action,Text: heart failure,
+DOC-657FD6,Transthoracic Echocardiogram Report,Barbara Richardson,True,0,False,61.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-24C840,Transthoracic Echocardiogram Report,Tiffany Mitchell,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-EC3B55,Transthoracic Echocardiogram Report,"COMBS, TINA",True,0,False,30.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-17B483,Transthoracic Echocardiogram Report,"Mcknight, Matthew",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-847640,Transthoracic Echocardiogram Report,"Brown, Joshua",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-88BD02,Transthoracic Echocardiogram Report,"SPENCER, KYLE",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C651BB,Transthoracic Echocardiogram Report,"TUCKER, AMY",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-B936FF,Transthoracic Echocardiogram Report,Benjamin Salazar,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-36E294,Transthoracic Echocardiogram Report,Nicole Willis,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-758B7A,Transthoracic Echocardiogram Report,Christopher Reed,True,0,False,33.0,False,False,Accepted,Multiple,
+DOC-EF92D1,Transthoracic Echocardiogram Report,"DAVIS, JASMINE",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2816ED,Transthoracic Echocardiogram Report,"Hobbs, Yolanda",True,0,True,19.0,False,False,Accepted,Multiple,
+DOC-37B32D,Home Health Intake Assessment,Noah Dickerson,True,0,True,2026.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-75ED4A,Transthoracic Echocardiogram Report,"Frazier, Desiree",True,0,False,3.2,False,False,No action,Multiple,
+DOC-1F310D,Transthoracic Echocardiogram Report,Adam Harrell,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-869BBB,Transthoracic Echocardiogram Report,"HUNTER, MARIA",True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-D53250,Transthoracic Echocardiogram Report,Jessica Rodriguez,True,0,False,60.0,True,False,Accepted,Text: heart failure,
+DOC-E90217,Transthoracic Echocardiogram Report,Jose Baird,True,0,False,18.0,False,False,No action,Multiple,
+DOC-91F3EA,Transthoracic Echocardiogram Report,"HERNANDEZ, MICHAEL",True,0,False,3.0,True,False,No action,Text: heart failure,
+DOC-CCAE7E,Transthoracic Echocardiogram Report,"VARGAS, CHRISTOPHER",True,0,False,1.8,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-D535E0,Transthoracic Echocardiogram Report,Gabriel Martinez,True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-F4DCE7,Transthoracic Echocardiogram Report,Robert Davis,True,0,False,42.0,True,True,No action,Text: heart failure,
+DOC-660180,Transthoracic Echocardiogram Report,"WHITAKER, JULIAN",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-EE695E,Transthoracic Echocardiogram Report,"Lopez, Jessica",True,0,False,3.7,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-4E398A,Transthoracic Echocardiogram Report,"Martinez, Bryan",True,0,False,4.0,True,False,No action,Text: heart failure,
+DOC-887F08,Transthoracic Echocardiogram Report,"ALVAREZ, VICTORIA",False,0,False,1.6,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-5DF73C,Transthoracic Echocardiogram Report,"MILLER, ANNA",True,0,False,3.2,False,True,No action,Multiple,
+DOC-6878A1,Nephrology Consultation Note,Thomas Navarro,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-6A858A,Transthoracic Echocardiogram Report,"BROWN, TANYA",True,0,False,4.1,True,False,No action,Text: heart failure,
+DOC-6B5B77,Transthoracic Echocardiogram Report,"HERRERA, JUAN",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-73B3D9,Transthoracic Echocardiogram Report,"Lopez, Melissa",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-EC3D5F,Transthoracic Echocardiogram Report,"WELLS, JOSHUA",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-43559C,Exercise Stress Echocardiogram Report,"Garcia, David",True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-4A9797,Transthoracic Echocardiogram Report,Jason Richardson,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-1F003E,Transthoracic Echocardiogram Report,Robert Fowler,True,0,False,30.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-789150,Transthoracic Echocardiogram Report,"Martinez, Debbie",True,0,False,3.0,False,False,No action,Multiple,
+DOC-8CD489,Transthoracic Echocardiogram Report,"THOMPSON, DALE",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-963698,Transthoracic Echocardiogram Report,Heather Hodges,True,0,False,2.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-241BB0,Transthoracic Echocardiogram Report,Richard Stewart,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-9E52E2,Transthoracic Echocardiogram Report,"CARR, JULIE",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-2552CC,Transthoracic Echocardiogram Report,Ashley Owens,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-59909C,Transthoracic Echocardiogram Report,Jeremy Gray,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-9ECBC5,Transthoracic Echocardiogram Report,"Ellis, Mark",True,0,False,4.2,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-E3050A,Transthoracic Echocardiogram Report,"Sparks, Darryl",True,0,False,40.0,True,True,No action,Multiple,
+DOC-182B01,Transthoracic Echocardiogram Report,"Williams, Jasmine",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-3F72FD,Transthoracic Echocardiogram Report,Joshua Marshall,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-612702,Transthoracic Echocardiogram Report,"Shaw, Barbara",True,0,False,1.7,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-F77491,Nephrology Consultation Note,"Blair, Jordan",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-374213,Home Health Intake Assessment,"Gill, Kathleen",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-D1B5EA,Transthoracic Echocardiogram Report,"JACKSON, LEAH",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-3D2C54,Transthoracic Echocardiogram Report,Kimberly Wilkerson,True,0,False,4.1,True,False,No action,Text: heart failure,
+DOC-BD7746,Transthoracic Echocardiogram Report,Melissa Benson,True,0,False,2.0,False,False,No action,Multiple,
+DOC-474326,Transthoracic Echocardiogram Report,Dennis Powers,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-53A8CA,Transthoracic Echocardiogram Report,"Bryan, Rachel",True,0,False,3.0,True,False,Accepted,Text: heart failure,
+DOC-73E1A7,Transthoracic Echocardiogram Report,"Brooks, Leroy",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-4D9BAF,Transthoracic Echocardiogram Report,"Hill, Cristian",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-58E305,Transthoracic Echocardiogram Report,Johnathan Jennings,True,0,False,3.3,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-C5E57A,Transthoracic Echocardiogram Report,"Luna, Randy",True,0,False,28.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-6596F6,Transthoracic Echocardiogram Report,Michael Fleming,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-8468AD,Transthoracic Echocardiogram Report,"CLARK, GARY",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-85DA5E,Transthoracic Echocardiogram Report,"Williams, Christine",True,0,False,3.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-735ABD,Transthoracic Echocardiogram Report,"GARCIA, STEPHEN",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-BB9193,Transthoracic Echocardiogram Report,Elijah Fuller,True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-67D5A2,Transthoracic Echocardiogram Report,"Johnson, Sheila",True,0,False,,True,False,No action,Text: heart failure,
+DOC-AA7B4D,Transthoracic Echocardiogram Report,"COLE, SHANNON",True,0,False,30.0,False,False,No action,EF<50,
+DOC-4A968C,Transthoracic Echocardiogram Report,"BURNS, ANDREW",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-81D360,Transthoracic Echocardiogram Report,"Arellano, Judy",False,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-E430C2,Transthoracic Echocardiogram Report,"Padilla, George",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-156DCC,Transthoracic Echocardiogram Report,Erica Randall,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-898F4A,Transthoracic Echocardiogram Report,"BARNES, RAYMOND",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-9E47BF,Transthoracic Echocardiogram Report,"Mata, Edwin",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-C7534C,Transthoracic Echocardiogram Report,"KENT, BARBARA",True,0,False,3.0,False,False,No action,EF<50,
+DOC-D220C7,Transthoracic Echocardiogram Report,Jeremy Tyler,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-460544,Transthoracic Echocardiogram Report,"Clark, Ashley",False,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-4411D7,Transthoracic Echocardiogram Report,John Hayes,True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-622C01,Transthoracic Echocardiogram Report,Daniel Phillips,True,0,False,2.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-3649AA,Transthoracic Echocardiogram Report,"CRUZ, JACOB",True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-73762C,Transthoracic Echocardiogram Report,"Clark, Craig",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-78F1B2,Transthoracic Echocardiogram Report,"Hicks, Rose",True,0,False,3.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-B34750,Transthoracic Echocardiogram Report,"Parsons, Karen",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-E9C4F0,Transthoracic Echocardiogram Report,Brett Odonnell,True,0,False,46.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-34473D,Transthoracic Echocardiogram Report,Michael Wheeler,True,0,False,27.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-75A515,Transthoracic Echocardiogram Report,"JOHNSTON, AMY",True,0,False,3.3,False,False,No action,EF<50,
+DOC-EC2AB3,Transthoracic Echocardiogram Report,Brandon Brown,True,0,False,4.0,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-1FED27,Nephrology Consultation Note,"Booker, Tom",True,0,False,40.0,False,False,No action,Multiple,
+DOC-6F3E9C,Transthoracic Echocardiogram Report,"Bennett, Amber",True,0,False,30.0,True,False,No action,Multiple,
+DOC-848BC4,Transthoracic Echocardiogram Report,"Jones, Sherri",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-B12C8A,Transthoracic Echocardiogram Report,Dustin Norman,True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-E2BB53,Transthoracic Echocardiogram Report,"Holt, Melissa",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-285C4A,Transthoracic Echocardiogram Report,Gary Lopez,True,0,False,1.8,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-3814CB,Transthoracic Echocardiogram Report,Karen Brown,True,0,False,1.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-EC64C2,Transthoracic Echocardiogram Report,"Warren, Michelle",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-F42339,Transthoracic Echocardiogram Report,"ACOSTA, TIFFANY",True,0,False,3.2,False,False,No action,EF<50,
+DOC-380E42,Transthoracic Echocardiogram Report,Jennifer Gonzalez,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-5057E5,Transthoracic Echocardiogram Report,"MARTIN, CHAD",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-D1C4EF,Transthoracic Echocardiogram Report,"FLEMING, KATHRYN",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-134FF9,Transthoracic Echocardiogram Report,"Li, Carrie",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-16FB49,Transthoracic Echocardiogram Report,"MOORE, COLLEEN",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4E5ACF,Transthoracic Echocardiogram Report,Ricardo Dickson,True,0,False,3.3,False,False,No action,EF<50,
+DOC-7C34FC,Nephrology Consultation Note,"Compton, Kim",True,0,False,2.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-7CAE71,Transthoracic Echocardiogram Report,"Chase, Jay",True,0,False,1.6,True,False,No action,Text: heart failure,
+DOC-179B7D,Transthoracic Echocardiogram Report,"Black, Christopher",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-705BE1,Transthoracic Echocardiogram Report,"Bailey, Michael",True,0,False,2.3,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-DB55EA,Transthoracic Echocardiogram Report,"Castro, Kimberly",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2F0C28,Transthoracic Echocardiogram Report,Leslie Lewis,True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-399098,Transthoracic Echocardiogram Report,Barbara Peterson,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-7C5774,Transthoracic Echocardiogram Report,"Cruz, Emma",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-C5BA90,Transthoracic Echocardiogram Report,"WILLIAMS, JULIE",True,0,False,3.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-64D1F5,Transthoracic Echocardiogram Report,"Montgomery, Kevin",True,0,False,25.0,False,False,No action,Multiple,
+DOC-EAA4CE,Transthoracic Echocardiogram Report,"Moore, Shawn",True,0,True,33.0,False,False,No action,EF<50,
+DOC-F72834,Transthoracic Echocardiogram Report,Terry Boone,True,0,False,58.0,True,True,No action,Text: heart failure,
+DOC-011045,Transthoracic Echocardiogram Report,Paige Adams,True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-25D07C,Transthoracic Echocardiogram Report,Holly Black,True,0,False,61.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-4EC091,Transthoracic Echocardiogram Report,"Mercer, Jordan",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-08AEE2,Transthoracic Echocardiogram Report,Alison Payne,True,0,False,40.0,True,False,No action,Multiple,
+DOC-89A900,Transthoracic Echocardiogram Report,"Johnson, Denise",True,0,True,30.0,False,False,Accepted,EF<50,
+DOC-0B2A5F,Transthoracic Echocardiogram Report,"MCGUIRE, NICHOLAS",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-18832E,Transthoracic Echocardiogram Report,Tony Gomez,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4839D7,Transthoracic Echocardiogram Report,"Burns, James",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-5CB95F,Cardiology Consultation Note,Jesse Andrews,True,0,False,1.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-FDCB50,Transthoracic Echocardiogram Report,"MOSS, HEATHER",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-8B17DA,Transthoracic Echocardiogram Report,Jody Collins,True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-A749AC,Transthoracic Echocardiogram Report,Kaitlyn Flores,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-CD3D18,Transthoracic Echocardiogram Report,Frank Merritt,True,0,False,3.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-39C547,Home Health Intake Assessment,"MOYER, GARRETT",False,0,False,3.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-D89618,Transthoracic Echocardiogram Report,Monica Dorsey,True,0,False,3.0,True,False,Accepted,Text: heart failure,
+DOC-774A9E,Transthoracic Echocardiogram Report,Crystal Rivera,True,0,False,4.2,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-8B7F36,Transthoracic Echocardiogram Report,Rachel Wilson,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-E99FE1,Transthoracic Echocardiogram Report,Mark Moreno,True,0,False,32.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-5DC3BF,Nephrology Consultation Note,"YOUNG, MARGARET",True,0,False,2.0,False,False,No action,Multiple,
+DOC-8E0E89,Transthoracic Echocardiogram Report,Valerie Stone,True,0,False,31.0,False,False,Accepted,EF<50,
+DOC-97BD72,Transthoracic Echocardiogram Report,"HARPER, BENJAMIN",True,0,False,2.9,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-F418CF,Transthoracic Echocardiogram Report,"GALLEGOS, DANIEL",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-5E8ABA,Transthoracic Echocardiogram Report,Stephen Wilson,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-84B047,Transthoracic Echocardiogram Report,"BOOTH, ANA",True,0,False,3.1,True,False,No action,Text: heart failure,
+DOC-8E4F7F,Transthoracic Echocardiogram Report,"Hughes, Jose",True,0,False,60.0,False,False,No action,Multiple,
+DOC-B3CBA0,Transthoracic Echocardiogram Report,Jonathan Henderson,True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-B62C1C,Transthoracic Echocardiogram Report,"Walker, Alyssa",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C7D613,Insurance Medical History Questionnaire,"STEPHENS, CASEY",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-E73C52,Transthoracic Echocardiogram Report,"Baxter, Marissa",True,0,False,1.8,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-A3184E,Transthoracic Echocardiogram Report,Derek Adams,True,0,False,60.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-C25BBA,Insurance Medical History Questionnaire,Omar Grant,True,0,False,,False,False,No action,Text: heart failure,
+DOC-049C45,Insurance Medical History Questionnaire,Gabriel Gonzales,True,0,False,,False,False,No action,Text: heart failure,
+DOC-4B7BE7,Transthoracic Echocardiogram Report,"MENDOZA, SAMANTHA",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-12CD1A,Transthoracic Echocardiogram Report,Michael Butler,True,0,False,,True,False,No action,Text: heart failure,
+DOC-AD81D4,Transthoracic Echocardiogram Report,Melissa Newman,True,0,False,62.0,False,False,No action,Multiple,
+DOC-BDB4D2,Transthoracic Echocardiogram Report,Caleb Williams,True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-CF071A,Transthoracic Echocardiogram Report,Rebecca Shelton,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-BC8A6B,Transthoracic Echocardiogram Report,"Lamb, Tiffany",True,0,False,55.0,True,False,No action,Text: heart failure,
+DOC-DB001B,Transthoracic Echocardiogram Report,"NGUYEN, CYNTHIA",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-0F4C62,Transthoracic Echocardiogram Report,"Lee, Anthony",True,0,False,4.4,False,False,Accepted,Multiple,
+DOC-1403AA,Transthoracic Echocardiogram Report,Brenda Garcia,True,0,False,1.8,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-4FB37C,Transthoracic Echocardiogram Report,Marc Williams,True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-45446E,Transthoracic Echocardiogram Report,Laurie Jimenez,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-012DC0,Home Health Intake Assessment,Allen Bradford,True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-2BC28B,Transthoracic Echocardiogram Report,"Quinn, Justin",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-5BAEDB,Transthoracic Echocardiogram Report,"Bell, Victor",True,0,False,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-5EC2A3,Transthoracic Echocardiogram Report,Matthew Henderson,True,0,False,47.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-C1A29C,Transthoracic Echocardiogram Report,"Moreno, Eddie",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-C7DE48,Transthoracic Echocardiogram Report,"BAILEY, RACHEL",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-F07CD7,Transthoracic Echocardiogram Report,"Hawkins, Thomas",True,0,False,61.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-FAE2D3,Transthoracic Echocardiogram Report,Michael Maldonado,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-5041A9,Transthoracic Echocardiogram Report,"WALKER, JEAN",True,0,False,2.3,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-A947BA,Transthoracic Echocardiogram Report,"Smith, Dylan",True,0,False,58.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-263598,Transthoracic Echocardiogram Report,"Wells, Sherri",True,0,False,1.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-7D2C77,Transthoracic Echocardiogram Report,"Reyes, Michael",True,0,False,4.1,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-52D5B6,Transthoracic Echocardiogram Report,"JONES, MICHAEL",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-59539B,Transthoracic Echocardiogram Report,Faith White,True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-28D350,Transthoracic Echocardiogram Report,Ricky Benson,True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-39A49A,Insurance Medical History Questionnaire,"Holmes, Heather",True,0,False,,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-6C053E,Transthoracic Echocardiogram Report,"HOLLOWAY, JEFFREY",True,0,False,60.0,True,False,Accepted,Text: heart failure,
+DOC-A2038D,Transthoracic Echocardiogram Report,"Brown, Debra",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-C525CD,Transthoracic Echocardiogram Report,Kaitlin Morgan,True,0,False,3.2,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-6421CC,Nephrology Consultation Note,"RANGEL, NATHANIEL",True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-6BC410,Transthoracic Echocardiogram Report,"MCBRIDE, DEBORAH",True,0,True,30.0,False,False,No action,Multiple,
+DOC-AC80D3,Transthoracic Echocardiogram Report,Katherine Daugherty,True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-3D0E3F,Transthoracic Echocardiogram Report,"Newton, Henry",True,0,False,32.0,False,False,Accepted,EF<50,
+DOC-12806F,Transthoracic Echocardiogram Report,Kara Hernandez,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-9EE50E,Transthoracic Echocardiogram Report,"Bailey, Jermaine",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-DAFD99,Transthoracic Echocardiogram Report,"Andrews, Christian",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-2966CC,Transthoracic Echocardiogram Report,"JIMENEZ, DEBORAH",True,0,False,62.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-6ABAAE,Transthoracic Echocardiogram Report,"REYES, JOANNA",True,0,False,2.8,False,False,No action,Text: heart failure,
+DOC-72FFD5,Transthoracic Echocardiogram Report,"Hammond, Kelly",True,0,True,18.0,False,False,No action,EF<50,
+DOC-8416D0,Transthoracic Echocardiogram Report,"ROBERTS, PATRICK",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-F61787,Transthoracic Echocardiogram Report,"WEST, DOUGLAS",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-6B2CC0,Transthoracic Echocardiogram Report,"EVANS, PAUL",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-EFC961,Transthoracic Echocardiogram Report,"GARRISON, VICTORIA",True,0,False,4.4,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-072B38,Transthoracic Echocardiogram Report,"Martinez, Kenneth",True,0,False,4.2,True,False,No action,Text: heart failure,
+DOC-2F3BD5,Transthoracic Echocardiogram Report,"THOMAS, JENNIFER",True,0,True,19.0,True,False,No action,Multiple,
+DOC-3C04B2,Transthoracic Echocardiogram Report,"Collins, Keith",True,0,False,2.3,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-494249,Exercise Stress Echocardiogram Report,"SANDERS, JENNIFER",False,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-7611E8,Insurance Medical History Questionnaire,"Dixon, Ashley",True,0,False,,False,False,No action,Text: heart failure,
+DOC-8D64A4,Transthoracic Echocardiogram Report,"PETERSON, KIMBERLY",True,0,False,1.6,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-C16683,Transthoracic Echocardiogram Report,"Paul, Brittany",True,0,False,60.0,True,False,Accepted,Text: heart failure,
+DOC-4F4308,Transthoracic Echocardiogram Report,Donna Cox,True,0,True,3.0,False,False,No action,Multiple,
+DOC-7F1E2E,Transthoracic Echocardiogram Report,"English, Brittany",True,0,False,50.0,True,False,Rejected,Multiple,Insufficient information to decide
+DOC-A2D651,Transthoracic Echocardiogram Report,Karen Solis,True,0,False,2.4,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-A1B83D,Transthoracic Echocardiogram Report,"MORRIS, JULIE",True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-E8FCB3,Transthoracic Echocardiogram Report,"Wilson, Richard",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-0B8E7C,Transthoracic Echocardiogram Report,"PRICE, JESSICA",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-1EE6CF,Transthoracic Echocardiogram Report,"Barton, Patricia",True,0,False,40.0,False,False,No action,Multiple,
+DOC-8146AC,Cardiology Consultation Note,Anthony Lopez,True,0,False,1.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-357646,Transthoracic Echocardiogram Report,"Herring, Nicole",True,0,False,30.0,False,False,No action,EF<50,
+DOC-72D396,Transthoracic Echocardiogram Report,"HAMILTON, JESSE",True,0,False,27.0,False,False,No action,Multiple,
+DOC-806FC5,Transthoracic Echocardiogram Report,Zachary Vasquez,True,0,False,4.5,False,False,Accepted,Multiple,
+DOC-AC1349,Nephrology Consultation Note,Virginia Reed,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-12CEA2,Transthoracic Echocardiogram Report,"Nelson, Summer",True,0,False,4.2,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-B52369,Transthoracic Echocardiogram Report,Amber Williams,True,0,True,30.0,False,False,No action,EF<50,
+DOC-16CAE1,Insurance Medical History Questionnaire,"JONES, MORGAN",True,0,False,60.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-5956C9,Transthoracic Echocardiogram Report,"ATKINSON, ASHLEY",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-BF0A73,Transthoracic Echocardiogram Report,"HINES, JORGE",True,0,False,17.0,False,False,Accepted,Multiple,
+DOC-1A3B5A,Transthoracic Echocardiogram Report,"Clark, Elizabeth",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-BB4C26,Transthoracic Echocardiogram Report,"Bailey, Diane",True,0,False,3.2,False,False,Accepted,Multiple,
+DOC-B36B50,Transthoracic Echocardiogram Report,Maria Robinson,True,0,True,30.0,False,False,No action,EF<50,
+DOC-0990BF,Transthoracic Echocardiogram Report,"KNIGHT, BARRY",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-2B26B3,Transthoracic Echocardiogram Report,"LEE, CANDICE",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-31C8FF,Transthoracic Echocardiogram Report,"Johnson, Tara",True,0,False,47.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-10ACE4,Transthoracic Echocardiogram Report,Victor Fletcher,True,0,False,3.0,False,False,No action,EF<50,
+DOC-D5384A,Transthoracic Echocardiogram Report,"Williams, Billy",True,0,False,30.0,False,False,No action,EF<50,
+DOC-28E88F,Transthoracic Echocardiogram Report,Connor Armstrong,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-E380F9,Transthoracic Echocardiogram Report,"MITCHELL, SCOTT",True,0,False,2.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-1BEBED,Transthoracic Echocardiogram Report,"HENDERSON, KAREN",True,0,False,3.2,True,False,No action,Text: heart failure,
+DOC-638B3B,Transthoracic Echocardiogram Report,"Williams, Cindy",True,0,False,62.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-6ACA20,Transthoracic Echocardiogram Report,Scott Perez,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-6DEF75,Transthoracic Echocardiogram Report,"Thomas, Chelsea",True,0,True,75.0,False,False,No action,EF<50,
+DOC-57E53D,Transthoracic Echocardiogram Report,"BARR, JAMIE",True,0,True,30.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-581553,Transthoracic Echocardiogram Report,"Meza, David",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-B5C38C,Transthoracic Echocardiogram Report,"Garcia, Jorge",True,0,False,25.0,True,False,No action,Multiple,
+DOC-7AA206,Transthoracic Echocardiogram Report,Andrea Livingston,True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-483176,Transthoracic Echocardiogram Report,"Kramer, Carrie",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-1D2D31,Transthoracic Echocardiogram Report,"Jones, Gerald",True,0,False,3.4,False,False,Accepted,Multiple,
+DOC-1DF285,Transthoracic Echocardiogram Report,Daniel Ford,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-FBC1F4,Transthoracic Echocardiogram Report,"Hodge, Francis",True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-49D9F3,Transthoracic Echocardiogram Report,Anthony George,True,0,True,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-06F196,Transthoracic Echocardiogram Report,"Simpson, Daniel",True,0,False,1.7,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-66EE49,Transthoracic Echocardiogram Report,Carlos Bentley,True,0,True,28.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-D7E386,Transthoracic Echocardiogram Report,"ROTH, STACEY",True,0,False,3.7,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-9AA091,Transthoracic Echocardiogram Report,Michael Hogan,True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-AC7626,Transthoracic Echocardiogram Report,"Cook, David",True,0,False,28.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-C2902A,Transthoracic Echocardiogram Report,Michael Smith,True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-DE267E,Transthoracic Echocardiogram Report,"Long, Dominique",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-0AF348,Transthoracic Echocardiogram Report,"GARCIA, ANDRE",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-13E566,Transthoracic Echocardiogram Report,Latoya Garcia,True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-2D2EE1,Transthoracic Echocardiogram Report,"MCCARTHY, JONATHAN",True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-2E70C2,Transthoracic Echocardiogram Report,"Tucker, Jasmine",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-1401A4,Transthoracic Echocardiogram Report,"Barnes, Zachary",True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-591847,Pre-operative Cardiac Risk Assessment,"JORDAN, BENJAMIN",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-59E103,Transthoracic Echocardiogram Report,"Duke, Carolyn",True,0,False,3.1,True,False,Accepted,Text: heart failure,
+DOC-9B3CCD,Transthoracic Echocardiogram Report,Timothy Nelson,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-C0F846,Transthoracic Echocardiogram Report,"FIELDS, CHELSEA",True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-1EA51C,Transthoracic Echocardiogram Report,"Avila, Julie",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-4B5092,Transthoracic Echocardiogram Report,"Fisher, Amanda",True,0,False,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-EF9E96,Transthoracic Echocardiogram Report,"HERMAN, RICHARD",True,0,False,9.0,False,False,No action,EF<50,
+DOC-F5710C,Transthoracic Echocardiogram Report,Theresa Brown,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-0356F7,Transthoracic Echocardiogram Report,Kevin Eaton,True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-AC13F1,Transthoracic Echocardiogram Report,"Joyce, Jackson",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-6461E0,Transthoracic Echocardiogram Report,"HAMILTON, ALLEN",True,0,False,45.0,False,False,No action,EF<50,
+DOC-9659B7,Transthoracic Echocardiogram Report,Derek Wilson,True,0,False,30.0,False,False,No action,EF<50,
+DOC-9B3FEF,Transthoracic Echocardiogram Report,"REID, MICHAEL",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-B22F0E,Transthoracic Echocardiogram Report,"Steele, Kenneth",True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-EADB4C,Transthoracic Echocardiogram Report,"Hurley, Michelle",True,0,False,3.1,False,False,No action,EF<50,
+DOC-1E7F60,Transthoracic Echocardiogram Report,"RICHARDSON, CHRISTOPHER",True,0,False,4.2,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-27B075,Transthoracic Echocardiogram Report,"SALAZAR, MEGAN",True,0,False,4.0,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-FBC8B6,Transthoracic Echocardiogram Report,"Obrien, Travis",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-EE5B92,Transthoracic Echocardiogram Report,"RUIZ, WILLIAM",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-7BFC23,Exercise Stress Echocardiogram Report,"Meza, Kayla",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-ACEDBB,Transthoracic Echocardiogram Report,"FISCHER, JODI",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-174B51,Transthoracic Echocardiogram Report,"WILLIAMS, JACK",True,0,False,46.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-691760,Transthoracic Echocardiogram Report,"CARR, BRYAN",True,0,False,45.0,False,False,Rejected,EF<50,Insufficient information to decide
+DOC-7F7B21,Transthoracic Echocardiogram Report,"Spence, Raymond",True,0,False,1.6,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-E91FB0,Transthoracic Echocardiogram Report,Mary Cirvantes,False,0,False,1.8,False,True,No action,Multiple,
+DOC-EBC68C,Transthoracic Echocardiogram Report,"COOPER, MICHAEL",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-29CA08,Transthoracic Echocardiogram Report,"Fields, Phillip",True,0,False,2.0,True,False,Accepted,Text: heart failure,
+DOC-FD4730,Transthoracic Echocardiogram Report,Kristen Coffey,True,0,False,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-B312E8,Transthoracic Echocardiogram Report,Jason Martin,True,0,False,45.0,False,False,No action,EF<50,
+DOC-116261,Transthoracic Echocardiogram Report,"ANDERSON, MIGUEL",True,0,False,28.0,False,False,No action,Multiple,
+DOC-65B99D,Transthoracic Echocardiogram Report,Jessica Fuller,True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-6F2F0B,Transthoracic Echocardiogram Report,Michael Morris,True,0,True,30.0,False,False,No action,Multiple,
+DOC-768B06,Transthoracic Echocardiogram Report,"Thomas, Angela",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-B0EF0B,Transthoracic Echocardiogram Report,"MILLER, DEBRA",True,0,True,45.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-53E9B3,Transthoracic Echocardiogram Report,Jo King,True,0,False,40.0,True,True,No action,Multiple,
+DOC-88DA65,Transthoracic Echocardiogram Report,"RODRIGUEZ, BRANDI",True,0,False,58.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-B9B5C0,Transthoracic Echocardiogram Report,"Carter, Anthony",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-F81EC9,Transthoracic Echocardiogram Report,"Stanley, Christopher",True,0,False,9.6,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-7A3C18,Transthoracic Echocardiogram Report,Bryan Odom,True,0,False,3.3,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-D3F27F,Transthoracic Echocardiogram Report,Samuel Frederick,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-1B6B4F,Transthoracic Echocardiogram Report,"Hunter, John",True,0,False,3.4,True,False,No action,Multiple,
+DOC-AB2B64,Insurance Medical History Questionnaire,"Jones, Timothy",True,0,False,2021.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-C2C7C0,Exercise Stress Echocardiogram Report,Holly Fleming,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-FFD6E7,Exercise Stress Echocardiogram Report,"Young, Allen",True,0,False,3.3,False,False,No action,Text: heart failure,
+DOC-34C4FB,Transthoracic Echocardiogram Report,"THOMAS, THERESA",True,0,False,1.6,False,False,No action,Text: heart failure,
+DOC-4EA1E7,Transthoracic Echocardiogram Report,"Morales, Stephanie",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-5A5D58,Transthoracic Echocardiogram Report,"Shelton, Frederick",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-5BF8B6,Transthoracic Echocardiogram Report,"Paul, David",True,0,False,30.0,False,True,Rejected,Multiple,More specific diagnosis available
+DOC-BAC5C1,Transthoracic Echocardiogram Report,"Cole, Debra",True,0,False,,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-9350BA,Transthoracic Echocardiogram Report,"Barber, Shelly",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-B6F62A,Transthoracic Echocardiogram Report,"HUNTER, MARK",True,0,False,3.4,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-7DA210,Transthoracic Echocardiogram Report,Christian Valentine,True,0,False,60.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-351314,Transthoracic Echocardiogram Report,"Wilson, Charles",True,0,False,3.4,False,False,Accepted,EF<50,
+DOC-85A9F1,Transthoracic Echocardiogram Report,"MARTINEZ, CHRISTINE",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-B75820,Transthoracic Echocardiogram Report,"Wood, Eric",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-CFD4F5,Transthoracic Echocardiogram Report,"TAYLOR, KIM",True,0,False,30.0,False,False,Accepted,EF<50,
+DOC-8C89CB,Transthoracic Echocardiogram Report,"Savage, Jessica",True,0,False,3.9,True,False,No action,Text: heart failure,
+DOC-28A5DB,Transthoracic Echocardiogram Report,"BELL, AUTUMN",True,0,False,3.3,False,False,No action,Multiple,
+DOC-9BFF3A,Transthoracic Echocardiogram Report,"Garrett, Christina",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-814098,Transthoracic Echocardiogram Report,"SCOTT, JENNIFER",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-E5C8BA,Transthoracic Echocardiogram Report,"RAMIREZ, NICHOLE",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1272AD,Transthoracic Echocardiogram Report,"LARSON, SUSAN",True,0,False,55.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-4CD3B4,Transthoracic Echocardiogram Report,"Higgins, Derek",True,0,False,60.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-62ACC7,Insurance Medical History Questionnaire,"Brown, Timothy",True,0,False,60.0,False,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-C8B456,Transthoracic Echocardiogram Report,"Davis, Gerald",True,0,False,3.4,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-DE0897,Transthoracic Echocardiogram Report,David Johnson,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-15A36F,Transthoracic Echocardiogram Report,"Hurley, Karen",True,0,False,2.3,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-B8BB0F,Nephrology Consultation Note,"BURNETT, ERIC",True,0,False,2.0,False,False,No action,Multiple,
+DOC-D196B3,Transthoracic Echocardiogram Report,Tiffany Jennings,True,0,False,60.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-D237BB,Transthoracic Echocardiogram Report,Joshua Johnson,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-4498D5,Transthoracic Echocardiogram Report,"MASON, BREANNA",True,0,False,25.0,True,False,No action,Multiple,
+DOC-AF800C,Transthoracic Echocardiogram Report,"RICE, CHELSEY",True,0,False,3.1,False,False,Accepted,EF<50,
+DOC-2452B6,Transthoracic Echocardiogram Report,Stefanie Anderson,True,0,False,40.0,False,True,No action,Multiple,
+DOC-E4BEE7,Transthoracic Echocardiogram Report,"JOHNSON, KATHRYN",True,0,False,3.2,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-29A5CA,Transthoracic Echocardiogram Report,"MORGAN, GERALD",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-3869A6,Transthoracic Echocardiogram Report,"Ramsey, Megan",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-38E69A,Transthoracic Echocardiogram Report,"Harper, Mary",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-CB0F7A,Transthoracic Echocardiogram Report,"Villanueva, Michael",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-EFD1E1,Transthoracic Echocardiogram Report,"Norris, Adam",True,0,False,1.0,False,False,Accepted,EF<50,
+DOC-040E89,Transthoracic Echocardiogram Report,"TRAVIS, NATHANIEL",True,0,False,2.2,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-094C2B,Transthoracic Echocardiogram Report,Brandon Cooley,True,0,False,55.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Insufficient information to decide
+DOC-656577,Transthoracic Echocardiogram Report,Kyle Herman,True,0,True,2.8,True,False,No action,Text: heart failure,
+DOC-69EBD0,Transthoracic Echocardiogram Report,"Mcclure, Alec",True,0,False,62.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-6ECBD3,Transthoracic Echocardiogram Report,Margaret Ramos,True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-77057A,Transthoracic Echocardiogram Report,"BURKE, TABITHA",True,0,True,25.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-031CC1,Transthoracic Echocardiogram Report,"SANCHEZ, ALEXANDRA",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-0D0750,Transthoracic Echocardiogram Report,Tiffany Jimenez,True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-109A56,Transthoracic Echocardiogram Report,Tanya Hamilton,True,0,False,60.0,False,False,No action,Text: heart failure,
+DOC-14D441,Transthoracic Echocardiogram Report,"RICE, ANNA",True,0,False,47.0,False,False,No action,EF<50,
+DOC-2D2008,Transthoracic Echocardiogram Report,Anna Meyers,True,0,False,17.0,True,False,Accepted,Text: heart failure,
+DOC-666D68,Transthoracic Echocardiogram Report,Anna Fernandez,True,0,False,4.1,True,False,No action,Text: heart failure,
+DOC-98C1BA,Transthoracic Echocardiogram Report,"RIGGS, JENNIFER",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-E3639C,Cardiology Consultation Note,"GUZMAN, BRYCE",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-1BEED0,Transthoracic Echocardiogram Report,Jonathan Johnson,True,0,False,30.0,False,False,No action,Multiple,
+DOC-486D3B,Transthoracic Echocardiogram Report,"Smith, Derrick",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-6C0388,Transthoracic Echocardiogram Report,"RODRIGUEZ, BRANDON",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-CB7A7A,Transthoracic Echocardiogram Report,"RUIZ, DAVID",True,0,True,25.0,False,False,No action,Multiple,
+DOC-3581F6,Transthoracic Echocardiogram Report,Christopher Nguyen,True,0,False,28.0,False,False,Accepted,EF<50,
+DOC-CC56A0,Transthoracic Echocardiogram Report,Thomas Atkins,True,0,False,3.4,False,False,Accepted,EF<50,
+DOC-F86CFE,Transthoracic Echocardiogram Report,"Ross, Kristen",True,0,False,50.0,False,False,No action,Multiple,
+DOC-47429C,Transthoracic Echocardiogram Report,"Mendoza, Andrew",True,0,False,60.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-055A14,Transthoracic Echocardiogram Report,"Rodgers, Christine",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-14CF97,Transthoracic Echocardiogram Report,"Noble, Victoria",True,0,False,60.0,False,False,No action,Text: diastolic/systolic dysfunction,
+DOC-931BBC,Transthoracic Echocardiogram Report,Brenda Murphy,True,0,False,30.0,False,False,No action,EF<50,
+DOC-3CE3D7,Transthoracic Echocardiogram Report,"HUDSON, MADISON",True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-CF823A,Transthoracic Echocardiogram Report,"Santos, Daniel",True,0,True,28.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-D12EDD,Transthoracic Echocardiogram Report,Christian Arnold,True,0,False,62.0,False,False,No action,Text: heart failure,
+DOC-39D47B,Transthoracic Echocardiogram Report,"HILL, JUDY",True,0,False,50.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-7F14CF,Transthoracic Echocardiogram Report,"Morgan, Joshua",True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-8101E5,Transthoracic Echocardiogram Report,"PETERS, EVAN",True,0,False,1.6,False,False,No action,EF<50,
+DOC-811A41,Transthoracic Echocardiogram Report,Karen Robertson,True,0,False,60.0,True,False,No action,Text: heart failure,
+DOC-AA8A44,Transthoracic Echocardiogram Report,"Wilson, Lindsay",True,0,False,61.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-B482EB,Transthoracic Echocardiogram Report,"Melendez, Jennifer",True,0,False,62.0,True,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-B6C334,Transthoracic Echocardiogram Report,"Williamson, Brianna",True,0,False,62.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-CB2A7B,Transthoracic Echocardiogram Report,"Anderson, Carolyn",True,0,False,3.0,False,False,Rejected,EF<50,More specific diagnosis available
+DOC-68C27C,Transthoracic Echocardiogram Report,Keith Paul,True,0,False,30.0,False,False,Accepted,Multiple,
+DOC-6B4680,Transthoracic Echocardiogram Report,"CRUZ, PETER",True,0,False,33.0,False,False,Accepted,EF<50,
+DOC-98D4E7,Transthoracic Echocardiogram Report,"Munoz, Drew",True,0,False,60.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-ACEEBA,Transthoracic Echocardiogram Report,"MOYER, CHRISTINA",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-F1CA63,Exercise Stress Echocardiogram Report,"Hudson, Monica",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-49678B,Transthoracic Echocardiogram Report,"LEWIS, JOSHUA",True,0,False,4.3,True,False,Rejected,Text: heart failure,Insufficient information to decide
+DOC-2DA4EA,Transthoracic Echocardiogram Report,"Martin, Laura",True,0,False,25.0,True,False,No action,Multiple,
+DOC-51B487,Transthoracic Echocardiogram Report,"Watson, Brandon",True,0,False,30.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-561153,Transthoracic Echocardiogram Report,"Davis, Patricia",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-807216,Transthoracic Echocardiogram Report,"OSBORN, MADISON",True,0,False,40.0,False,False,Rejected,Multiple,Incorrect diagnosis
+DOC-B9A361,Transthoracic Echocardiogram Report,"Tucker, Ashley",True,0,False,30.0,False,False,No action,EF<50,
+DOC-BDFC54,Transthoracic Echocardiogram Report,"MARTINEZ, CHRISTINE",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-FECF44,Transthoracic Echocardiogram Report,"DANIELS, CALVIN",True,0,False,3.5,True,False,No action,Multiple,
+DOC-59A078,Exercise Stress Echocardiogram Report,"OCONNELL, ZACHARY",True,0,False,60.0,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-7C5ECF,Transthoracic Echocardiogram Report,"Brown, Lisa",True,0,False,3.0,False,False,Rejected,EF<50,Incorrect diagnosis
+DOC-364A0A,Transthoracic Echocardiogram Report,"Jordan, Margaret",True,0,False,20.0,False,False,Accepted,EF<50,
+DOC-C7ED7D,Transthoracic Echocardiogram Report,"Brown, Sean",True,0,False,46.0,False,False,Accepted,Text: diastolic/systolic dysfunction,
+DOC-C99759,Transthoracic Echocardiogram Report,"Young, Natasha",True,0,False,2.3,False,False,No action,EF<50,
+DOC-8C9B47,Transthoracic Echocardiogram Report,"Reed, Glenn",True,0,False,25.0,True,False,Rejected,Multiple,More specific diagnosis available
+DOC-8EFF8F,Transthoracic Echocardiogram Report,"PERKINS, ROBIN",True,0,False,8.0,False,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-9188A4,Nephrology Consultation Note,Crystal Murphy,True,0,False,40.0,False,False,Rejected,Multiple,Insufficient information to decide
+DOC-01F1C6,Transthoracic Echocardiogram Report,"Dominguez, Michael",True,0,False,20.0,False,False,Rejected,Multiple,More specific diagnosis available
+DOC-BF93FB,Transthoracic Echocardiogram Report,"Christian, Matthew",True,0,False,60.0,True,False,Rejected,Text: heart failure,More specific diagnosis available
+DOC-35EDAF,Transthoracic Echocardiogram Report,"PATRICK, CAMERON",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-03AB98,Transthoracic Echocardiogram Report,"Chapman, Ryan",True,0,False,31.0,True,True,No action,Multiple,
+DOC-B90F22,Transthoracic Echocardiogram Report,"PAYNE, RYAN",True,0,False,62.0,False,False,Rejected,Text: diastolic/systolic dysfunction,Incorrect diagnosis
+DOC-BA9DE8,Transthoracic Echocardiogram Report,"Patrick, Gina",True,0,False,1.7,False,False,Rejected,Text: heart failure,Incorrect diagnosis
+DOC-EA3A18,Home Health Intake Assessment,Debra Rice,True,0,False,2.0,False,False,Rejected,Text: heart failure,Insufficient information to decide

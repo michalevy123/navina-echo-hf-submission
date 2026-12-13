@@ -1,0 +1,109 @@
+{
+ "doc_id": "DOC-770E5C",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "George Martinez",
+   "dob": "February 5, 1984 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT45665"
+  },
+  "ef_values": [
+   {
+    "quote": "normal chamber sizes, normal wall thickness, LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure is on the differential but is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "bilateral pitting edema 1+ to ankles and distal shins, symmetric, warm",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, exertional dyspnea beyond baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated at 45 degrees, no hepatojugular reflux",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "normal S1 and S2, no S3, no murmur",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs: clear bilaterally, no crackles",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP | 38 pg/mL (ref <100)",
+    "value": 38,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Obesity (BMI 33)",
+    "type": "obesity"
+   },
+   {
+    "quote": "Chronic venous insufficiency is favored",
+    "type": "other"
+   },
+   {
+    "quote": "Amlodipine-induced peripheral edema is a likely contributor",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is on the differential but is unlikely.",
+  "notes": "Cardiology consult, not an echo report; the only echo information is a brief prior TTE summary (LVEF 60%). Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1756,
+  "output_tokens": 887,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

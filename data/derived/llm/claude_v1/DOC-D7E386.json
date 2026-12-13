@@ -1,0 +1,69 @@
+{
+ "doc_id": "DOC-D7E386",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "ROTH, STACEY",
+   "dob": "1959-10-28 (Age 66)",
+   "sex": "Female",
+   "mrn": "PT35470"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 45\u201355% by visual estimate; quantitative biplane measurement not performed.",
+    "value_as_written": "45\u201355%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Jose Clay for evaluation of exertional dyspnea and intermittent bilateral ankle swelling over the past 3 months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "intermittent bilateral ankle swelling over the past 3 months",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Average E/e' of 10 does not suggest elevated left atrial filling pressure.",
+  "notes": "LVEF is a visual estimate range (45\u201355%) with limited image quality and no biplane measurement. Impaired relaxation is described but no formal diastolic dysfunction grade is given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1808,
+  "output_tokens": 605,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

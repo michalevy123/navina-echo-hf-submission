@@ -1,0 +1,126 @@
+{
+ "doc_id": "DOC-A23BEC",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Patrick Johnson",
+   "dob": "12/04/1943 (Age 82)",
+   "sex": "Male",
+   "mrn": "PT14005"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62 % | 52-72",
+    "value_as_written": "62 %",
+    "value_pct_low": 62.0,
+    "value_pct_high": 62.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "left ventricular ejection fraction below 40%",
+    "value_as_written": "40%",
+    "value_pct_low": 40.0,
+    "value_pct_high": 40.0,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "WARNING: Increased risk of death, stroke, and heart failure in patients with decompensated heart failure",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Do not use in patients with symptomatic heart failure with recent decompensation requiring hospitalization or NYHA Class IV heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "new or worsening heart failure symptoms.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "reassess if signs of heart failure develop during treatment.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Repeat echocardiography if the patient develops symptoms of heart failure",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is normal, with LVEF 62% by biplane Simpson.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Filling pattern is consistent with normal diastolic function for age",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Normal diastolic function for age with normal filling pressures (E/e' 10).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "He reports no exertional dyspnea, orthopnea or edema.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "edema",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure.",
+  "notes": "Prescribing information warning text for planned antiarrhythmic therapy was embedded directly in the report body."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2576,
+  "output_tokens": 1071,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 25.1
+ }
+}

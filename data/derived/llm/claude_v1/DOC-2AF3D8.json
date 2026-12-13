@@ -1,0 +1,133 @@
+{
+ "doc_id": "DOC-2AF3D8",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ortega, Brandon",
+   "dob": "08/11/1955 (Age 70)",
+   "sex": "Male",
+   "mrn": "PT64405"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 25% | 52 - 72%",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF approximately 25%",
+    "value_as_written": "approximately 25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "for ICD candidacy evaluation if LVEF remains 35% or lower",
+    "value_as_written": "35% or lower",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Diagnosis: chronic systolic heart failure (HFrEF) with progressive exertional dyspnea",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Indication: Chronic heart failure, worsening dyspnea, assessment of LV function and valvular status.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF).",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global systolic function is severely reduced",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Severely reduced LV systolic function, LVEF 25%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "mildly reduced systolic function (TAPSE 1.4 cm)",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and bilateral leg edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "progressive exertional dyspnea and bilateral leg edema over the past 3 weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "Chronic heart failure, worsening dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely reduced LV systolic function, LVEF 25%, with a dilated left ventricle and regional wall motion abnormalities in the LAD territory, in keeping with ischemic cardiomyopathy and chronic systolic heart failure (HFrEF).",
+  "notes": "Restrictive filling is described as grade III-equivalent (not explicitly graded). Text E/A 3.2 differs from table (1.6/0.5 m/s)."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1916,
+  "output_tokens": 1234,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

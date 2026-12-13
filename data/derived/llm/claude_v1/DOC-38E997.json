@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-38E997",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Martinez, Tanya",
+   "dob": "02/01/1962 (Age 63)",
+   "sex": "Female",
+   "mrn": "PT49155"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior echocardiogram report (summary reviewed): LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "Differential includes heart failure, chronic venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely: no elevated JVP, no rales, no S3",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally, symmetric.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, paroxysmal nocturnal dyspnea, exertional dyspnea at ordinary activity",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated at 45 degrees, no hepatojugular reflux",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs: clear bilaterally, no rales",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "normal S1/S2, no S3, no murmur",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP | 46 pg/mL (ref <100)",
+    "value": 46,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 33)",
+    "type": "obesity"
+   },
+   {
+    "quote": "chronic varicose veins",
+    "type": "other"
+   },
+   {
+    "quote": "calcium channel blocker-related edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely: no elevated JVP, no rales, no S3, no orthopnea or PND, BNP is normal at 46 pg/mL, ECG is unremarkable, and prior echo showed LVEF 60% with normal structure.",
+  "notes": "Cardiology consult, not an echo report; only a prior echo summary (LVEF 60%) is cited. Leg edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1858,
+  "output_tokens": 981,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

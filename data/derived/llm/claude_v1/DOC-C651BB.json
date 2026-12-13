@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-C651BB",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TUCKER, AMY",
+   "dob": "1982-05-20 (Age 43)",
+   "sex": "Female",
+   "mrn": "PT55148"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 62% by contrast-enhanced biplane Simpson.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Patients with an LVEF below 30%, ejection fraction of 35% or less on prior imaging",
+    "value_as_written": "30%, 35%",
+    "value_pct_low": 30,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Palpitations and exertional dyspnea, evaluation of cardiac structure and function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness, and systolic function. LVEF 62% by contrast-enhanced biplane Simpson.",
+  "notes": "The ultrasound enhancing agent safety text mentions LVEF thresholds (below 30%, 35% or less) that are boilerplate, not this patient's findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1893,
+  "output_tokens": 629,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

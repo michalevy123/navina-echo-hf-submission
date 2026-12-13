@@ -1,0 +1,56 @@
+{
+ "doc_id": "DOC-D03114",
+ "extraction": {
+  "doc_type": "insurance_questionnaire",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MILLER, TAYLOR",
+   "dob": "1972-01-26 (Age 53)",
+   "sex": "Female",
+   "mrn": "PT38046"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "other",
+    "quote": "was without cardiopulmonary complaints, and was able to perform usual activities",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Ms. Miller presented for routine follow-up, was without cardiopulmonary complaints, and was able to perform usual activities.",
+  "notes": "Life insurance questionnaire, not an echocardiogram report; the heart failure item is unchecked and no echo data are present."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1271,
+  "output_tokens": 461,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

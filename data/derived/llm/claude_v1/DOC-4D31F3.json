@@ -1,0 +1,81 @@
+{
+ "doc_id": "DOC-4D31F3",
+ "extraction": {
+  "doc_type": "preop_assessment",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Gibson, Michael",
+   "dob": "10/25/1963 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT84992"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal LV size and wall thickness; LVEF 60%; normal diastolic function",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Known systolic dysfunction: none",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Denies chest pain, exertional dyspnea, orthopnea, PND, palpitations, syncope or presyncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "a recent echocardiogram with preserved LV function. Low perioperative cardiac risk.",
+  "notes": "Pre-operative assessment, not an echo report; the only echo data is a 2024 outside TTE summarized in the table. The history line 'Mild bilateral ankle swelling is not reported' is awkward but exam shows no edema."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1830,
+  "output_tokens": 678,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

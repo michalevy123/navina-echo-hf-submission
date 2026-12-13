@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-BC8A6B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Lamb, Tiffany",
+   "dob": "07/14/1957 (Age 68)",
+   "sex": "Female",
+   "mrn": "PT69340"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | \u226555%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with visually estimated LVEF 55-60%, concordant with biplane measurement",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of chronic diastolic (congestive) heart failure / heart failure with preserved ejection fraction, chronic",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings consistent with the clinical diagnosis of chronic heart failure with preserved ejection fraction (HFpEF)",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea and mild bilateral ankle edema over recent weeks.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Reports exertional dyspnea and mild bilateral ankle edema over recent weeks.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current medications include furosemide, lisinopril, and empagliflozin.",
+    "drug_or_device": "furosemide (loop diuretic); empagliflozin (SGLT2i)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension, type 2 diabetes mellitus, and obesity.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with the clinical diagnosis of chronic heart failure with preserved ejection fraction (HFpEF): LVEF 60%, impaired relaxation, grade II filling abnormality with elevated filling pressures, and moderate left atrial enlargement.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1806,
+  "output_tokens": 908,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

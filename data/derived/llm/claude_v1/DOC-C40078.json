@@ -1,0 +1,75 @@
+{
+ "doc_id": "DOC-C40078",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "WILLIAMS, DEBORAH",
+   "dob": "March 2, 1959 (Age 66)",
+   "sex": "Female",
+   "mrn": "PT91059"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "3D volumetric analysis yields RVEF 47% (normal 45% or higher)",
+    "value_as_written": "47%",
+    "value_pct_low": 47,
+    "value_pct_high": 47,
+    "ventricle": "RV",
+    "source": "current_study_measurement",
+    "method": "3D"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Dawn Marks for evaluation of exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "consideration of pulmonary, hematologic, and deconditioning causes of exertional dyspnea",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal LV filling pressure.",
+  "notes": "Normal study including 3D RVEF 47%, which is within normal limits. Heart failure is not mentioned."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1989,
+  "output_tokens": 637,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "doc_id": "DOC-37A7B8",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Copeland, Caitlin",
+   "dob": "03/08/1984 (Age 41)",
+   "sex": "Female",
+   "mrn": "PT62675"
+  },
+  "ef_values": [
+   {
+    "quote": "EF (Teichholz) | 0.61 | 0.55-0.70",
+    "value_as_written": "0.61",
+    "value_pct_low": 61,
+    "value_pct_high": 61,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "Teichholz"
+   }
+  ],
+  "lvef_current_pct": 61,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of intermittent palpitations and exertional dyspnea",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "No structural explanation for the patient's symptoms is identified on this study.",
+  "notes": "Entirely normal study; exertional dyspnea is the only HF-type symptom and the report does not mention heart failure."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1787,
+  "output_tokens": 487,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

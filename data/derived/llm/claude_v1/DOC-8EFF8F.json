@@ -1,0 +1,88 @@
+{
+ "doc_id": "DOC-8EFF8F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "PERKINS, ROBIN",
+   "dob": "January 14, 1971 (Age 55)",
+   "sex": "Female",
+   "mrn": "PT96988"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 55\u201365",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "55-year-old woman with chronic diastolic (congestive) heart failure, hypertension, and obesity",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings consistent with chronic heart failure with preserved ejection fraction (HFpEF) in the appropriate clinical setting",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Continue guideline-directed management of chronic diastolic heart failure",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "presenting with exertional dyspnea and intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "presenting with exertional dyspnea and intermittent lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "hypertension, and obesity (BMI 34 kg/m\u00b2)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with chronic heart failure with preserved ejection fraction (HFpEF) in the appropriate clinical setting: normal LV size, LVEF 60%, impaired relaxation, elevated filling pressures, and LA enlargement.",
+  "notes": "Diastolic dysfunction is described (impaired relaxation, elevated filling pressures) but no formal grade is stated. No natriuretic peptide values are given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1638,
+  "output_tokens": 820,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

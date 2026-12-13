@@ -1,0 +1,83 @@
+{
+ "doc_id": "DOC-5B6367",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Lindsay Hawkins",
+   "dob": "December 12, 1960 (Age 64)",
+   "sex": "Female",
+   "mrn": "PT87564"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic performance preserved, LVEF 60% by biplane Simpson method.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Ms. Hawkins is a 64-year-old woman with known heart failure, maintained on furosemide",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are consistent with the clinical history of heart failure with persistently elevated filling pressures.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "following a recent hospital admission for volume overload",
+    "assertion": "historical",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "maintained on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Additional history: hypertension, type 2 diabetes mellitus, BMI 33.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are consistent with the clinical history of heart failure with persistently elevated filling pressures.",
+  "notes": "Preserved EF (60%) with elevated filling pressures, consistent with HFpEF pattern; diastolic grade not explicitly stated (impaired relaxation with elevated pressures). Moderate pulmonary hypertension and dilated IVC noted."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1764,
+  "output_tokens": 731,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "doc_id": "DOC-4FB37C",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Marc Williams",
+   "dob": "July 6, 1984 (Age 41)",
+   "sex": "Male",
+   "mrn": "PT83918"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60.0,
+    "value_pct_high": 60.0,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60.0,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "41-year-old male with known heart failure",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with elevated left-sided filling pressures in this patient with known heart failure.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "recent admission for volume overload",
+    "assertion": "historical",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "on furosemide",
+    "drug_or_device": "furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "consistent with elevated left-sided filling pressures in this patient with known heart failure.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "input_tokens": 2568,
+  "output_tokens": 554,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run2",
+  "seconds": 30.0
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "doc_id": "DOC-F77491",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Blair, Jordan",
+   "dob": "04/26/1942",
+   "sex": "Male",
+   "mrn": "PT94775"
+  },
+  "ef_values": [
+   {
+    "quote": "ejection fraction below 40%",
+    "value_as_written": "40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Patients with heart failure should be monitored closely for signs of fluid status change.",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction prior to initiation",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "orthopnea",
+    "quote": "Denies orthopnea, PND, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "Denies orthopnea, PND, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Denies orthopnea, PND, or leg swelling.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "exertional limitation",
+    "quote": "Exertional tolerance is limited to about one block",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral ankle edema",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Lisinopril 20 mg daily",
+    "drug_or_device": "lisinopril"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "chronic kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Osteoarthritis, bilateral knees",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echocardiogram ordered to rule out systolic dysfunction prior to initiation, given age, coronary disease, and exertional limitation.",
+  "notes": "This document is a nephrology consultation note, not an echocardiogram report. An echocardiogram was ordered during this visit and results remain pending."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2643,
+  "output_tokens": 918,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 100.5
+ }
+}

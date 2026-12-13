@@ -1,0 +1,112 @@
+{
+ "doc_id": "DOC-F6AB58",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "HANCOCK, KATHLEEN",
+   "dob": "1978-11-10 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT77303"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 25% by biplane Simpson.",
+    "value_as_written": "25%",
+    "value_pct_low": 25,
+    "value_pct_high": 25,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 25,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "reassessment of known chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic systolic heart failure (HFrEF) with severely reduced left ventricular systolic function, LVEF 25%",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Referral to advanced heart failure clinic",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global hypokinesis with severe reduction in systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Restrictive filling pattern (E/A 2.0, shortened deceleration time, average E/e' 19)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Progressive exertional dyspnea and orthopnea over the past 6 weeks, NYHA class III.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Progressive exertional dyspnea and orthopnea over the past 6 weeks, NYHA class III.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Diuretic optimization given volume overload findings.",
+    "assertion": "present",
+    "where": "other"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently on sacubitril/valsartan, carvedilol, spironolactone and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic systolic heart failure (HFrEF) with severely reduced left ventricular systolic function, LVEF 25%, and global hypokinesis, consistent with dilated cardiomyopathy.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1981,
+  "output_tokens": 1004,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

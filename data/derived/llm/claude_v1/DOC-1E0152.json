@@ -1,0 +1,81 @@
+{
+ "doc_id": "DOC-1E0152",
+ "extraction": {
+  "doc_type": "preop_assessment",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "TAYLOR, TONY",
+   "dob": "April 26, 1978 (Age 47)",
+   "sex": "Male",
+   "mrn": "PT97426"
+  },
+  "ef_values": [
+   {
+    "quote": "Transthoracic echo (2025) | LVEF 60%, normal LV size and wall thickness",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Known systolic dysfunction: none",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "negated"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "No chest pain, exertional dyspnea, orthopnea, PND, palpitations, presyncope, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Transthoracic echo (2025) | LVEF 60%, normal LV size and wall thickness, normal RV function, no significant valvular disease",
+  "notes": "Pre-operative cardiac risk assessment, not an echo report; it only cites a 2025 echo result. The 'Known systolic dysfunction: none' checkbox is checked but means none."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1581,
+  "output_tokens": 687,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "doc_id": "DOC-F4DCE7",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Robert Davis",
+   "dob": "November 11, 1972 (Age 53)",
+   "sex": "Male",
+   "mrn": "PT71806"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, LVEF 60%.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with the clinical history of heart failure with recent volume overload",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "weight gain",
+    "quote": "Recent hospital admission for volume overload with weight gain, orthopnea and bilateral leg edema.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Known heart failure, maintained on furosemide.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Height/Weight: 178 cm / 96 kg. BSA: 2.17 m\u00b2.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Echocardiographic indices (E/e' 14.8, LAVI 42 mL/m\u00b2, TR 2.9 m/s) indicate elevated left-sided filling pressure, in keeping with the clinical history of heart failure with recent volume overload.",
+  "notes": "Preserved LVEF 60% with elevated filling pressure, consistent with HFpEF pattern; no diastolic grade stated. Obesity is inferred only from weight/BSA, not explicitly documented."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1798,
+  "output_tokens": 939,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

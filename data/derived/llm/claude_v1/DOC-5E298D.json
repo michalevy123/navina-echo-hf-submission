@@ -1,0 +1,94 @@
+{
+ "doc_id": "DOC-5E298D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "BUTLER, WENDY",
+   "dob": "September 13, 1938 (Age 87)",
+   "sex": "Female",
+   "mrn": "PT39697"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson's) | 62 % | 55-70 %",
+    "value_as_written": "62 %",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson's"
+   },
+   {
+    "quote": "LVEF 60-65% by visual estimate, in agreement with the biplane measurement",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Not recommended in patients with a left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Contraindicated in patients with symptomatic heart failure with recent decompensation requiring hospitalization or NYHA Class IV heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "or in those with new or worsening heart failure symptoms",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea, orthopnea, edema",
+    "quote": "Ms. Butler denies dyspnea, orthopnea, edema or syncope.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Left ventricular function is preserved and the echocardiographic findings do not preclude the planned therapy.",
+  "notes": "Heart failure text is reproduced drug-label warning for dronedarone, not about this patient. Diastolic pattern described as impaired relaxation without a formal grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1806,
+  "output_tokens": 902,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

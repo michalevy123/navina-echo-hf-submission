@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-E3050A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Sparks, Darryl",
+   "dob": "01/17/1979 (Age 47)",
+   "sex": "Male",
+   "mrn": "PT52274"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 52-72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 60-65%, concordant with the biplane measurement",
+    "value_as_written": "60-65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "in patients with a left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "He has no history of heart failure, cardiomyopathy, or valvular disease.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Use of this drug may be associated with worsening of heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Do not initiate therapy in patients with symptomatic heart failure",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Discontinue if signs or symptoms of heart failure develop.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "The pasted labeling precautions regarding heart failure and reduced ejection fraction do not apply to Mr. Sparks",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea, orthopnea, edema",
+    "quote": "No current dyspnea, orthopnea, or edema.",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "The pasted labeling precautions regarding heart failure and reduced ejection fraction do not apply to Mr. Sparks, who has no clinical or echocardiographic evidence of either.",
+  "notes": "Normal baseline echo; heart failure mentions come from pasted drug-label warning text within the report and do not describe the patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1769,
+  "output_tokens": 938,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

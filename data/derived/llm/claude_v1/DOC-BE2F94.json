@@ -1,0 +1,92 @@
+{
+ "doc_id": "DOC-BE2F94",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Grant, Gina",
+   "dob": "12/22/1985 (Age 40)",
+   "sex": "Female",
+   "mrn": "PT78646"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF is 33% by biplane Simpson",
+    "value_as_written": "33%",
+    "value_pct_low": 33,
+    "value_pct_high": 33,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 33,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global hypokinesis is present with reduced LV systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of dyspnea on exertion, orthopnea and bilateral leg edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "evaluation of dyspnea on exertion, orthopnea and bilateral leg edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of dyspnea on exertion, orthopnea and bilateral leg edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Currently taking furosemide and spironolactone.",
+    "drug_or_device": "furosemide (loop diuretic) and spironolactone (MRA)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Dilated left ventricle with global hypokinesis and moderately to severely reduced LV systolic function, LVEF approximately 33%.",
+  "notes": "The report never uses the words heart failure, but it shows reduced LVEF, elevated filling pressures, and a clinical picture with symptoms and HF medications. Diastolic grade is not stated explicitly; the restrictive inflow pattern suggests grade III."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1698,
+  "output_tokens": 827,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

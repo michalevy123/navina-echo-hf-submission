@@ -1,0 +1,97 @@
+{
+ "doc_id": "DOC-494249",
+ "extraction": {
+  "doc_type": "stress_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "SANDERS, JENNIFER",
+   "dob": "October 16, 1962 (Age 63)",
+   "sex": "Female",
+   "mrn": "PT41888"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF at rest, biplane | 62%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane"
+   },
+   {
+    "quote": "LVEF at peak exercise | 70%",
+    "value_as_written": "70%",
+    "value_pct_low": 70,
+    "value_pct_high": 70,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "exertional dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "No echocardiographic findings to suggest heart failure; filling pressure indices normal at rest and with exercise.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "exertional dyspnea, evaluate for ischemia vs heart failure.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "The test was stopped for fatigue and mild shortness of breath at peak",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "shortness of breath",
+    "quote": "The test was stopped for fatigue and mild shortness of breath at peak",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Consider non-cardiac causes of dyspnea (pulmonary function testing, evaluation for anemia, deconditioning).",
+    "type": "deconditioning"
+   },
+   {
+    "quote": "Consider non-cardiac causes of dyspnea (pulmonary function testing, evaluation for anemia, deconditioning).",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic findings to suggest heart failure; filling pressure indices normal at rest and with exercise.",
+  "notes": null
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2517,
+  "output_tokens": 820,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 25.3
+ }
+}

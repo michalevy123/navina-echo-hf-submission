@@ -1,0 +1,98 @@
+{
+ "doc_id": "DOC-09F9E6",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "KING, ADAM",
+   "dob": "May 17, 1979 (Age 46)",
+   "sex": "Male",
+   "mrn": "PT94953"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, biplane Simpson | 58% | Normal",
+    "value_as_written": "58%",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "visually estimated LVEF 55-60% in agreement with the biplane measurement",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "No evidence of systolic dysfunction.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and borderline elevated NT-proBNP",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "borderline elevated NT-proBNP",
+    "value": null,
+    "unit": null
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity (BMI 33).",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Diastolic function is indeterminate; possible diastolic dysfunction cannot be excluded.",
+  "notes": "Preserved LVEF with indeterminate diastolic function from discordant parameters (reduced septal e' and elevated E/e', normal LA volume and TR velocity). No heart failure statement by the reader."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1677,
+  "output_tokens": 830,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

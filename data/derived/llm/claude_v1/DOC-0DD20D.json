@@ -1,0 +1,78 @@
+{
+ "doc_id": "DOC-0DD20D",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brittney Adams",
+   "dob": "06/03/1962 (Age 63)",
+   "sex": "Female",
+   "mrn": "PT28748"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Indication: rule out heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure cannot be excluded on this examination.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "referred by Dr. Darrell Henderson for evaluation of dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "referred by Dr. Darrell Henderson for evaluation of dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History notable for obesity (BMI 38 kg/m\u00b2), COPD, and hypertension.",
+    "type": "obesity"
+   },
+   {
+    "quote": "History notable for obesity (BMI 38 kg/m\u00b2), COPD, and hypertension.",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Heart failure cannot be excluded on this examination.",
+  "notes": "Technically limited study; EF not quantified and diastolic function/filling pressures could not be assessed. Reader gives an indeterminate statement on HF, recommending natriuretic peptide testing and repeat imaging with contrast or MRI."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1399,
+  "output_tokens": 672,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

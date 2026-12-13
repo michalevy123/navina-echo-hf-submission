@@ -1,0 +1,146 @@
+{
+ "doc_id": "DOC-72237F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MCLEAN, MARY",
+   "dob": "1977-11-13 (Age 47)",
+   "sex": "Female",
+   "mrn": "PT74288"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 26% | \u2265 55%",
+    "value_as_written": "26%",
+    "value_pct_low": 26,
+    "value_pct_high": 26,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate and biplane Simpson LVEF 25-30%.",
+    "value_as_written": "25-30%",
+    "value_pct_low": 25,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate and biplane Simpson"
+   },
+   {
+    "quote": "Last echocardiogram showed LVEF 30%.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 26,
+  "prior_lvef_pct": 30,
+  "hf_mentions": [
+   {
+    "quote": "follow-up of chronic systolic heart failure (heart failure with reduced ejection fraction, HFrEF)",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with known chronic systolic heart failure (HFrEF) from dilated cardiomyopathy",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "There is global hypokinesis with severe reduction in systolic function",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Severely reduced LV systolic function with LVEF approximately 26%",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Grade III diastolic filling pattern with elevated left-sided filling pressures",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "III",
+    "assertion": "present"
+   },
+   {
+    "quote": "The right ventricle is mildly dilated with mildly reduced systolic function (TAPSE 1.4 cm).",
+    "type": "systolic",
+    "ventricle": "RV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "III",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "She reports NYHA class II-III exertional dyspnea and mild orthopnea over the past 6 weeks.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She reports NYHA class II-III exertional dyspnea and mild orthopnea over the past 6 weeks.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reassessment of LV function and filling pressures, worsening dyspnea on exertion.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "Findings suggest volume overload; recommend diuretic adjustment and close follow-up with Dr. Brown.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone, and furosemide.",
+    "drug_or_device": "sacubitril/valsartan (ARNI), carvedilol, spironolactone (MRA), furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Severely reduced LV systolic function with LVEF approximately 26%, in keeping with known chronic systolic heart failure (HFrEF) from dilated cardiomyopathy.",
+  "notes": "Table LVEF 26% and narrative 25-30% are consistent. Prior LVEF 30% noted in clinical information."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2130,
+  "output_tokens": 1432,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

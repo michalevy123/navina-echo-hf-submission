@@ -1,0 +1,77 @@
+{
+ "doc_id": "DOC-E534D5",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Lucas, Brandon",
+   "dob": "05/11/1942 (Age 83)",
+   "sex": "Male",
+   "mrn": "PT93026"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal with LVEF 62%.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Grade I diastolic dysfunction (impaired relaxation) with normal filling pressures, common for age.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "I",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Mr. Lucas is asymptomatic, with no dyspnea, chest pain, syncope, or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Mr. Lucas is asymptomatic, with no dyspnea, chest pain, syncope, or edema.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Average E/e' is 9.5 and TR velocity is 2.3 m/s, indicating normal left ventricular filling pressures.",
+  "notes": "Grade I diastolic dysfunction is described as age-related with normal filling pressures; normal LVEF and an asymptomatic patient. No heart failure statement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1705,
+  "output_tokens": 673,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

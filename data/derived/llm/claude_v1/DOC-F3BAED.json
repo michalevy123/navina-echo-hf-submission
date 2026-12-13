@@ -1,0 +1,123 @@
+{
+ "doc_id": "DOC-F3BAED",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Arnold, Alexandra",
+   "dob": "05/29/1957 (Age 68)",
+   "sex": "Female",
+   "mrn": "PT68980"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 32% | 54-74%",
+    "value_as_written": "32%",
+    "value_pct_low": 32,
+    "value_pct_high": 32,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF 25-35% by visual estimate and biplane Simpson (32%)",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual estimate"
+   },
+   {
+    "quote": "LVEF approximately 30% (range 25-35%)",
+    "value_as_written": "approximately 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": null
+   },
+   {
+    "quote": "54-74%",
+    "value_as_written": "54-74%",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History: chronic HFrEF, ischemic cardiomyopathy",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "in keeping with known chronic HFrEF and ischemic cardiomyopathy",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global function, LVEF 25-35% by visual estimate and biplane Simpson (32%).",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "global_hypokinesis",
+   "significant_valve_disease",
+   "rv_dysfunction"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Reports exertional dyspnea after one flight of stairs",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "no orthopnea",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy per referral includes sacubitril/valsartan, carvedilol, spironolactone and furosemide.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, furosemide"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated left ventricle with severely reduced global function, LVEF approximately 30% (range 25-35%), in keeping with known chronic HFrEF and ischemic cardiomyopathy.",
+  "notes": "Diastolic grade not formally reported, though E/e' 16 with elevated LA pressure. Plethoric IVC with estimated RA pressure 15 mmHg."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2033,
+  "output_tokens": 1132,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-368B7A",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": null,
+  "diastolic_grade": "Indeterminate",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Uncertain",
+  "acuity": "NA",
+  "rationale": "Technically limited echocardiogram with structural abnormalities and symptoms of dyspnea and edema, but heart failure cannot be definitively confirmed."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1975,
+  "output_tokens": 99,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

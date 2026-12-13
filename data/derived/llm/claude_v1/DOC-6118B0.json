@@ -1,0 +1,115 @@
+{
+ "doc_id": "DOC-6118B0",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Denise Hayes",
+   "dob": "October 19, 1971 (Age 54)",
+   "sex": "Female",
+   "mrn": "PT14592"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram (summary reviewed): LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure: unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Extremities: 1+ symmetric pitting edema to mid-shin, non-tender.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "She reports about 4 months of progressive ankle and calf swelling",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, paroxysmal nocturnal dyspnea, exertional dyspnea at usual activity",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated; no hepatojugular reflux",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs clear bilaterally, no crackles",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP | 38 pg/mL (ref <100)",
+    "value": 38,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Hypertension, 9 years",
+    "type": "other"
+   },
+   {
+    "quote": "Ms. Hayes is a 54-year-old woman with hypertension and obesity.",
+    "type": "obesity"
+   },
+   {
+    "quote": "chronic venous insufficiency with a contribution from amlodipine-related dihydropyridine edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure: unlikely. JVP is normal, lungs are clear, there is no S3 or hepatomegaly, BNP is low, and the prior echo showed preserved LV function.",
+  "notes": "Cardiology consult, not an echo report; only a prior echo summary (LVEF 60%) is cited. Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1725,
+  "output_tokens": 975,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

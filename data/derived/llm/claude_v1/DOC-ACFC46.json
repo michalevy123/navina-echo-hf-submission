@@ -1,0 +1,119 @@
+{
+ "doc_id": "DOC-ACFC46",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jaime Colon",
+   "dob": "07/06/1939 (Age 86)",
+   "sex": "Male",
+   "mrn": "PT80503"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60% with no regional wall motion abnormality",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely given the absence of orthopnea or exertional dyspnea",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally, symmetric",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "about 3 months of gradually worsening ankle and shin swelling",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, chest pain, palpitations, or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP | Not elevated, about 6 cm H2O; hepatojugular reflux negative",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "rales",
+    "quote": "Lungs | Clear bilaterally, no crackles",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "Normal S1/S2, no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 48 pg/mL, within normal limits for age.",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a, baseline creatinine 1.2 mg/dL",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "Chronic venous disease, varicosities",
+    "type": "other"
+   },
+   {
+    "quote": "compounded by amlodipine-related edema that began after the dose increase",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Heart failure is unlikely given the absence of orthopnea or exertional dyspnea, normal JVP, clear lungs, no S3, normal BNP, and preserved ventricular function on the prior echocardiogram.",
+  "notes": "This is a cardiology consult, not an echo report; the only echo data are from a prior-year study reviewed in the note."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1708,
+  "output_tokens": 1030,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "doc_id": "DOC-0BB8A7",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brett Potter",
+   "dob": "April 22, 1951 (Age 74)",
+   "sex": "Male",
+   "mrn": "PT39339"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior echocardiogram summary (11 months ago): LVEF 60%, normal chamber sizes",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The question posed is whether the swelling represents heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Differential considered: heart failure, calcium channel blocker-related edema",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally, symmetric, non-tender",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of bilateral lower extremity edema of about 4 months' duration",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, or exertional dyspnea beyond baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "PND",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, or exertional dyspnea beyond baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 42 pg/mL (reference below 100).",
+    "value": 42,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "BMI | 29.4 kg/m2",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely.",
+  "notes": "Cardiology consultation note, not an echo report; it only summarizes a prior echo (LVEF 60%). Edema attributed to amlodipine and venous insufficiency."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1764,
+  "output_tokens": 897,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

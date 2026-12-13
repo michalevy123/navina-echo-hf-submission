@@ -1,0 +1,104 @@
+{
+ "doc_id": "DOC-A106CC",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Holly Carter",
+   "dob": "08/20/1964 (Age 61)",
+   "sex": "Female",
+   "mrn": "PT41648"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 62% by biplane Simpson method",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "It should be used with particular caution in patients with heart failure or an ejection fraction below 40%.",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 62 % | 54\u201374 %",
+    "value_as_written": "54\u201374 %",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "may cause or worsen heart failure",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "It should be used with particular caution in patients with heart failure or an ejection fraction below 40%.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "The study shows no evidence of heart failure",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea",
+    "quote": "Denies dyspnea, orthopnea, edema or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "Denies dyspnea, orthopnea, edema or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Denies dyspnea, orthopnea, edema or syncope.",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No structural heart disease identified. The study shows no evidence of heart failure, and LV ejection fraction is well above the 40% threshold cited in the medication warning above.",
+  "notes": "Medication warning text mentions heart failure and EF below 40% but is drug-label boilerplate, not a finding for this patient. Mild septal thickening noted but not graded as LVH."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1775,
+  "output_tokens": 929,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

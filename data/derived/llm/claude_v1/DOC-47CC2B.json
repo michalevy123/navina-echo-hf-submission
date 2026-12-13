@@ -1,0 +1,113 @@
+{
+ "doc_id": "DOC-47CC2B",
+ "extraction": {
+  "doc_type": "nephrology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "DIAZ, MARCUS",
+   "dob": "1979-10-07 (Age 46)",
+   "sex": "Male",
+   "mrn": "PT59181"
+  },
+  "ef_values": [
+   {
+    "quote": "Use with caution in patients with heart failure and an ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Use with caution in patients with heart failure and an ejection fraction below 40%",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Transthoracic echocardiogram to rule out systolic dysfunction given edema, fatigue, and the planned SGLT2 inhibitor.",
+    "type": "systolic",
+    "ventricle": "unknown",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "fatigue",
+    "quote": "He reports mild fatigue and occasional ankle swelling in the evenings.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "He reports mild fatigue and occasional ankle swelling in the evenings.",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "He denies dyspnea, orthopnea, chest pain, gross hematuria, foamy-urine change, flank pain, or dysuria.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies dyspnea, orthopnea, chest pain, gross hematuria, foamy-urine change, flank pain, or dysuria.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "Trace bilateral pretibial edema.",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP not elevated.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage G3b/A3, most likely diabetic and hypertensive kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "weight 94 kg, BMI 31",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "No echo has been performed yet; results are pending and I will review them when available.",
+  "notes": "Nephrology consult, not an echo report; echo is only ordered and pending. The heart failure/EF text comes from appended SGLT2 inhibitor prescribing information, not this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1831,
+  "output_tokens": 1021,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

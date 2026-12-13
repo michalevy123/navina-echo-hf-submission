@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-189D2A",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Gregory Nelson",
+   "dob": "January 20, 1966 (Age 59)",
+   "sex": "Male",
+   "mrn": "PT54572"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram (summary reviewed): LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, chronic venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely: JVP is normal, there is no S3, rales or hepatomegaly",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Legs: symmetric 1+ pitting edema to mid-shin, more prominent at the ankles",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, chest pain, palpitations, syncope or exertional dyspnea beyond his baseline.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "Jugular venous pressure not elevated at 45 degrees",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 42 pg/mL (reference below 100).",
+    "value": 42,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "hypertension, hyperlipidemia and obesity (BMI 32)",
+    "type": "obesity"
+   },
+   {
+    "quote": "chronic venous insufficiency (CEAP C3-C4, with hyperpigmentation, varicosities and dependent pattern)",
+    "type": "other"
+   },
+   {
+    "quote": "dose-related amlodipine edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely: JVP is normal, there is no S3, rales or hepatomegaly, weight is stable, BNP is low, and the prior echo showed preserved LVEF of 60%.",
+  "notes": "Cardiology consult, not an echo report; only a prior echo summary (LVEF 60%) is cited. Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1705,
+  "output_tokens": 978,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

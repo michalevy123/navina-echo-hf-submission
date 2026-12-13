@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-14D441",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "RICE, ANNA",
+   "dob": "June 20, 1980 (Age 46)",
+   "sex": "Female",
+   "mrn": "PT24799"
+  },
+  "ef_values": [
+   {
+    "quote": "Global LV performance is normal, LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "3D volumetric analysis gives RVEF 47%, within the normal range of 45% or higher.",
+    "value_as_written": "47%",
+    "value_pct_low": 47,
+    "value_pct_high": 47,
+    "ventricle": "RV",
+    "source": "current_study_measurement",
+    "method": "3D volumetric"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Bobby Jackson for evaluation of exertional dyspnea and intermittent palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "No echocardiographic explanation for the presenting symptoms.",
+  "notes": "Normal study; no mention of heart failure. Average E/e' 7.6 and normal LA size support normal filling pressure."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1702,
+  "output_tokens": 605,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

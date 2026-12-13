@@ -1,0 +1,103 @@
+{
+ "doc_id": "DOC-1168C3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "MORGAN, EVAN",
+   "dob": "1963-10-15 (Age 61)",
+   "sex": "Male",
+   "mrn": "PT41565"
+  },
+  "ef_values": [
+   {
+    "quote": "Global systolic function is normal, LVEF 60% by biplane Simpson.",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Mr. Morgan has known heart failure and is maintained on furosemide.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Findings are compatible with the clinical history of heart failure and recent volume overload.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Impaired relaxation with elevated filling pressure indices (average E/e' 14.5, LA volume index 42 mL/m\u00b2)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "Current symptoms: exertional dyspnea, mild bilateral ankle swelling.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "volume overload",
+    "quote": "He was recently admitted for volume overload and was diuresed.",
+    "assertion": "historical",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Mr. Morgan has known heart failure and is maintained on furosemide.",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "weight 94 kg, BSA 2.14 m\u00b2",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings are compatible with the clinical history of heart failure and recent volume overload.",
+  "notes": "Preserved LVEF 60% with elevated filling pressures, consistent with HFpEF pattern; no diastolic grade stated. Obesity mimic is only implied by weight/BSA, not stated as a diagnosis."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1763,
+  "output_tokens": 893,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

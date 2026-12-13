@@ -1,0 +1,99 @@
+{
+ "doc_id": "DOC-A11DF0",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jennifer Marquez",
+   "dob": "August 6, 1939 (Age 85)",
+   "sex": "Female",
+   "mrn": "PT40657"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior echocardiogram summary: LVEF 60%, normal chamber sizes",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "Differential included heart failure, venous insufficiency, medication-related edema",
+    "assertion": "other"
+   },
+   {
+    "quote": "Heart failure is unlikely: no orthopnea or PND, JVP is not elevated",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "leg edema",
+    "quote": "symmetric 1+ pitting edema to mid-shin",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "She denies orthopnea, paroxysmal nocturnal dyspnea, chest pain",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea",
+    "quote": "stopping because of knee pain, not dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 48 pg/mL (reference below 100)",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "CKD stage 3a (baseline eGFR 52)",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely: no orthopnea or PND, JVP is not elevated, lungs are clear, there is no S3, BNP is normal, and the prior echo showed preserved LVEF of 60%.",
+  "notes": "Cardiology consult, not an echo report; LVEF 60% is from a prior echo summary. Edema attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1847,
+  "output_tokens": 847,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-5733A6",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 62,
+  "diastolic_grade": "I",
+  "hf_named": "No",
+  "symptoms_signs": "No",
+  "stage": "B",
+  "insight_level": "2",
+  "hf_type": "NA",
+  "side": "NA",
+  "acuity": "NA",
+  "rationale": "Asymptomatic patient with mild concentric LV thickening and grade I diastolic dysfunction: stage B."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

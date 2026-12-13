@@ -1,0 +1,61 @@
+{
+ "doc_id": "DOC-16CAE1",
+ "extraction": {
+  "doc_type": "insurance_questionnaire",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "JONES, MORGAN",
+   "dob": "October 14, 1977 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT48840"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610 |",
+    "assertion": "form_unchecked"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "No peripheral edema.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Chronic obstructive pulmonary disease or asthma | \u2611 |",
+    "type": "copd_or_lung_disease"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610 |",
+  "notes": "Life insurance medical history questionnaire, not an echocardiogram report; no echo data. The heart failure item is unchecked; the checked lung item is mild intermittent asthma."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1523,
+  "output_tokens": 505,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

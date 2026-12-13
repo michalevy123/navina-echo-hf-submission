@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-59E103",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Duke, Carolyn",
+   "dob": "01/13/1974 (Age 52)",
+   "sex": "Female",
+   "mrn": "PT44909"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 58 % | 54-74",
+    "value_as_written": "58 %",
+    "value_pct_low": 58,
+    "value_pct_high": 58,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 58,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "52-year-old woman with known heart failure, on furosemide",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "volume overload",
+    "quote": "following a recent admission for volume overload",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "known heart failure, on furosemide",
+    "drug_or_device": "furosemide (loop diuretic)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "subcostal views limited by body habitus",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Findings are consistent with the clinical picture of ongoing congestion.",
+  "notes": "Preserved LVEF with elevated filling pressures, LVH, and LA enlargement in a patient with known HF (HFpEF-pattern). Reader does not use the term heart failure and does not state a diastolic grade. The obesity entry is weak, based only on a note about body habitus."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1667,
+  "output_tokens": 648,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

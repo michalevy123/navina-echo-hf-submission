@@ -1,0 +1,87 @@
+{
+ "doc_id": "DOC-03B8F9",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Fernandez, Melanie",
+   "dob": "07/23/1947 (Age 77)",
+   "sex": "Female",
+   "mrn": "PT96185"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 57% | \u2265 55%",
+    "value_as_written": "57%",
+    "value_pct_low": 57,
+    "value_pct_high": 57,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF 55-60% by visual estimate and 57% by biplane Simpson method",
+    "value_as_written": "55-60%",
+    "value_pct_low": 55,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 57,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [
+   {
+    "quote": "Diastolic function indeterminate; possible diastolic dysfunction cannot be excluded.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Meagan Johnston for evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "referred by Dr. Meagan Johnston for evaluation of exertional dyspnea and bilateral lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Of the four standard criteria, two are abnormal and two are normal, which does not allow classification of diastolic grade or estimation of left atrial pressure.",
+  "notes": "Preserved LVEF with indeterminate diastolic function; reader recommends natriuretic peptide measurement and possibly diastolic stress echo. No explicit HF statement."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1955,
+  "output_tokens": 818,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

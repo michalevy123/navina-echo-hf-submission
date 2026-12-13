@@ -1,0 +1,53 @@
+{
+ "doc_id": "DOC-1ECB97",
+ "extraction": {
+  "doc_type": "insurance_questionnaire",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "LUTZ, PATRICK",
+   "dob": "January 9, 1951 (Age 75)",
+   "sex": "Male",
+   "mrn": "PT23090"
+  },
+  "ef_values": [],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Heart failure (congestive heart failure, cardiomyopathy) | \u2610 Yes",
+    "assertion": "form_unchecked"
+   },
+   {
+    "quote": "The cardiovascular items, including the heart failure entry, were left unchecked",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "The cardiovascular items, including the heart failure entry, were left unchecked, and the chart review is consistent with the patient's responses.",
+  "notes": "Life insurance questionnaire, not an echocardiogram; no echo data present. Heart failure item unchecked and chart review consistent."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1541,
+  "output_tokens": 460,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

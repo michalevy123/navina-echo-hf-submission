@@ -1,0 +1,27 @@
+{
+ "doc_id": "DOC-C99759",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 50,
+  "diastolic_grade": "Normal",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "Cannot tell",
+  "side": "Left",
+  "acuity": "NA",
+  "rationale": "Exertional dyspnea in the setting of a visually estimated borderline LVEF of 45-55% on a technically limited study raises suspicion for heart failure."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 1901,
+  "output_tokens": 109,
+  "prompt_version": "clinical_label_v1",
+  "prompt_hash": "9c84d75bc8bb",
+  "run_id": "run1"
+ }
+}

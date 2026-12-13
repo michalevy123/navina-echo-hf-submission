@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-9F2C96",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Jonathan Williams",
+   "dob": "June 20, 1950 (Age 75)",
+   "sex": "Male",
+   "mrn": "PT98973"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 53% | Low-normal",
+    "value_as_written": "53%",
+    "value_pct_low": 53,
+    "value_pct_high": 53,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF approximately 50 to 55% by biplane Simpson's",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 52.5,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "could reflect possible early heart failure (preserved or mildly reduced EF phenotype) versus deconditioning",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the possibility of heart failure.",
+    "assertion": "indication_or_question"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are suggestive of possible mild diastolic dysfunction, grade I versus indeterminate",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "indeterminate",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction (impaired relaxation, borderline E/e' and mildly enlarged LA).",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Jennifer Washington for exertional dyspnea and reduced exercise tolerance over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with bilateral ankle swelling noted intermittently",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "versus deconditioning or other non-cardiac causes",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Clinical picture of exertional dyspnea could reflect possible early heart failure (preserved or mildly reduced EF phenotype) versus deconditioning or other non-cardiac causes; echo alone cannot distinguish these.",
+  "notes": "Borderline study with low-normal EF and possible grade I/indeterminate diastolic dysfunction; the reader raises HF only as a possibility and recommends BNP/NT-proBNP. No natriuretic peptide values are reported."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1698,
+  "output_tokens": 1058,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-A8C69F",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Manning, Sarah",
+   "dob": "02/01/1963 (Age 62)",
+   "sex": "Female",
+   "mrn": "PT42482"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane, contrast) | 60% | Normal",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane, contrast"
+   },
+   {
+    "quote": "Patients with an LVEF below 30%, those with an ejection fraction of 35% or less accompanied by unstable symptoms",
+    "value_as_written": "below 30%; 35% or less",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: dyspnea on exertion, evaluation of cardiac structure and function.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function and normal estimated filling pressures.",
+  "notes": "Normal study. The LVEF thresholds below 30% and 35% or less come from the contrast agent safety boilerplate, not from this patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1731,
+  "output_tokens": 599,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

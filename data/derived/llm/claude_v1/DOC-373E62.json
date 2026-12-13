@@ -1,0 +1,107 @@
+{
+ "doc_id": "DOC-373E62",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Conner, Joyce",
+   "dob": "05/26/1963 (Age 62)",
+   "sex": "Female",
+   "mrn": "PT67999"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 52% | Visual estimate 50 to 55%",
+    "value_as_written": "52%",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Global systolic function low normal to borderline, LVEF 50 to 55%",
+    "value_as_written": "50 to 55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Overall picture is nonspecific and may reflect possible early heart failure (preserved or mildly reduced range) versus deconditioning; clinical correlation required.",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the possibility of early heart failure.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings may represent possible mild diastolic dysfunction (grade I)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction with mildly enlarged LA; filling pressures indeterminate.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": null,
+  "structural_findings": [
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "progressive exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "progressive exertional dyspnea and fatigue over several months",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "may reflect possible early heart failure (preserved or mildly reduced range) versus deconditioning",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Overall picture is nonspecific and may reflect possible early heart failure (preserved or mildly reduced range) versus deconditioning; clinical correlation required.",
+  "notes": "Reader's HF statement is tentative (possible early HF vs deconditioning), not definitive. Possible subtle global hypokinesis noted but not confirmed, so not listed as a structural finding."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1633,
+  "output_tokens": 1017,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

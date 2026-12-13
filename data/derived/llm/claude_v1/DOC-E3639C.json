@@ -1,0 +1,109 @@
+{
+ "doc_id": "DOC-E3639C",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GUZMAN, BRYCE",
+   "dob": "1943-06-10 (Age 83)",
+   "sex": "Male",
+   "mrn": "PT94691"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior echocardiogram summary: LVEF 60%, normal chamber size and valves",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "The differential included heart failure, but the absence of orthopnea or exertional symptoms",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "There is 1+ pitting edema to the mid-shin bilaterally, symmetric",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "He walks about a mile daily without chest pain, exertional dyspnea, or lightheadedness.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, PND, and abdominal bloating.",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP is flat at 45 degrees with no hepatojugular reflux.",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP | 62 pg/mL",
+    "value": 62,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "stage 3a chronic kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "dose-related amlodipine edema",
+    "type": "other"
+   },
+   {
+    "quote": "Edema is most consistent with chronic venous insufficiency",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "The differential included heart failure, but the absence of orthopnea or exertional symptoms, flat JVP, clear lungs, stable weight, normal BNP, and preserved LVEF on prior echo make a cardiac cause unlikely.",
+  "notes": "Cardiology consult, not an echo report; only a prior echo summary (LVEF 60%) is cited, with no echo of its own."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1549,
+  "output_tokens": 930,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

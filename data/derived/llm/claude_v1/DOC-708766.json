@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-708766",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Sullivan, Mary",
+   "dob": "09/29/1977 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT28775"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60 % | 52-72 %",
+    "value_as_written": "60 %",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of chronic diastolic (congestive) heart failure, hypertension, obesity (BMI 34), and type 2 diabetes.",
+    "assertion": "historical"
+   },
+   {
+    "quote": "Findings consistent with the known clinical diagnosis of heart failure with preserved ejection fraction, chronic",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Continue management of chronic diastolic (congestive) heart failure per Dr. Rodriguez",
+    "assertion": "affirmed_current"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "II",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "evaluation of exertional dyspnea and lower extremity edema",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Repeat study to reassess cardiac structure and filling pressures on current diuretic therapy.",
+    "drug_or_device": "diuretic (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "obesity (BMI 34)",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Findings consistent with the known clinical diagnosis of heart failure with preserved ejection fraction, chronic: impaired relaxation, elevated filling pressures, and left atrial enlargement.",
+  "notes": "HFpEF with LVEF 60%, grade II diastolic pattern and elevated filling pressures; patient on diuretic therapy. Concentric remodeling with mildly increased wall thickness and LV mass index 101 g/m2."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1755,
+  "output_tokens": 873,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

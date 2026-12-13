@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-807216",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "OSBORN, MADISON",
+   "dob": "1954-09-26 (Age 72)",
+   "sex": "Female",
+   "mrn": "PT72897"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62 % | 55 to 70 %",
+    "value_as_written": "62 %",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "Visual estimate of LVEF 60 to 65%, concordant with biplane measurement.",
+    "value_as_written": "60 to 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "do not start in patients with left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": 40,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Contraindicated in patients with symptomatic heart failure with recent decompensation requiring hospitalization, or NYHA Class IV heart failure.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "or in those with new or worsening heart failure symptoms",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic or clinical evidence of heart failure.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "The patient does not meet the ejection fraction or heart failure criteria cited in the medication warning above.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea, orthopnea, edema",
+    "quote": "No history of dyspnea, orthopnea, edema or prior hospitalization for cardiac causes.",
+    "assertion": "denied",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic or clinical evidence of heart failure.",
+  "notes": "Appended medication warning text (dronedarone label language) mentions heart failure but is boilerplate, not about this patient. Normal study with LVEF 62%."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1830,
+  "output_tokens": 970,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

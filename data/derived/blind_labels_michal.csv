@@ -1,0 +1,31 @@
+doc_id,echo,same_patient,lvef,dd_grade,hf_named,hf_type_named,symptoms,stage,decision,notes
+DOC-FD4730,Yes,Yes,60,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-C8A607,Yes,No,62,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-179B7D,Yes,Yes,62,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-E90217,Yes,Yes,28,III,Yes,Yes,Yes,C: HF,Reject: more specific dx,"restrictive pattern, grade not written"
+DOC-26F71D,Yes,No,62,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-59DD76,Yes,Yes,62,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-F72834,Yes,Yes,58,II,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-34FECA,No,Yes,,Not reported,No,No,Yes,Not assessable,Reject: insufficient info,nephrology report
+DOC-6ADF77,Yes,Yes,33,II,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-6596F6,Yes,Yes,60,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-9BD6B3,Yes,Yes,,II,No,No,Yes,C: HF,Technically Limited Study,"Technically limited study, another echo was recommended, by definition can be considered HF"
+DOC-AC0DB1,Yes,Yes,60,Indeterminate,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-959F1B,Yes,Yes,45-55,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-AA375A,Yes,Yes,30,II,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-2B4BE0,Yes,Yes,62,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-C2902A,Yes,Yes,45-55,I,Uncertain,No,Yes,C: HF,Technically Limited Study,
+DOC-FA110D,Yes,Yes,62,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-0BB8A7,No,Yes,60,Normal,No,No,Yes,Not assessable,Reject: incorrect,cardiology report
+DOC-5733A6,Yes,Yes,62,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-299AFA,Yes,Yes,28,II,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-7F1E2E,Yes,Yes,50-55,Indeterminate,Uncertain,No,Yes,C: HF,Accept,
+DOC-494249,No,No,62,Normal,No,No,No,No abnormality,Reject: incorrect,Exercise Stress Echocardiogram Report
+DOC-BEFD9A,No,Yes,60,Normal,No,No,Yes,Not assessable,Reject: incorrect,cardiology report
+DOC-A23BEC,Yes,Yes,62,Normal,No,No,No,No abnormality,Reject: incorrect,
+DOC-81D360,Yes,No,62,I,No,No,No,B only: pre-HF,Reject: incorrect,
+DOC-8CA85E,Yes,No,58,II,Yes,Yes,Yes,C: HF,Reject: more specific dx,
+DOC-3A5C0F,No,Yes,,Not reported,No,No,Yes,Not assessable,Reject: incorrect,nephrology report
+DOC-887F08,Yes,No,62,Normal,No,No,Yes,No abnormality,Reject: incorrect,
+DOC-919406,No,Yes,,Not reported,No,No,Yes,Not assessable,Reject: incorrect,nephrology report
+DOC-5CB95F,No,Yes,60,Normal,No,No,Yes,Not assessable,Reject: incorrect,cardiology report

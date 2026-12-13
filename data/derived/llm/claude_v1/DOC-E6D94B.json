@@ -1,0 +1,91 @@
+{
+ "doc_id": "DOC-E6D94B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Khan, Terry",
+   "dob": "06/06/1947 (Age 78)",
+   "sex": "Male",
+   "mrn": "PT79080"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane, contrast) | 62% | 52 \u2013 72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane, contrast"
+   },
+   {
+    "quote": "Normal global systolic performance with LVEF 60 \u2013 65% by biplane Simpson with contrast.",
+    "value_as_written": "60 \u2013 65%",
+    "value_pct_low": 60,
+    "value_pct_high": 65,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson with contrast"
+   },
+   {
+    "quote": "those with LVEF below 30%, require extra monitoring",
+    "value_as_written": "below 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "worsening or unstable congestive cardiac status",
+    "assertion": "drug_warning_or_boilerplate"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Indication: Dyspnea on exertion, evaluation of LV function and valves.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "suboptimal endocardial definition in the apical views",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal diastolic function with normal filling pressures.",
+  "notes": "Safety boilerplate about perflutren mentions unstable congestive cardiac status and LVEF below 30%; not about this patient. Body habitus noted as technical limitation, not a documented obesity diagnosis."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 2081,
+  "output_tokens": 779,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

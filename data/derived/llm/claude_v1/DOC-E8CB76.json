@@ -1,0 +1,117 @@
+{
+ "doc_id": "DOC-E8CB76",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "GRAVES, RICARDO",
+   "dob": "1945-09-19 (Age 80)",
+   "sex": "Male",
+   "mrn": "PT68180"
+  },
+  "ef_values": [
+   {
+    "quote": "Prior transthoracic echocardiogram summary: LVEF 60%, normal chamber sizes",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60,
+  "hf_mentions": [
+   {
+    "quote": "Question of cardiac etiology, specifically heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "The differential included heart failure, venous insufficiency",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "Bilateral lower extremity edema, evaluated at the request of Dr. Kristen Reese.",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally, symmetric",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea, paroxysmal nocturnal dyspnea, exertional dyspnea beyond baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "JVD",
+    "quote": "JVP | Not elevated, approximately 6 cm H2O; no hepatojugular reflux",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   },
+   {
+    "item": "S3",
+    "quote": "no S3",
+    "assertion": "denied",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 48 pg/mL (reference below 100) drawn 01/22/2026.",
+    "value": 48,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "stage 3a chronic kidney disease",
+    "type": "ckd_or_dialysis"
+   },
+   {
+    "quote": "The picture favors chronic venous insufficiency",
+    "type": "other"
+   },
+   {
+    "quote": "a contribution from amlodipine-related edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Heart failure is unlikely. He has no congestive symptoms, JVP is normal, lungs are clear, there is no S3, and weight is stable.",
+  "notes": "This is a cardiology consult, not an echo report; it only summarizes a prior TTE (LVEF 60%, normal diastolic function). Edema is attributed to venous insufficiency and amlodipine."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1912,
+  "output_tokens": 1020,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-7F1E2E",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 52.5,
+  "diastolic_grade": "Indeterminate",
+  "hf_named": "Uncertain",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "3",
+  "hf_type": "HFpEF",
+  "side": "Left",
+  "acuity": "NA",
+  "rationale": "Symptomatic patient with LV remodeling and borderline LA/diastolic indices; report calls possible early HF but is not definitive."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

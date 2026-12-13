@@ -1,0 +1,115 @@
+{
+ "doc_id": "DOC-CB2A7B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Anderson, Carolyn",
+   "dob": "10/30/1987 (Age 38)",
+   "sex": "Female",
+   "mrn": "PT42972"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u2265 55%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF estimated at 25 to 35% (biplane 30%)",
+    "value_as_written": "25 to 35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "estimated"
+   },
+   {
+    "quote": "LVEF approximately 30% (range 25 to 35%)",
+    "value_as_written": "approximately 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": null
+   },
+   {
+    "quote": "Persistent LVEF of 35% or less on optimized therapy supports referral",
+    "value_as_written": "35% or less",
+    "value_pct_low": null,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "38-year-old woman with ischemic cardiomyopathy and chronic HFrEF, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with ischemic cardiomyopathy and chronic HFrEF",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Global LV function is moderately to severely reduced",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   },
+   {
+    "quote": "Mitral inflow shows impaired relaxation with elevated filling pressure indices",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [
+   {
+    "quote": "reassessment of LV function on guideline-directed medical therapy",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated LV with moderately to severely reduced global function, LVEF approximately 30% (range 25 to 35%), consistent with ischemic cardiomyopathy and chronic HFrEF.",
+  "notes": "Exam date 10/28/2026 is in the future relative to typical dates; no BNP or specific drug names given."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1970,
+  "output_tokens": 1051,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

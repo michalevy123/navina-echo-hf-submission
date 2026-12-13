@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-EE6C67",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Bethany Reynolds",
+   "dob": "June 7, 1963 (Age 62)",
+   "sex": "Female",
+   "mrn": "PT75161"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 62% | 54 to 74%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "use is not recommended in patients with left ventricular ejection fraction below 40%",
+    "value_as_written": "below 40%",
+    "value_pct_low": null,
+    "value_pct_high": 40,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "She has no history of heart failure, no exertional dyspnea, and no peripheral edema.",
+    "assertion": "negated"
+   },
+   {
+    "quote": "Increased risk of death, stroke, and heart failure in patients with decompensated heart failure or permanent atrial fibrillation.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "Contraindicated in patients with NYHA Class IV heart failure, or symptomatic heart failure with recent decompensation requiring hospitalization.",
+    "assertion": "drug_warning_or_boilerplate"
+   },
+   {
+    "quote": "No echocardiographic evidence of heart failure or structural heart disease.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "no exertional dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "peripheral edema",
+    "quote": "no peripheral edema",
+    "assertion": "denied",
+    "where": "history"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "No echocardiographic evidence of heart failure or structural heart disease.",
+  "notes": "Drug warning text about heart failure was supplied with the order and does not describe this patient; the study is normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1644,
+  "output_tokens": 817,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

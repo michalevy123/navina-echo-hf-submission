@@ -1,0 +1,90 @@
+{
+ "doc_id": "DOC-EF9B80",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Angela Leon",
+   "dob": "08/22/1977 (Age 48)",
+   "sex": "Female",
+   "mrn": "PT92730"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 30% | \u2265 55%",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "LVEF estimated 25-35%, biplane Simpson 30%",
+    "value_as_written": "25-35%",
+    "value_pct_low": 25,
+    "value_pct_high": 35,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "Follow-up of chronic HFrEF due to ischemic cardiomyopathy, NYHA class II.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with chronic HFrEF from ischemic cardiomyopathy, NYHA class II.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced global LV systolic function, LVEF estimated 25-35%, biplane Simpson 30%.",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [],
+  "hf_therapy": [
+   {
+    "quote": "Currently on guideline-directed medical therapy.",
+    "drug_or_device": "guideline-directed medical therapy (unspecified)"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Moderately dilated LV with severely reduced LV systolic function, LVEF 25-35% (biplane 30%), consistent with chronic HFrEF from ischemic cardiomyopathy, NYHA class II.",
+  "notes": "Diastolic section lists E/A ratio 1.4 while the measurement table gives E/A 0.88/0.62 m/s (about 1.4), and describes impaired relaxation without a stated grade."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1853,
+  "output_tokens": 869,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

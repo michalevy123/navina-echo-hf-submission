@@ -1,0 +1,121 @@
+{
+ "doc_id": "DOC-F4F40A",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Kristi Russell",
+   "dob": "September 1, 1965 (Age 59)",
+   "sex": "Female",
+   "mrn": "PT27232"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 52 % | 54-74 %",
+    "value_as_written": "52 %",
+    "value_pct_low": 52,
+    "value_pct_high": 52,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "with LVEF estimated at 50-55% by biplane method and visual assessment",
+    "value_as_written": "50-55%",
+    "value_pct_low": 50,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "biplane and visual"
+   },
+   {
+    "quote": "LVEF (biplane Simpson) | 52 % | 54-74 %",
+    "value_as_written": "54-74 %",
+    "value_pct_low": 54,
+    "value_pct_high": 74,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 52,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "possible early heart failure (preserved to borderline EF) versus deconditioning cannot be distinguished by echocardiography alone",
+    "assertion": "other"
+   },
+   {
+    "quote": "Suggest BNP or NT-proBNP to help clarify the possibility of early heart failure.",
+    "assertion": "other"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Findings are suggestive of possible mild diastolic dysfunction (grade I pattern)",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   },
+   {
+    "quote": "Possible mild diastolic dysfunction (grade I pattern) with mild left atrial enlargement; filling pressures not clearly elevated.",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "I",
+    "assertion": "possible_or_indeterminate"
+   }
+  ],
+  "diastolic_grade": "indeterminate",
+  "filling_pressure_elevated": false,
+  "structural_findings": [
+   "la_enlargement",
+   "lvh"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "referred by Dr. Mark Robinson for exertional dyspnea and reduced exercise tolerance over several months",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "with mild bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "History of hypertension and obesity.",
+    "type": "obesity"
+   },
+   {
+    "quote": "possible early heart failure (preserved to borderline EF) versus deconditioning cannot be distinguished by echocardiography alone",
+    "type": "deconditioning"
+   }
+  ],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "In this clinical context, possible early heart failure (preserved to borderline EF) versus deconditioning cannot be distinguished by echocardiography alone.",
+  "notes": "Reader raises possible early HF but does not conclude it; recommends BNP/NT-proBNP. LVEF borderline (52%, visual 50-55%) with indeterminate diastolic findings."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1764,
+  "output_tokens": 1154,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

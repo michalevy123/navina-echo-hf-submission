@@ -1,0 +1,81 @@
+doc_id,labeller,gemini_level,v2_level,michal_level,gemini_type,v2_type,gemini_rationale
+DOC-D3D0A7,gemini,3,3,,Cannot tell,Cannot tell,"Technically limited echo showing mild LA enlargement and concentric wall thickening in a patient with dyspnea and edema, where heart failure cannot be excluded."
+DOC-F07CD7,gemini,DQ,DQ,,,,The document belongs to another patient because the date of birth does not match.
+DOC-2B4BE0,gemini,1,1,1,,,Normal resting echocardiogram with preserved LVEF of 62% and normal diastolic function.
+DOC-8CA85E,gemini,DQ,DQ,DQ,,,The document belongs to a different patient.
+DOC-887F08,gemini,DQ,DQ,DQ,,,The document belongs to a different patient.
+DOC-5C96BD,gemini,1,1,,,,Normal LV systolic and diastolic function with no echocardiographic abnormality identified to explain dyspnea.
+DOC-34FECA,gemini,0,0,0,,,"This document is a nephrology consultation note, not a resting echocardiogram report."
+DOC-9BD6B3,gemini,3,3,3,Cannot tell,Cannot tell,Technically limited study with mild structural abnormalities and dilated IVC in a patient with symptoms of heart failure.
+DOC-C8A607,gemini,DQ,DQ,DQ,,,The echocardiogram report belongs to a different patient (Maria Jones instead of Brenda Boyd).
+DOC-F1CA63,gemini,0,0,,,,This is an exercise stress echocardiogram rather than a resting echocardiogram report.
+DOC-F560AF,gemini,3,3,,Cannot tell,Cannot tell,"The patient presents with dyspnea and edema with mildly increased LV wall thickness, but the study is technically limited with unquantified EF and filling pressures."
+DOC-0BB8A7,gemini,0,0,0,,,This document is a cardiology consultation note rather than a resting echocardiogram report.
+DOC-919406,gemini,0,0,0,,,This document is a nephrology consultation note rather than a resting echocardiogram report.
+DOC-991278,gemini,DQ,DQ,,,,The document belongs to a different patient.
+DOC-5CB95F,gemini,0,0,0,,,This document is a cardiology consultation note rather than a resting echocardiogram report.
+DOC-344DD5,gemini,1,1,,,,Normal echocardiogram with preserved EF and no structural or functional cardiac abnormalities.
+DOC-5458E4,gemini,1,1,,,,Normal resting echocardiogram with no structural or functional cardiac abnormalities.
+DOC-368B7A,gemini,3,3,,Cannot tell,Cannot tell,"Technically limited echocardiogram with structural abnormalities and symptoms of dyspnea and edema, but heart failure cannot be definitively confirmed."
+DOC-675299,gemini,DQ,DQ,,,,"The report belongs to a different patient (PATEL, ROBIN vs Price, Ronald)."
+DOC-C1A29C,gemini,1,1,,,,Normal resting echocardiogram with preserved LVEF and no structural or functional cardiac abnormalities.
+DOC-85A9F1,gemini,1,1,,,,"Normal resting echocardiogram with LVEF 62% and normal diastolic function, providing no structural or functional cardiac abnormalities."
+DOC-5E376E,gemini,1,1,,,,Normal resting echocardiogram with no structural or functional cardiac abnormalities.
+DOC-F7629C,gemini,3,1,,HFpEF,,Grade I diastolic dysfunction in the setting of exertional fatigue warrants suspicion of heart failure.
+DOC-658647,gemini,1,1,,,,The echocardiogram demonstrates normal cardiac structure and function with no evidence of heart failure.
+DOC-EA3A18,gemini,0,0,,,,"The document is a home health intake assessment following knee surgery, not a resting echocardiogram."
+DOC-F77491,gemini,0,0,,,,"The document is a nephrology consultation note, not a resting echocardiogram report."
+DOC-EEEC7F,gemini,2,2,,,,"Asymptomatic patient with mild concentric LV wall thickening and Grade I diastolic dysfunction, representing Stage B pre-heart failure."
+DOC-59DD76,gemini,2,2,2,,,"The patient is asymptomatic with mild concentric left ventricular wall thickening and grade I diastolic dysfunction, representing stage B pre-heart failure."
+DOC-A23BEC,gemini,2,1,1,,,The patient has normal LVEF and mild LV concentric remodeling without heart failure symptoms or signs (Stage B).
+DOC-BEFD9A,gemini,0,0,0,,,"This document is a cardiology consultation note, not a resting echocardiogram report."
+DOC-FD4730,gemini,1,1,1,,,"The echocardiogram shows completely normal cardiac structure, systolic function, and diastolic function."
+DOC-95FCAE,gemini,DQ,DQ,,,,The date of birth in the report (08/06/1979) does not match the patient's date of birth (1947-01-05).
+DOC-81D360,gemini,DQ,DQ,DQ,,,The echocardiogram report belongs to a different patient.
+DOC-4A8E11,gemini,0,0,,,,This document is a nephrology consultation note rather than a resting echocardiogram report.
+DOC-179B7D,gemini,1,1,1,,,Normal left ventricular systolic and diastolic function with no cardiac etiology identified for the patient's symptoms.
+DOC-C99759,gemini,3,3,,Cannot tell,Cannot tell,Exertional dyspnea in the setting of a visually estimated borderline LVEF of 45-55% on a technically limited study raises suspicion for heart failure.
+DOC-8E119E,gemini,1,1,,,,Normal echocardiogram with no structural or functional cardiac abnormalities identified.
+DOC-FA110D,gemini,2,2,2,,,Asymptomatic patient with Grade I diastolic dysfunction and mild LV concentric remodeling representing Stage B pre-heart failure.
+DOC-474326,gemini,1,1,,,,Normal echocardiogram with no structural or functional cardiac abnormalities to explain the patient's dyspnea.
+DOC-3A5C0F,gemini,0,0,0,,,"This document is a nephrology consultation note, not a resting echocardiogram report."
+DOC-E8CB76,gemini,0,0,,,,This document is a cardiology consultation note rather than a resting echocardiogram report.
+DOC-378BBB,gemini,1,1,,,,Normal echocardiogram with normal LV/RV size and function and normal diastolic parameters.
+DOC-26F71D,gemini,DQ,DQ,DQ,,,The document belongs to a different patient.
+DOC-494249,gemini,DQ,DQ,DQ,,,The document belongs to a different patient (Jennifer Sanders vs. Crystal Calderon).
+DOC-399098,gemini,1,1,,,,"The echocardiogram is completely normal with normal systolic and diastolic function, showing no structural or functional cardiac abnormalities."
+DOC-1C49E8,gemini,1,1,,,,"Normal echocardiogram with normal LV function, normal diastolic function, and no structural cardiac abnormalities."
+DOC-646704,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"LVEF 30% with restrictive filling, RV dysfunction and volume overload, progressive symptoms on diuretics."
+DOC-AA375A,claude_agent,4,4,4,HF with reduced EF,HF with reduced EF,"Inpatient acute on chronic systolic HF with LVEF 30%, elevated filling pressures (E/A 1.9) and RV dysfunction."
+DOC-921D02,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Inpatient acute on chronic HF with LVEF 30%, elevated LA pressure (AF, no E/A) and RV dysfunction despite limited windows."
+DOC-709E49,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Chronic HFrEF with LVEF 25%, grade III filling and RV dysfunction, with worsening symptoms."
+DOC-ACEDBB,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Dilated LV with LVEF 32%, elevated filling pressure (AF, no E/A), RV dysfunction and congestion, new over several weeks."
+DOC-8EFF8F,claude_agent,4,4,,HFpEF,HFpEF,"Chronic HFpEF with LVH, elevated filling pressures and LA enlargement; no sign of recent worsening."
+DOC-576CFE,claude_agent,0,3,,,Cannot tell,Technically limited study (visual LVEF 45-55%) with symptoms only and no other structural or functional finding.
+DOC-3A9344,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Chronic HFrEF with LVEF 25%, elevated filling pressures (E/A 1.5), RV dysfunction and worsening congestion."
+DOC-4FB37C,claude_agent,4,4,,HFpEF,HFpEF,"Known HF with preserved LVEF, elevated filling pressures and persistent venous congestion after recent volume-overload admission."
+DOC-AAC8E9,claude_agent,4,4,,HFpEF,HFpEF,"Known HF with preserved LVEF, elevated filling pressures and LA enlargement after recent admission for volume overload."
+DOC-C27D2B,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Dilated LV with LVEF 30%, restrictive filling, RV dysfunction and congestion on diuretics with progressive symptoms."
+DOC-FFD6E7,claude_agent,0,0,,,,"Exercise stress echo, not a resting echo report; resting LV function and filling pressures normal."
+DOC-F72834,claude_agent,4,4,4,HFpEF,HFpEF,"Known HF with LVEF 58%, LVH, elevated filling pressures and congestion after recent admission for volume overload."
+DOC-705BE1,claude_agent,1,1,,,,Complete good-quality study with normal systolic and diastolic function and normal filling pressures; no HF-relevant abnormality.
+DOC-7DA210,claude_agent,4,4,,HFpEF,HFpEF,"Preserved LVEF with LVH, grade II diastolic dysfunction, LA enlargement and congestion; report states chronic HFpEF."
+DOC-483176,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Chronic HFrEF with LVEF falling to 25%, grade III filling and RV dysfunction, with worsening symptoms."
+DOC-959F1B,claude_agent,3,3,1,Cannot tell,Cannot tell,Technically limited study with LVEF 45-55% and an impaired-relaxation pattern in a symptomatic patient; not decisive for HF.
+DOC-2F0C28,claude_agent,3,3,,Cannot tell,Cannot tell,"Fair-quality limited study, visual LVEF 45-55% with mild concentric remodeling in a symptomatic patient; not decisive."
+DOC-EF92D1,claude_agent,2,2,,,,Asymptomatic patient with grade I diastolic dysfunction: stage B pre-HF.
+DOC-789150,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Chronic HFrEF with LVEF 28%, grade III filling and RV dysfunction, with worsening symptoms on GDMT."
+DOC-6ADF77,claude_agent,4,4,4,HF with reduced EF,HF with reduced EF,"LVEF 33% with restrictive filling, RV dysfunction and congestion in a patient already on furosemide and spironolactone."
+DOC-E90217,claude_agent,4,4,4,HF with reduced EF,HF with reduced EF,"Inpatient acute on chronic systolic HF with LVEF 28%, restrictive filling and RV dysfunction."
+DOC-5733A6,claude_agent,2,2,2,,,Asymptomatic patient with mild concentric LV thickening and grade I diastolic dysfunction: stage B.
+DOC-A893F3,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Dilated LV with LVEF 30%, restrictive filling, RV dysfunction and congestion; report states consistent with HF, new presentation."
+DOC-299AFA,claude_agent,4,4,4,HF with reduced EF,HF with reduced EF,"Inpatient acute on chronic HFrEF with LVEF 28%, restrictive filling and RV dysfunction."
+DOC-6596F6,claude_agent,2,2,2,,,Asymptomatic patient with grade I diastolic dysfunction and borderline wall thickness: pre-HF (stage B).
+DOC-BB4C26,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Dilated LV with LVEF 30%, elevated filling pressures, RV dysfunction and congestion; report states consistent with HF, new presentation."
+DOC-1DF285,claude_agent,4,4,,HFpEF,HFpEF,"Preserved LVEF with grade III diastolic dysfunction, LVH, LA enlargement and congestion in a newly symptomatic patient."
+DOC-AC0DB1,claude_agent,4,4,4,HFpEF,HFpEF,"Preserved LVEF with elevated filling pressures (E/A 1.9), LVH, LA enlargement and congestion with new progressive symptoms."
+DOC-C2902A,claude_agent,3,3,3,Cannot tell,Cannot tell,"Technically limited study, visual LVEF 45-55%, septal thickening and impaired-relaxation pattern with dyspnea and edema; suspicion only."
+DOC-811A41,claude_agent,4,4,,HFpEF,HFpEF,"Known chronic HFpEF with LVH, elevated filling pressures and volume overload; AF so no E/A."
+DOC-72D396,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Chronic ischemic HFrEF with LVEF 27%, restrictive filling and RV dysfunction, with worsening symptoms."
+DOC-7F1E2E,claude_agent,3,3,3,HFpEF,HFpEF,Symptomatic patient with LV remodeling and borderline LA/diastolic indices; report calls possible early HF but is not definitive.
+DOC-1D2D31,claude_agent,4,4,,HF with reduced EF,HF with reduced EF,"Dilated LV with LVEF 34%, elevated filling pressures, RV dysfunction and congestion; new presentation after prior MI."

@@ -1,0 +1,79 @@
+{
+ "doc_id": "DOC-2BC28B",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Quinn, Justin",
+   "dob": "10/31/1973 (Age 52)",
+   "sex": "Male",
+   "mrn": "PT39338"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (contrast-enhanced biplane) | 62% | 52-72%",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "contrast-enhanced biplane"
+   },
+   {
+    "quote": "Patients with an LVEF below 30%, unstable cardiopulmonary conditions",
+    "value_as_written": "below 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction of 35% or less with recent decompensation",
+    "value_as_written": "35% or less",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "exertional dyspnea",
+    "quote": "for evaluation of exertional dyspnea and intermittent palpitations over 6 weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "Normal LV size, wall thickness and global systolic function; LVEF 62%. No regional wall motion abnormality.",
+  "notes": "Contrast agent safety text mentions LVEF below 30% and EF 35% or less; this is label boilerplate, not this patient's finding."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1801,
+  "output_tokens": 688,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

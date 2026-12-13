@@ -1,0 +1,76 @@
+{
+ "doc_id": "DOC-C99759",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Young, Natasha",
+   "dob": "06/09/1968 (Age 58)",
+   "sex": "Female",
+   "mrn": "PT93778"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 45-55% by visual estimate; quantitative biplane assessment was not performed.",
+    "value_as_written": "45-55%",
+    "value_pct_low": 45,
+    "value_pct_high": 55,
+    "ventricle": "LV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "LVEF (visual estimate) | 45-55% | \u226552-54%",
+    "value_as_written": "\u226552-54%",
+    "value_pct_low": 52,
+    "value_pct_high": 54,
+    "ventricle": "LV",
+    "source": "reference_range",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 50,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and fatigue over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "fatigue",
+    "quote": "evaluation of exertional dyspnea and fatigue over the past several weeks",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "abnormal_no_hf_statement",
+  "best_evidence_quote": "Mitral inflow E/A 0.92 with average E/e' of 9 and normal left atrial size.",
+  "notes": "LVEF is a visual estimate of 45-55% (borderline) with limited endocardial definition; the impression makes no statement about heart failure or diastolic grade. Diastolic indices are within reference limits."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1637,
+  "output_tokens": 681,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

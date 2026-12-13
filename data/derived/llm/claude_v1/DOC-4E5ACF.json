@@ -1,0 +1,88 @@
+{
+ "doc_id": "DOC-4E5ACF",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Ricardo Dickson",
+   "dob": "April 16, 1963 (Age 63)",
+   "sex": "Male",
+   "mrn": "PT69254"
+  },
+  "ef_values": [
+   {
+    "quote": "Estimated LVEF 25 to 35%, 30% by biplane Simpson.",
+    "value_as_written": "30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 30,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "History of ischemic cardiomyopathy with chronic HFrEF, NYHA class II",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "consistent with ischemic cardiomyopathy and chronic HFrEF, NYHA class II.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "Severely reduced LV systolic function with LVEF approximately 30% (range 25\u201335%)",
+    "type": "systolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lv_dilation",
+   "la_enlargement",
+   "regional_wall_motion_abnormality",
+   "significant_valve_disease"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "Mr. Dickson reports stable exertional dyspnea with no recent hospitalization.",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [
+   {
+    "quote": "Current therapy includes sacubitril/valsartan, carvedilol, spironolactone, and dapagliflozin.",
+    "drug_or_device": "sacubitril/valsartan, carvedilol, spironolactone, dapagliflozin"
+   }
+  ],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "consistent with ischemic cardiomyopathy and chronic HFrEF, NYHA class II.",
+  "notes": "Diastolic grade not formally assigned; report describes a restrictive-leaning filling pattern with elevated filling pressure."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1930,
+  "output_tokens": 807,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

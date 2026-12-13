@@ -1,0 +1,112 @@
+{
+ "doc_id": "DOC-0BB8A7",
+ "extraction": {
+  "doc_type": "cardiology_consult",
+  "is_echo_report": false,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Brett Potter",
+   "dob": "April 22, 1951 (Age 74)",
+   "sex": "Male",
+   "mrn": "PT39339"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF 60%",
+    "value_as_written": "60%",
+    "value_pct_low": 60.0,
+    "value_pct_high": 60.0,
+    "ventricle": "LV",
+    "source": "prior_study",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": null,
+  "prior_lvef_pct": 60.0,
+  "hf_mentions": [
+   {
+    "quote": "The question posed is whether the swelling represents heart failure.",
+    "assertion": "indication_or_question"
+   },
+   {
+    "quote": "Heart failure is unlikely.",
+    "assertion": "negated"
+   }
+  ],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": null,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "edema",
+    "quote": "bilateral lower extremity edema of about 4 months' duration",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "Gradual ankle and lower leg swelling",
+    "assertion": "present",
+    "where": "history"
+   },
+   {
+    "item": "orthopnea",
+    "quote": "He denies orthopnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "paroxysmal nocturnal dyspnea",
+    "quote": "paroxysmal nocturnal dyspnea",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "dyspnea on exertion",
+    "quote": "exertional dyspnea beyond baseline",
+    "assertion": "denied",
+    "where": "history"
+   },
+   {
+    "item": "edema",
+    "quote": "1+ pitting edema to mid-shin bilaterally",
+    "assertion": "present",
+    "where": "exam_or_findings"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [
+   {
+    "quote": "BNP 42 pg/mL",
+    "value": 42.0,
+    "unit": "pg/mL"
+   }
+  ],
+  "hf_mimics": [
+   {
+    "quote": "Chronic venous insufficiency",
+    "type": "other"
+   },
+   {
+    "quote": "Amlodipine-associated peripheral edema",
+    "type": "other"
+   }
+  ],
+  "reader_conclusion": "not_an_echo",
+  "best_evidence_quote": "Heart failure is unlikely.",
+  "notes": "Document is an outpatient cardiology consultation note for lower extremity edema evaluation. Prior echocardiogram from 11 months ago showed an LVEF of 60%."
+ },
+ "meta": {
+  "provider": "google",
+  "model_requested": "gemini-3.6-flash",
+  "model_version": "gemini-3.6-flash",
+  "input_tokens": 2586,
+  "output_tokens": 525,
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1",
+  "seconds": 30.8
+ }
+}

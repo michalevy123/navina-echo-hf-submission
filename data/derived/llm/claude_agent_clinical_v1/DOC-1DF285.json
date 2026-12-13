@@ -1,0 +1,23 @@
+{
+ "doc_id": "DOC-1DF285",
+ "labels": {
+  "echo_report": "Yes",
+  "same_patient": "Yes",
+  "lvef_pct": 60,
+  "diastolic_grade": "III",
+  "hf_named": "No",
+  "symptoms_signs": "Yes",
+  "stage": "C",
+  "insight_level": "4",
+  "hf_type": "HFpEF",
+  "side": "Left",
+  "acuity": "Acute",
+  "rationale": "Preserved LVEF with grade III diastolic dysfunction, LVH, LA enlargement and congestion in a newly symptomatic patient."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "model_version": "claude subagent (this session, fresh context)",
+  "prompt_version": "clinical_label_v1",
+  "run_id": "run1"
+ }
+}

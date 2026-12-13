@@ -1,0 +1,70 @@
+{
+ "doc_id": "DOC-FD4730",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Kristen Coffey",
+   "dob": "11/14/1973 (Age 52)",
+   "sex": "Female",
+   "mrn": "PT61787"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF, biplane Simpson | 60% | 54-74%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   },
+   {
+    "quote": "It reported EF 45% by visual estimate, likely underestimated due to poor image quality.",
+    "value_as_written": "45%",
+    "value_pct_low": 45,
+    "value_pct_high": 45,
+    "ventricle": "unknown",
+    "source": "prior_study",
+    "method": "visual estimate"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": 45,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "evaluation of exertional dyspnea and intermittent palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [],
+  "reader_conclusion": "hf_not_supported",
+  "best_evidence_quote": "Normal left ventricular size, wall thickness and global function. LVEF 60% by biplane Simpson.",
+  "notes": "Prior outside study reported EF 45% by visual estimate; the reader states it is not confirmed and the current study supersedes it. No heart failure is mentioned explicitly."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1684,
+  "output_tokens": 606,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

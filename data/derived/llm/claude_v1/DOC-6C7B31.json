@@ -1,0 +1,93 @@
+{
+ "doc_id": "DOC-6C7B31",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Morrow, Stephanie",
+   "dob": "12/09/1974 (Age 50)",
+   "sex": "Female",
+   "mrn": "PT35074"
+  },
+  "ef_values": [
+   {
+    "quote": "Normal global systolic function with LVEF 62% by biplane Simpson with contrast.",
+    "value_as_written": "62%",
+    "value_pct_low": 62,
+    "value_pct_high": 62,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson, contrast"
+   },
+   {
+    "quote": "Visually normal RV ejection fraction.",
+    "value_as_written": "normal",
+    "value_pct_low": null,
+    "value_pct_high": null,
+    "ventricle": "RV",
+    "source": "current_study_visual_estimate",
+    "method": "visual"
+   },
+   {
+    "quote": "Patients with LVEF below 30%, unstable cardiopulmonary conditions, or pulmonary hypertension warrant additional monitoring",
+    "value_as_written": "below 30%",
+    "value_pct_low": 30,
+    "value_pct_high": 30,
+    "ventricle": "LV",
+    "source": "other",
+    "method": null
+   },
+   {
+    "quote": "an ejection fraction of 35% or less should prompt extended observation after the injection",
+    "value_as_written": "35%",
+    "value_pct_low": 35,
+    "value_pct_high": 35,
+    "ventricle": "unknown",
+    "source": "other",
+    "method": null
+   }
+  ],
+  "lvef_current_pct": 62,
+  "prior_lvef_pct": null,
+  "hf_mentions": [],
+  "dysfunction_mentions": [],
+  "diastolic_grade": "normal",
+  "filling_pressure_elevated": false,
+  "structural_findings": [],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "for evaluation of exertional dyspnea and palpitations",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "Technically difficult study due to body habitus.",
+    "type": "obesity"
+   }
+  ],
+  "reader_conclusion": "normal_no_hf_statement",
+  "best_evidence_quote": "No structural cause for dyspnea identified on this study.",
+  "notes": "Appended contrast-agent safety text mentions LVEF thresholds (30%, 35%) that are drug-label boilerplate, not this patient's values. Study is normal."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1854,
+  "output_tokens": 802,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}

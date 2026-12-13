@@ -1,0 +1,100 @@
+{
+ "doc_id": "DOC-AC80D3",
+ "extraction": {
+  "doc_type": "tte_echo",
+  "is_echo_report": true,
+  "contains_multiple_documents": false,
+  "extra_parts": null,
+  "patient_in_document": {
+   "name": "Katherine Daugherty",
+   "dob": "March 23, 1940 (Age 86)",
+   "sex": "Female",
+   "mrn": "PT65562"
+  },
+  "ef_values": [
+   {
+    "quote": "LVEF (biplane Simpson) | 60% | 52\u201372%",
+    "value_as_written": "60%",
+    "value_pct_low": 60,
+    "value_pct_high": 60,
+    "ventricle": "LV",
+    "source": "current_study_measurement",
+    "method": "biplane Simpson"
+   }
+  ],
+  "lvef_current_pct": 60,
+  "prior_lvef_pct": null,
+  "hf_mentions": [
+   {
+    "quote": "86-year-old woman with chronic diastolic (congestive) heart failure, also described as heart failure with preserved ejection fraction, chronic.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Assessment of LV function, filling pressures and valvular status in known heart failure.",
+    "assertion": "affirmed_current"
+   },
+   {
+    "quote": "Chronic heart failure with preserved ejection fraction: normal LV systolic function, impaired relaxation, elevated filling pressures (average E/e' 17) and a moderately dilated left atrium.",
+    "assertion": "reader_supports"
+   },
+   {
+    "quote": "Findings are consistent with the known clinical diagnosis.",
+    "assertion": "reader_supports"
+   }
+  ],
+  "dysfunction_mentions": [
+   {
+    "quote": "chronic diastolic (congestive) heart failure",
+    "type": "diastolic",
+    "ventricle": "LV",
+    "grade": "not_stated",
+    "assertion": "present"
+   }
+  ],
+  "diastolic_grade": "not_reported",
+  "filling_pressure_elevated": true,
+  "structural_findings": [
+   "lvh",
+   "la_enlargement"
+  ],
+  "symptoms_signs": [
+   {
+    "item": "dyspnea on exertion",
+    "quote": "follow-up of exertional dyspnea and bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   },
+   {
+    "item": "edema",
+    "quote": "follow-up of exertional dyspnea and bilateral ankle swelling",
+    "assertion": "present",
+    "where": "indication"
+   }
+  ],
+  "hf_therapy": [],
+  "natriuretic_peptide": [],
+  "hf_mimics": [
+   {
+    "quote": "stage 3 CKD",
+    "type": "ckd_or_dialysis"
+   }
+  ],
+  "reader_conclusion": "hf_supported",
+  "best_evidence_quote": "Chronic heart failure with preserved ejection fraction: normal LV systolic function, impaired relaxation, elevated filling pressures (average E/e' 17) and a moderately dilated left atrium.",
+  "notes": "LVEF 60% preserved; HFpEF supported by elevated E/e' and dilated LA. No diastolic grade explicitly stated."
+ },
+ "meta": {
+  "provider": "anthropic",
+  "api": "batch",
+  "model_requested": "claude-sonnet-5-5",
+  "model_version": "claude-sonnet-5-5",
+  "effort": "medium",
+  "input_tokens": 1589,
+  "output_tokens": 924,
+  "cache_read": 4092,
+  "stop_reason": "end_turn",
+  "prompt_version": "v1",
+  "prompt_hash": "6714a5915548",
+  "run_id": "run1"
+ }
+}
